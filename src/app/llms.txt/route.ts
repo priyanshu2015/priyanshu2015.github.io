@@ -91,7 +91,7 @@ ${PLAYBOOK.map(
       .join("\n")}`
 ).join("\n\n")}
 
-## Financial research
+## Finance
 
 Stock research articles and downloadable skills. Full page: ${DATA.url}/research/
 

@@ -83,7 +83,7 @@ export default async function PostPage({
 
   const parent =
     post.section === "research"
-      ? { name: "Financial research", path: "/research/" }
+      ? { name: "Finance", path: "/research/" }
       : { name: "Writing", path: "/blog/" };
 
   // Only long posts (about 2,500 words and up) get a contents list; short ones don't need a map.

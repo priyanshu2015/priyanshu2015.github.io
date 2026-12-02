@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const url = `/research/skills/${skill.slug}/`;
   const title = `${skill.title} skill`;
   const description = summarize(skill.description);
-  const image = { url: "/og/research.png", width: 1200, height: 630, alt: "Financial research" };
+  const image = { url: "/og/research.png", width: 1200, height: 630, alt: "Finance" };
 
   return {
     title,
@@ -59,7 +59,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
         dangerouslySetInnerHTML={{
           __html: serializeJsonLd(
             breadcrumbJsonLd([
-              { name: "Financial research", path: "/research/" },
+              { name: "Finance", path: "/research/" },
               { name: skill.title, path: `/research/skills/${skill.slug}/` },
             ])
           ),
@@ -71,7 +71,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
         className="mb-10 inline-flex items-center gap-1.5 font-mono text-xs text-muted-foreground transition-colors hover:text-foreground"
       >
         <ArrowLeft className="size-3" aria-hidden />
-        Financial research
+        Finance
       </Link>
 
       <header className="mb-10">

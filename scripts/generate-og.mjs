@@ -179,7 +179,7 @@ await write("og/blog.png", {
   subtitle: "How message brokers, task queues, WebSockets and RAG pipelines behave in production.",
 });
 await write("og/research.png", {
-  label: "Financial research",
+  label: "Finance",
   title: "How I research stocks",
   subtitle: "Articles on investing, and AI skills you can download and use.",
 });

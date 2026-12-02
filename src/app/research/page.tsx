@@ -10,7 +10,7 @@ const description =
   "How I research stocks and think about money: articles, and AI skills you can download and use.";
 
 const seoTitle = "Financial research and stock analysis";
-const image = { url: "/og/research.png", width: 1200, height: 630, alt: "Financial research" };
+const image = { url: "/og/research.png", width: 1200, height: 630, alt: "Finance" };
 
 export const metadata: Metadata = {
   title: seoTitle,
@@ -42,12 +42,12 @@ export default function ResearchPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: serializeJsonLd(breadcrumbJsonLd([{ name: "Financial research", path: "/research/" }])),
+          __html: serializeJsonLd(breadcrumbJsonLd([{ name: "Finance", path: "/research/" }])),
         }}
       />
 
       <header className="mb-10">
-        <h1 className="text-3xl font-semibold tracking-tight">Financial research</h1>
+        <h1 className="text-3xl font-semibold tracking-tight">Finance</h1>
         <p className="mt-3 text-base leading-relaxed text-muted-foreground">{description}</p>
         <p className="mt-3 font-mono text-xs text-muted-foreground">
           For learning only. Nothing here is investment advice.
