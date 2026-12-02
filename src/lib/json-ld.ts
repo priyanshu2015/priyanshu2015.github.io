@@ -73,7 +73,7 @@ export function blogPostingJsonLd(post: PostMeta) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.updated ?? post.date,
     author: {
       "@type": "Person",
       name: DATA.name,

@@ -32,7 +32,7 @@ RabbitMQ is an open-source message broker that facilitates communication between
 
 ## Architecture Diagram of Rabbitmq
 
-![RabbitMQ architecture: publishers send messages to an exchange, which routes them into queues that consumers read from](/images/blogs/rabbitmq/rabbitmq_architecture.png)
+![RabbitMQ architecture: publishers send messages to an exchange, which routes them into queues that consumers read from](/images/blogs/rabbitmq/rabbitmq_architecture.webp)
 
 Messages are not published directly to a queue. Instead, the producer sends messages to an exchange. Exchanges are message routing agents, defined by the virtual host within RabbitMQ. An exchange is responsible for routing the messages to different queues with the help of header attributes, bindings, and routing keys.
 
@@ -347,7 +347,7 @@ For `unroutable messages`, the broker will issue a confirm once the exchange ver
 
 #### Metrics Collection and Monitoring for Publisher
 
-![A metrics dashboard collecting and monitoring RabbitMQ publisher throughput](/images/blogs/rabbitmq/publisher_monitoring.png)
+![A metrics dashboard collecting and monitoring RabbitMQ publisher throughput](/images/blogs/rabbitmq/publisher_monitoring.webp)
 
 Several metrics collected by RabbitMQ are of particular interest when it comes to publishers
 

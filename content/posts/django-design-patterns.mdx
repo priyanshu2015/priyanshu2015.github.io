@@ -17,7 +17,7 @@ seoDescription: "Design patterns for structuring a Django project, from one app 
 
 ## 1. Starting with a very basic design pattern
 
-![A basic Django design pattern: one project serving a single domain](/images/blogs/django_design_patterns/1.png)
+![A basic Django design pattern: one project serving a single domain](/images/blogs/django_design_patterns/1.webp)
 
 In the above diagram,
 - there is 1 Django project with multiple apps
@@ -43,9 +43,9 @@ In the above diagram,
 
 ## 2. Multiple domains/subdomains linked to the same project
 
-![Multiple domains and subdomains routed to the same Django project](/images/blogs/django_design_patterns/2_1.png)
+![Multiple domains and subdomains routed to the same Django project](/images/blogs/django_design_patterns/2_1.webp)
 
-![Request routing across multiple domains mapped onto shared Django apps](/images/blogs/django_design_patterns/2_2.png)
+![Request routing across multiple domains mapped onto shared Django apps](/images/blogs/django_design_patterns/2_2.webp)
 
 - First of all you will have to route traffic according to domain/subdomain through reverse proxy(nginx or any other) to django app.
 - Now django app will have to internally route the traffic according to domain/subdomain. If in case you want to route traffic to apps associated to specific subdomain, then you can try `django-subdomains` python pip package(there are other alternatives too) or you can create your own internal router.
@@ -66,7 +66,7 @@ You can deploy this in 2 ways -
 
 ## 4. Deploying same code independently, to serve different functionality on both
 
-![The same Django codebase deployed independently, each deployment serving different functionality](/images/blogs/django_design_patterns/4.png)
+![The same Django codebase deployed independently, each deployment serving different functionality](/images/blogs/django_design_patterns/4.webp)
 
 in project’s urls.py disabling some app URLs for server 1 and some in server 2.
 
@@ -79,7 +79,7 @@ You can deploy in this fashion in a lot of ways -
 
 ## 5. Using a different user table to server multiple user types
 
-![Separate user tables backing multiple user types in one Django project](/images/blogs/django_design_patterns/5.png)
+![Separate user tables backing multiple user types in one Django project](/images/blogs/django_design_patterns/5.webp)
 
 There are multiple ways to handle it:
 - Making a separate user table in a database, then making a custom authentication backend
@@ -93,8 +93,8 @@ There are multiple ways to handle it:
 
 ## 6. Using Microservice Architecture
 
-![Django services split along a microservice architecture](/images/blogs/django_design_patterns/6_1.png)
-![Inter-service communication between the split Django microservices](/images/blogs/django_design_patterns/6_2.png)
+![Django services split along a microservice architecture](/images/blogs/django_design_patterns/6_1.webp)
+![Inter-service communication between the split Django microservices](/images/blogs/django_design_patterns/6_2.webp)
 
 - For communication between 2 microservices, you can use following ways:
     - Remote Procedure Calls(RPC)

@@ -22,6 +22,8 @@ export type PostMeta = {
   seoDescription?: string;
   /** ISO 8601. Sortable and safe for <time datetime>. */
   date: string;
+  /** ISO 8601. Set when a post is meaningfully edited after publishing; feeds sitemap lastmod and dateModified. */
+  updated?: string;
   image?: string;
   tags: string[];
   /** `section: research` lists the post under Financial research instead of Writing. */
@@ -54,6 +56,7 @@ function parseFile(filename: string): Post {
     seoTitle: data.seoTitle ? String(data.seoTitle).trim() : undefined,
     seoDescription: data.seoDescription ? String(data.seoDescription).trim() : undefined,
     date: date.toISOString(),
+    updated: data.updated ? new Date(data.updated).toISOString() : undefined,
     image: data.image ? String(data.image) : undefined,
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     section: data.section === "research" ? "research" : undefined,

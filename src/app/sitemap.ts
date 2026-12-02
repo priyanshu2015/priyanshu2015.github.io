@@ -8,7 +8,9 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
-  const latest = posts[0]?.date ?? new Date().toISOString();
+  // The newest edit or publish date across all posts. Pages that aren't posts share it.
+  const latest =
+    posts.map((p) => p.updated ?? p.date).sort().at(-1) ?? new Date().toISOString();
 
   // Trailing slashes throughout: next.config sets trailingSlash: true, so the canonical
   // URL of every page ends in "/". A sitemap entry without one points at a URL that
@@ -58,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...posts.map((post) => ({
       url: `${DATA.url}/blog/${post.slug}/`,
-      lastModified: post.date,
+      lastModified: post.updated ?? post.date,
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),
