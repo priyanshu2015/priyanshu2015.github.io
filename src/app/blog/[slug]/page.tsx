@@ -7,6 +7,8 @@ import rehypePrettyCode from "rehype-pretty-code";
 import rehypeSlug from "rehype-slug";
 import remarkGfm from "remark-gfm";
 import { getAllPosts, getPostBySlug, formatDate, readingTime } from "@/lib/posts";
+import { extractToc } from "@/lib/toc";
+import { PostToc } from "@/components/post-toc";
 import { mdxComponents } from "@/components/mdx/mdx-components";
 import { blogPostingJsonLd, breadcrumbJsonLd, postImage, serializeJsonLd } from "@/lib/json-ld";
 import { DATA } from "@/data/resume";
@@ -82,8 +84,11 @@ export default async function PostPage({
       ? { name: "Financial research", path: "/research/" }
       : { name: "Writing", path: "/blog/" };
 
+  // Only long posts (about 2,500 words and up) get a contents list; short ones don't need a map.
+  const toc = post.content.split(/\s+/).length >= 2500 ? extractToc(post.content) : [];
+
   return (
-    <article>
+    <article className="relative">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -133,7 +138,9 @@ export default async function PostPage({
         ) : null}
       </header>
 
-      <div className="prose max-w-none dark:prose-invert prose-headings:font-semibold prose-headings:tracking-tight prose-a:font-normal prose-a:underline-offset-2 prose-img:rounded-md prose-img:border">
+      {toc.length >= 5 ? <PostToc items={toc} /> : null}
+
+      <div className="prose max-w-none dark:prose-invert prose-headings:scroll-mt-6 prose-headings:font-semibold prose-headings:tracking-tight prose-a:font-normal prose-a:underline-offset-2 prose-img:rounded-md prose-img:border">
         <MDXRemote
           source={post.content}
           components={mdxComponents}
