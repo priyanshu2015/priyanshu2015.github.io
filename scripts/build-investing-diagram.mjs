@@ -150,7 +150,7 @@ parts.push(
 y = mergeY;
 b = next(["2. How big a fall can I take?", "In % and in rupees. This sets the risk"], "yellow", mergeY);
 b = next(["3. Split the money", "Equity, debt, gold, plus cash", "waiting for a good chance"], "green", b.bottom);
-b = next(["4. Split the equity", "Index fund core, a flexi cap fund,", "direct stocks I can track"], "green", b.bottom);
+b = next(["4. Split the equity", "Start with an index fund, add", "other funds and stocks as I learn"], "green", b.bottom);
 b = next(["5. Outside India", "Start from world weights, tilt to home:", "roughly 10 to 20% of equity"], "green", b.bottom);
 b = next(["6. Keep it moving", "Yearly check, 5 point gap,", "fix it with new money first"], "green", b.bottom);
 
