@@ -15,7 +15,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: `${DATA.url}/sitemap.xml`,
+    sitemap: [`${DATA.url}/sitemap.xml`, `${DATA.url}/sitemap.txt`],
     host: DATA.url,
   };
 }
