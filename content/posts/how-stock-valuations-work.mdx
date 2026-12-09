@@ -4,7 +4,7 @@ seoTitle: "Why a high P/E can make sense"
 description: |
   Return on capital, business stage, PEG, the two-stage formula and reverse DCF explained simply, with the maths behind 85x to 100x stocks.
 date: 2026-11-28
-updated: 2026-12-03
+updated: 2026-12-09
 tags: ["Valuation"]
 section: research
 draft: false
@@ -15,6 +15,34 @@ Most of us think a 15x P/E is cheap and 80x is crazy expensive. But in real life
 That's because a P/E isn't decided by the sector name. It depends on the type of business, its stage of life, its return on capital (ROCE), and how many years it can delay its growth slowdown.
 
 These are the ideas that helped me understand it. Not investment advice, and I can be wrong.
+
+## Which ratio should I use in the first place?
+
+A ratio is only useful if its denominator reflects how the company makes money.
+
+| Business | Where I start | What I cross-check |
+|---|---|---|
+| Stable profitable company | Forward P/E and forward PEG | EPS revisions, cash conversion, growth duration |
+| Banks and regulated lenders | P/B and sustainable ROE | Normalised P/E, NIM, credit costs, capital, asset quality |
+| Capital-intensive industrial / telecom | EV/EBITDA | Capex, depreciation, net debt, EV/EBIT, ROCE and free cash flow |
+| Cyclical metals / chemicals | Mid-cycle EV/EBITDA or normalised P/E | Realised prices, capacity, spreads, cash and balance sheet |
+| Early loss-making software | EV/revenue only as context | Unit economics, recurring sales, dilution and credible path to free cash flow |
+
+**ROE and ROCE are return measures, not price multiples.** ROE = net earnings ÷ average shareholders' equity. ROCE is usually EBIT ÷ capital employed; definitions differ (some use average capital or after-tax ROIC). For non-financial companies, after-tax ROIC and reinvestment needs help test whether growth creates value. For lenders, debt is part of their operating business, so EV/EBITDA and conventional ROCE are usually less meaningful.
+
+A 15x forward P/E means estimated forward earnings yield is 6.67%. That is earnings per rupee of price, not a guaranteed cash distribution. A bond yield and equity earnings yield are not apples-to-apples: compare growth, duration, risk and the currency.
+
+### Banks: how much ROE would justify the P/B?
+
+In a simplified stable-growth equity model:
+
+**Justified P/B = (sustainable ROE − growth) ÷ (cost of equity − growth).**
+
+If a bank sustainably earns 20% ROE, long-run growth is 6% and the illustrative required equity return is 13%, justified P/B is 2x. If normalised ROE falls to 16%, the multiple is 1.43x. Alternatively, at 2x book, the price requires 6% + 2 × (13% − 6%) = 20% ROE.
+
+This assumes clean-surplus accounting, stable returns, growth supported by retention and cost of equity above growth. Use a range of inputs and adjusted book value for asset-quality risks. Today's exceptionally low provisions are not necessarily sustainable. The [banking analysis](/blog/how-to-analyse-banking-stocks/#5-pb-or-pe-use-both-but-for-different-jobs) shows actual valuation percentiles and an earnings sensitivity.
+
+For company and sector valuation comparisons, see [my December market thesis](/blog/india-global-market-outlook-december-2026/).
 
 ## 1. The engine behind valuation: return on capital
 
@@ -75,11 +103,11 @@ A company with 30% ROCE needs to put back only 12 ÷ 30 = **40% of its profit** 
 
 The Gordon Growth Model puts this in one line:
 
-**P/E = (1 − growth ÷ ROCE) ÷ (return you want − growth)**
+**Justified forward P/E = (1 − growth ÷ sustainable ROE) ÷ (cost of equity − growth)**
 
-This is a P/E version of the [value driver formula in McKinsey's *Valuation*](https://www.fm-magazine.com/news/2022/aug/value-meaning-measurement/), the standard book used by corporate finance teams. The "growth ÷ ROCE" part is the share of profit that has to go back in. McKinsey's own condition applies too: growth adds value only when the return on capital is higher than the return investors want.
+This is the equity version of a constant-growth dividend model. The growth ÷ ROE term is the required retention ratio under stable book-value returns. The [McKinsey value-driver framework](https://www.fm-magazine.com/news/2022/aug/value-meaning-measurement/) uses after-tax operating profit, ROIC and the weighted average cost of capital for enterprise value. Do not mix pre-tax EBIT-based ROCE with net EPS or cost of equity. In the numerical examples I use a simplified debt-free business where the stated return on capital is an after-tax return on reinvested equity, assumed equal to ROE. In real companies reconcile tax, debt, and incremental returns explicitly.
 
-With 30% ROCE and 12% growth, it gives (1 − 0.4) ÷ (0.14 − 0.12) = **30x** if you want 14% a year, and 25x if you want about 14.4%. Not 12x.
+With 30% sustainable ROE and 12% growth, it gives (1 − 0.4) ÷ (0.14 − 0.12) = **30x** if you want 14% a year, and 25x if you want about 14.4%. Not 12x.
 
 ## 4. Why a PEG of 3 or 4 can also make sense
 

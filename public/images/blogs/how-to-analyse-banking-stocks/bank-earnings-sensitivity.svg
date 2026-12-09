@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="356" viewBox="0 0 720 356" role="img" aria-labelledby="title desc"><title id="title">Loan growth does not guarantee profit growth</title><desc id="desc">Fictional bank · 10% growth in average earning assets and loans</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="718" height="354" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="26" y="32" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">MARKET RESEARCH</text>
+<text x="26" y="63" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#172033">Loan growth does not guarantee profit growth</text>
+<text x="26" y="90" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#64748b">Fictional bank · 10% growth in average earning assets and loans</text>
+<text x="26" y="137" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172033">Before hike</text>
+<rect x="278" y="118" width="288" height="24" rx="4" fill="#94a3b8" stroke="none"/>
+<text x="573" y="136" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#94a3b8">₹16 cr</text>
+<text x="26" y="181" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172033">Margin holds</text>
+<rect x="278" y="162" width="343.8" height="24" rx="4" fill="#0d9488" stroke="none"/>
+<text x="628.8" y="180" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#0d9488">₹19.1 cr</text>
+<text x="26" y="225" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172033">−20bp NIM / +25bp loss cost</text>
+<rect x="278" y="206" width="264.59999999999997" height="24" rx="4" fill="#d97706" stroke="none"/>
+<text x="549.5999999999999" y="224" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#d97706">₹14.7 cr</text>
+<text x="26" y="269" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#172033">−40bp NIM / +50bp loss cost</text>
+<rect x="278" y="250" width="185.4" height="24" rx="4" fill="#b45309" stroke="none"/>
+<text x="470.4" y="268" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#b45309">₹10.3 cr</text>
+<line x1="26" y1="313" x2="694" y2="313" stroke="#d9e1eb" stroke-width="1.5"/>
+<text x="26" y="339" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">Illustrative pre-tax profit; assumptions and formula in article.</text>
+</svg>

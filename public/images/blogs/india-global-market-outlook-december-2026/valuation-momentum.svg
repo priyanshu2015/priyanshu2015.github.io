@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 720 540" role="img" aria-labelledby="title desc"><title id="title">Valuation vs trend: not all leaders are cheap</title><desc id="desc">4 Dec 2026 · historical multiple percentile vs trend score</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="718" height="538" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="26" y="32" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">MARKET RESEARCH</text>
+<text x="26" y="63" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#172033">Valuation vs trend: not all leaders are cheap</text>
+<text x="26" y="90" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#64748b">4 Dec 2026 · historical multiple percentile vs trend score</text>
+<line x1="95.0" y1="117" x2="95.0" y2="458" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="95" y1="458.0" x2="666" y2="458.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="95.0" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">0</text>
+<text x="85" y="463.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">0</text>
+<line x1="237.75" y1="117" x2="237.75" y2="458" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="95" y1="372.75" x2="666" y2="372.75" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="237.75" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">25</text>
+<text x="85" y="377.75" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">25</text>
+<line x1="380.5" y1="117" x2="380.5" y2="458" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="95" y1="287.5" x2="666" y2="287.5" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="380.5" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">50</text>
+<text x="85" y="292.5" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">50</text>
+<line x1="523.25" y1="117" x2="523.25" y2="458" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="95" y1="202.25" x2="666" y2="202.25" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="523.25" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">75</text>
+<text x="85" y="207.25" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">75</text>
+<line x1="666.0" y1="117" x2="666.0" y2="458" stroke="#e2e8f0" stroke-width="1.5"/>
+<line x1="95" y1="117.0" x2="666" y2="117.0" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="666.0" y="480" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">100</text>
+<text x="85" y="122.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">100</text>
+<line x1="380.5" y1="117" x2="380.5" y2="458" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="95" y1="287.5" x2="666" y2="287.5" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 5"/>
+<circle cx="209.2" cy="130.64" r="6" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<text x="199.2" y="119.63999999999999" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#2563eb">Bank</text>
+<circle cx="517.54" cy="144.27999999999997" r="6" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<text x="526.54" y="162.27999999999997" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#2563eb">PSU Bank</text>
+<circle cx="272.01" cy="174.97000000000003" r="6" fill="#2563eb" stroke="white" stroke-width="1.5"/>
+<text x="262.01" y="192.97000000000003" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#2563eb">Financials</text>
+<circle cx="620.32" cy="117.0" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="612.32" y="136.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">Pharma</text>
+<circle cx="357.66" cy="157.92000000000002" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="367.66" y="147.92000000000002" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">IT</text>
+<circle cx="391.92" cy="215.89" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="381.92" y="234.89" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">Auto</text>
+<circle cx="414.76" cy="215.89" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="425.76" y="234.89" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">FMCG</text>
+<circle cx="232.04" cy="130.64" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="242.04" y="120.63999999999999" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">Realty</text>
+<circle cx="277.72" cy="444.36" r="6" fill="#0d9488" stroke="white" stroke-width="1.5"/>
+<text x="287.72" y="434.36" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#0d9488">Metal</text>
+<text x="380" y="505" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Valuation percentile (0 = lower, 100 = higher)</text>
+<text x="14" y="105" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#475569">Trend ↑</text>
+<text x="26" y="527" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#64748b">Source: Tipsheet. Blue = P/B percentile; teal = P/E percentile.</text>
+</svg>

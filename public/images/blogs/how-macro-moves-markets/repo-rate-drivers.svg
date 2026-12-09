@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="595" viewBox="0 0 720 595" role="img" aria-labelledby="title desc"><title id="title">What moves the RBI repo rate?</title><desc id="desc">Four inputs can move inflation and growth in different directions.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5"/></marker></defs>
+<rect x="1" y="1" width="718" height="593" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="26" y="32" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">MARKET RESEARCH</text>
+<text x="26" y="63" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#172033">What moves the RBI repo rate?</text>
+<text x="26" y="90" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#64748b">Four inputs can move inflation and growth in different directions.</text>
+<rect x="26" y="116" width="326" height="94" rx="9" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="189.0" y="143.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172033">Crude oil &amp; INR</text>
+<text x="189.0" y="168.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">USD oil × ₹ per dollar</text>
+<text x="189.0" y="193.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Import / transport cost</text>
+<rect x="368" y="116" width="326" height="94" rx="9" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="531.0" y="143.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172033">Food supply</text>
+<text x="531.0" y="168.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Rain, El Niño, harvest</text>
+<text x="531.0" y="193.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Food inflation</text>
+<rect x="26" y="244" width="326" height="94" rx="9" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="189.0" y="271.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172033">Domestic demand</text>
+<text x="189.0" y="296.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Jobs, wages, loans, spending</text>
+<text x="189.0" y="321.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Output gap / core costs</text>
+<rect x="368" y="244" width="326" height="94" rx="9" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="531.0" y="271.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#172033">Global &amp; local liquidity</text>
+<text x="531.0" y="296.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Fed, yields, FX, credit</text>
+<text x="531.0" y="321.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Financial conditions</text>
+<polyline points="189,210 189,227 360,227 360,362" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="531,210 531,227 360,227" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="189,338 189,362 360,362" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="531,338 531,362 360,362" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="360,362 360,386" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="95" y="386" width="530" height="61" rx="9" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="360.0" y="409.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#92400e">Inflation outlook + output gap</text>
+<text x="360.0" y="434.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Against target and estimated potential</text>
+<polyline points="360,447 360,467" fill="none" stroke="#64748b" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="105" y="467" width="510" height="60" rx="9" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="360.0" y="490.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#1748ad">MPC: policy rate &amp; stance</text>
+<text x="360.0" y="515.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#475569">Neutral rate + judgement on risks</text>
+<line x1="26" y1="552" x2="694" y2="552" stroke="#d9e1eb" stroke-width="1.5"/>
+<text x="26" y="578" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">A Taylor-style framework, not the RBI’s mechanical decision rule.</text>
+</svg>
