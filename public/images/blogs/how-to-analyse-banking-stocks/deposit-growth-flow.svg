@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="580" viewBox="0 0 600 580" role="img" aria-labelledby="title desc"><title id="title">Do higher rates grow deposits?</title><desc id="desc">Higher deposit rates can attract funds or shift savings into fixed deposits, while higher lending rates may slow credit and deposit creation. Deposit growth and funding quality must be assessed separately.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect x="1" y="1" width="598" height="578" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="24" y="30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">INVESTMENT FRAMEWORK</text>
+<text x="24" y="60" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172033">Do higher rates grow deposits?</text>
+<rect x="130" y="84" width="340" height="64" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="300.0" y="122.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">RBI hikes repo</text>
+<polyline points="300,148 300,166" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,166 158,166 158,184" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="300,166 442,166 442,184" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="184" width="268" height="84" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="208.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">FD rates may rise</text>
+<text x="158.0" y="232.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Deposits may look more</text>
+<text x="158.0" y="256.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">attractive to savers</text>
+<rect x="308" y="184" width="268" height="84" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="442.0" y="208.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">Loan rates may rise</text>
+<text x="442.0" y="232.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Loan demand and new</text>
+<text x="442.0" y="256.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">credit may slow</text>
+<polyline points="158,268 158,302" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="442,268 442,302" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="302" width="268" height="102" rx="10" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="158.0" y="323.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172033">Funding mix shifts</text>
+<text x="158.0" y="347.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">New funds may arrive;</text>
+<text x="158.0" y="371.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">CASA may shift to FDs</text>
+<text x="158.0" y="395.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">without new deposits</text>
+<rect x="308" y="302" width="268" height="102" rx="10" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="442.0" y="323.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172033">Deposit creation</text>
+<text x="442.0" y="347.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Slower lending can</text>
+<text x="442.0" y="371.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">slow new deposits</text>
+<text x="442.0" y="395.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">across the system</text>
+<polyline points="158,404 158,425 300,425" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="442,404 442,425 300,425" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,425 300,450" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="74" y="450" width="452" height="70" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="300.0" y="479.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">Track quantity AND quality</text>
+<text x="300.0" y="503.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Deposit growth, CASA mix, funding cost</text>
+<path d="M24 536H576" stroke="#d9e1eb"/>
+<text x="300" y="563" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">Individual-bank deposit inflows ≠ system-wide deposit creation.</text>
+</svg>

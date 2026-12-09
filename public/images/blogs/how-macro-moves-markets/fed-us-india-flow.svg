@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600" role="img" aria-labelledby="title desc"><title id="title">Fed surprises: US vs India</title><desc id="desc">A Fed path that is softer or more restrictive than expected transmits via US yields and dollar to US equity valuations and Indian foreign flows and the rupee.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect x="1" y="1" width="598" height="598" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="24" y="30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">INVESTMENT FRAMEWORK</text>
+<text x="24" y="60" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172033">Fed surprises: US vs India</text>
+<rect x="92" y="84" width="416" height="70" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="300.0" y="113.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">Fed path vs market expectations</text>
+<text x="300.0" y="137.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Compare with futures before the decision</text>
+<polyline points="300,154 300,174" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,174 158,174 158,192" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="300,174 442,174 442,192" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="192" width="268" height="92" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="220.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">Fewer hikes than priced</text>
+<text x="158.0" y="244.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Yields may ease;</text>
+<text x="158.0" y="268.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">dollar may soften</text>
+<rect x="308" y="192" width="268" height="92" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="442.0" y="220.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">More hikes than priced</text>
+<text x="442.0" y="244.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Yields may rise;</text>
+<text x="442.0" y="268.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">dollar may strengthen</text>
+<polyline points="158,284 158,319" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="442,284 442,319" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="319" width="268" height="94" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="348.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">US equities</text>
+<text x="158.0" y="372.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Valuation relief if</text>
+<text x="158.0" y="396.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">earnings hold up</text>
+<rect x="308" y="319" width="268" height="94" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="442.0" y="348.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">US equities</text>
+<text x="442.0" y="372.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Pressure on expensive</text>
+<text x="442.0" y="396.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">growth and AI multiples</text>
+<rect x="24" y="445" width="268" height="92" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="473.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">Indian equities</text>
+<text x="158.0" y="497.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Rupee and foreign flows</text>
+<text x="158.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">may find support</text>
+<rect x="308" y="445" width="268" height="92" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="442.0" y="473.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">Indian equities</text>
+<text x="442.0" y="497.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">FX and foreign flows</text>
+<text x="442.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">may face pressure</text>
+<path d="M24 556H576" stroke="#d9e1eb"/>
+<text x="300" y="583" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">India also depends on RBI policy, earnings and relative valuations.</text>
+<polyline points="24,238 13,238 13,491 24,491" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="576,238 587,238 587,491 576,491" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+</svg>

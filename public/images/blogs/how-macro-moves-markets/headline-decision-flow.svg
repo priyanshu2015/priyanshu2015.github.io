@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="625" viewBox="0 0 600 625" role="img" aria-labelledby="title desc"><title id="title">From headline to decision</title><desc id="desc">Decide whether a new event changes expectations, earnings or risk. If it does not, maintain plan. If it does, update estimates and valuation, then review if thesis holds or breaks.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect x="1" y="1" width="598" height="623" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="24" y="30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">INVESTMENT FRAMEWORK</text>
+<text x="24" y="60" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172033">From headline to decision</text>
+<rect x="106" y="84" width="388" height="66" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="300.0" y="123.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">New market headline</text>
+<polyline points="300,150 300,182" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="90" y="182" width="420" height="82" rx="10" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="300.0" y="217.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172033">Does it change my thesis?</text>
+<text x="300.0" y="241.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Earnings, risk, or allocation constraints?</text>
+<polyline points="300,264 300,286" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,286 132,286 132,322" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="300,286 430,286 430,322" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="110" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#166534">NO</text>
+<text x="453" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#92400e">YES</text>
+<rect x="24" y="322" width="216" height="94" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="132.0" y="351.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">No action</text>
+<text x="132.0" y="375.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Keep SIP / allocation</text>
+<text x="132.0" y="399.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">plan if suitable</text>
+<rect x="260" y="322" width="316" height="94" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="418.0" y="351.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">Recheck the numbers</text>
+<text x="418.0" y="375.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Forward EPS, valuation,</text>
+<text x="418.0" y="399.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">balance sheet and risk</text>
+<polyline points="418,416 418,438" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="418,438 158,438 158,467" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="418,438 442,438 442,467" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="467" width="268" height="96" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="497.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">Thesis intact</text>
+<text x="158.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Review position size;</text>
+<text x="158.0" y="545.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">add in planned phases</text>
+<rect x="308" y="467" width="268" height="96" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="442.0" y="497.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">Thesis impaired</text>
+<text x="442.0" y="521.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Reassess, trim or exit</text>
+<text x="442.0" y="545.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">if evidence warrants</text>
+<path d="M24 581H576" stroke="#d9e1eb"/>
+<text x="300" y="608" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">A price fall alone is neither a buy signal nor an exit signal.</text>
+</svg>

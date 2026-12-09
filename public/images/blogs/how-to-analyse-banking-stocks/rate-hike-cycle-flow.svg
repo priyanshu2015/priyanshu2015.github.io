@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="620" viewBox="0 0 600 620" role="img" aria-labelledby="title desc"><title id="title">The bank rate-hike cycle</title><desc id="desc">Faster loan repricing may initially lift net interest margin. As term deposits renew at higher rates, funding costs catch up; slower lending and credit stress may weaken earnings.</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#64748b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs><rect x="1" y="1" width="598" height="618" rx="14" fill="#fff" stroke="#d9e1eb"/>
+<text x="24" y="30" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#2563eb">INVESTMENT FRAMEWORK</text>
+<text x="24" y="60" text-anchor="start" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#172033">The bank rate-hike cycle</text>
+<rect x="130" y="84" width="340" height="64" rx="10" fill="#e8f0ff" stroke="#b8cdf6"/>
+<text x="300.0" y="122.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#1748ad">RBI hikes repo</text>
+<polyline points="300,148 300,169" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,169 158,169 158,190" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<polyline points="300,169 442,169 442,190" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="24" y="190" width="268" height="94" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="158.0" y="219.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">Asset repricing</text>
+<text x="158.0" y="243.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Floating loan yields</text>
+<text x="158.0" y="267.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">can rise quickly</text>
+<rect x="308" y="190" width="268" height="94" rx="10" fill="#f3f6fa" stroke="#d9e1eb"/>
+<text x="442.0" y="219.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#172033">Deposit repricing</text>
+<text x="442.0" y="243.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Existing term deposits</text>
+<text x="442.0" y="267.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">reset at maturity</text>
+<polyline points="158,284 158,317 300,317" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="442,284 442,317 300,317" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="300,317 300,340" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="96" y="340" width="408" height="72" rx="10" fill="#ecf8f2" stroke="#a5d9bb"/>
+<text x="300.0" y="370.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#166534">Early margin window</text>
+<text x="300.0" y="394.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">NIM may improve if yields rise faster</text>
+<polyline points="300,412 300,449" fill="none" stroke="#64748b" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="62" y="449" width="476" height="110" rx="10" fill="#fff5e3" stroke="#e9cea1"/>
+<text x="300.0" y="474.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#92400e">Later in the cycle</text>
+<text x="300.0" y="498.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">Costlier renewals may squeeze NIM;</text>
+<text x="300.0" y="522.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">slower credit and rising slippages</text>
+<text x="300.0" y="546.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#475569">can weaken earnings</text>
+<path d="M24 576H576" stroke="#d9e1eb"/>
+<text x="300" y="603" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#64748b">The timing is bank-specific; the sequence is not guaranteed.</text>
+</svg>
