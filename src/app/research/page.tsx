@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getResearchPosts } from "@/lib/posts";
+import { formatDate, getResearchPosts } from "@/lib/posts";
 import { getAllSkills } from "@/lib/skills";
-import { PostList } from "@/components/post-list";
+import { FinancePostList } from "@/components/finance-post-list";
 import { SkillDownload } from "@/components/skill-download";
 import { breadcrumbJsonLd, collectionJsonLd, serializeJsonLd } from "@/lib/json-ld";
 
@@ -81,7 +81,7 @@ export default function ResearchPage() {
 
       <section aria-labelledby="articles-h">
         <h2 id="articles-h" className="mb-2 text-lg font-semibold tracking-tight">Articles</h2>
-        <PostList posts={posts} />
+        <FinancePostList posts={posts.map(({ slug, title, date, tags }) => ({ slug, title, date, tags, dateLabel: formatDate(date) }))} />
       </section>
     </>
   );

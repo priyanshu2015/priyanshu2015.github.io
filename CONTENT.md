@@ -79,7 +79,10 @@ flip it to `false`.
 ## Financial research
 
 **Article:** add a post as above, with `section: research` in the frontmatter. It's listed
-on `/research/` instead of `/blog/` (the URL stays `/blog/<slug>/`).
+on `/research/` instead of `/blog/` (the URL stays `/blog/<slug>/`). Add relevant tags
+(e.g. `Macro`, `Interest Rates`, `Banking`, `Valuation`, `Portfolio Strategy`); the Finance
+page automatically creates topic filters and article counts from published posts. Article
+tags link back to the filtered Finance list.
 
 **Skill:** drop the unzipped skill folder into `content/skills/`, so that
 `content/skills/<slug>/SKILL.md` exists. Each `## ` heading becomes a step on its page, and

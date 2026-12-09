@@ -128,7 +128,21 @@ export default async function PostPage({
           {post.tags.length > 0 ? (
             <>
               <span aria-hidden>·</span>
-              <span>{post.tags.join(", ")}</span>
+              {post.section === "research" ? (
+                <span className="flex flex-wrap gap-x-2 gap-y-1">
+                  {post.tags.map((tag) => (
+                    <Link
+                      key={tag}
+                      href={`/research/?tag=${encodeURIComponent(tag)}#articles-h`}
+                      className="rounded border px-1.5 py-0.5 transition-colors hover:border-link hover:text-link"
+                    >
+                      {tag}
+                    </Link>
+                  ))}
+                </span>
+              ) : (
+                <span>{post.tags.join(", ")}</span>
+              )}
             </>
           ) : null}
         </div>
