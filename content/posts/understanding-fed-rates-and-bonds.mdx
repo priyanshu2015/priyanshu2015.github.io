@@ -1,0 +1,278 @@
+---
+title: "Understanding Fed rates, bonds and what is already priced in"
+seoTitle: "Fed rate hikes explained: Treasury bond prices, yields, term premium and market expectations"
+description: |
+  Why US 10-year yields fell after the December 2026 Fed hike, how bonds actually trade, how to calculate their returns and term premium, and what this means for stocks, foreign flows and gold.
+date: 2026-12-11
+tags: ["Macro", "Investing"]
+section: research
+draft: false
+---
+
+On 9 December 2026, the Fed increased interest rates by 25 basis points. Yet the US 10-year Treasury yield fell from 5.01% the previous day to 4.92%.
+
+If interest rates are increasing, why are people buying bonds and bringing their yields down? And if government bonds are already offering close to 5%, should we expect foreign investors to suddenly sell Indian equities?
+
+To answer these questions, we first need to understand what the Fed controls, what bond investors actually buy, and what the market had already expected before the meeting.
+
+*Market data in this article is as of 10 December 2026.*
+
+## 1. What are Fed rates?
+
+The Federal Reserve (Fed) is the central bank of the US. Its monetary policy committee, the FOMC, sets a target range for the federal funds rate: the overnight rate at which eligible financial institutions lend reserve balances to one another.
+
+On 9 December, the [FOMC raised that range](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) from 3.75–4.00% to 4.00–4.25%. That's an increase of 25 basis points, or 0.25 percentage points. The midpoint is 4.125%.
+
+Why hike? The Fed wants inflation to return to its 2% PCE target. Higher borrowing costs can slow spending and investment, reducing inflation pressure over time. But higher rates can also hurt growth and earnings. The Fed has to balance price stability with maximum employment.
+
+**The Fed sets the overnight rate, not the 10-year government bond yield.** The latter is determined by the bond market.
+
+## 2. What exactly is a bond?
+
+A government bond is a loan you give to the government. In return, the government agrees to pay interest and repay the face value at maturity.
+
+Take a real bond: the US Treasury note first auctioned on 10 November 2026, CUSIP 91282CRX1.
+
+| What you own | Details |
+|---|---:|
+| Face value in this example | $1,000 |
+| Fixed annual coupon rate | 5.00% |
+| Interest payment every six months | $25 |
+| Maturity | 15 November 2036 |
+| Principal repaid at maturity | $1,000 |
+
+Source: [US Treasury's original auction result](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261110_1.pdf). US 10-year securities are technically called Treasury *notes*; I use bonds here in the broader sense.
+
+If the Fed hikes next month, your $25 payment does not increase. If the Fed cuts rates, it does not decrease either. The payments are fixed; the price someone is willing to pay for those payments is not.
+
+### How can I trade a bond without waiting ten years?
+
+The government issues bonds through auctions in the primary market. Once those securities exist, investors can sell them to one another in the secondary market, mainly through dealers and electronic trading platforms rather than a single stock-style exchange.
+
+If I sell my bond to you, I receive the sale proceeds. The government owes the remaining contractual payments to the new holder. It doesn't borrow the money again just because we traded.
+
+Can I sell it before maturity? Yes, at the market price available to me. That also means I may incur a loss if yields have risen since I bought it.
+
+### Why does the 10-year bond keep trading if it expires?
+
+An individual bond does expire. A bond issued in 2024 and maturing in 2034 has only eight years left in 2026. Its maturity never resets.
+
+The government issues new bonds to fund its deficit and refinance maturing debt. In the US, new 10-year notes are normally auctioned in February, May, August and November; the Treasury also sells additional amounts of existing issues through reopenings in other months. See [TreasuryDirect's issuance schedule and terms](https://www.treasurydirect.gov/marketable-securities/treasury-notes/).
+
+![Three separate government bonds retain their original maturity dates while new securities refresh the near-10-year benchmark](/images/blogs/understanding-fed-rates-and-bonds/bond-rolling.svg)
+
+A reopening is not a new ten-year clock. In fact, the 8 December auction sold more of the November 2036 note with about nine years and eleven months remaining.
+
+When you see the US 10-year yield on a chart, you are usually looking at either the actively traded benchmark note or the Treasury's [constant-maturity par yield](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve), estimated from market quotations for a fixed ten-year maturity. That reference can keep updating indefinitely even though every individual bond eventually matures.
+
+## 3. How can two people own the same bond but earn different returns?
+
+Imagine we both buy a $1,000 face-value note paying a 5% coupon, with exactly ten years left and the next coupon due in six months.
+
+| Purchase price | Annual coupon | Current yield | Yield to maturity |
+|---|---:|---:|---:|
+| $930 | $50 | 5.38% | 5.94% |
+| $1,000 | $50 | 5.00% | 5.00% |
+| $1,070 | $50 | 4.67% | 4.14% |
+
+All three investors receive $25 every six months and $1,000 at maturity. The investor who paid $930 also makes $70 when the principal is repaid. The investor who paid $1,070 loses $70 on that repayment, offsetting part of the coupon income.
+
+That's why the lower-priced bond offers a higher **yield to maturity (YTM)**.
+
+![Calculated price of a ten-year note with a 5 percent fixed coupon as its market yield varies; higher yields mean lower prices](/images/blogs/understanding-fed-rates-and-bonds/price-yield.svg)
+
+Don't confuse these three numbers:
+
+- **Coupon rate:** annual contractual interest divided by face value.
+- **Current yield:** annual coupon divided by today's purchase price. It ignores the gain or loss on principal.
+- **Yield to maturity:** the annualised discount rate that equates the price paid with all remaining coupon payments and the principal repayment.
+
+### How is YTM calculated?
+
+For a $1,000 note with twenty semiannual payments of $25, solve the following equation for the annual quoted yield y:
+
+```text
+Price = 25/(1+y/2) + 25/(1+y/2)^2 + ...
+        + 1,025/(1+y/2)^20
+```
+
+At a yield of 4.9%, the calculated price is about $1,007.83. In a spreadsheet you can use `=RATE(20,25,-1007.83,1000)*2` to reverse the calculation. This assumes settlement on a coupon date, no fees or taxes and exactly ten years remaining. Between coupon dates, the calculation accounts for accrued interest and fractional coupon periods.
+
+If you buy at that price and hold until maturity, later market fluctuations don't change your original YTM or the promised cash flows. To realise the quoted yield as a compounded annual return on your money, you also need to reinvest coupons at that yield; realised returns can differ if you reinvest at lower rates, sell early or pay taxes and fees.
+
+### A real example from the December auction
+
+| Same security, 5% coupon | 10 Nov: original auction | 8 Dec: reopening |
+|---|---:|---:|
+| Amount offered | $42 billion | $39 billion |
+| Clean price per $100 face value | $99.843952 | $100.169900 |
+| Auction yield | 5.020% | 4.977% |
+
+Sources: [10 November result](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261110_1.pdf) and [8 December result](https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261208_2.pdf).
+
+The coupon and maturity are identical in both auctions. The price and yield are not. These are auction results, not secondary-market closing prices. The Treasury reports accrued interest separately.
+
+## 4. Why do bond prices react before a Fed hike?
+
+Suppose the ten-year yield is 4.5% and the overnight rate is 4%. News comes out suggesting the Fed will raise rates further than previously expected.
+
+If investors now expect better returns from repeatedly lending short-term money, a ten-year bond offering 4.5% becomes less attractive, assuming other expectations stay unchanged. Buyers demand a lower price, or sellers accept one. That lower price raises the bond's yield.
+
+Once the market finds a price where buyers and sellers agree, trading continues at that new level. Buying does not necessarily mean the price must go back to where it started: for every executed purchase there is a sale. The price rises when buyers are willing to bid higher than the prevailing price.
+
+All of this can happen before the Fed actually hikes. In other words, the market makes the higher yield available to investors ahead of the decision.
+
+![Illustrative sequence: higher expected rates lower bond prices and raise yields before the hike, which causes little further repricing if it matches expectations](/images/blogs/understanding-fed-rates-and-bonds/pricing-expectations.svg)
+
+If the actual hike matches expectations, there is no mechanical reason for another round of selling or buying. If the Fed surprises with more tightening, bond prices could fall again. If it signals fewer hikes or earlier cuts, bond prices could rise.
+
+But there is an important catch: a ten-year investor cares about ten years, not just the next Fed meeting.
+
+## 5. Why can 10-year yields fall even when short-term rates rise?
+
+Suppose the market expects higher overnight rates for one year, followed by lower rates over the remaining nine years.
+
+A short-term investor is mainly interested in the first part. A ten-year investor is interested in the entire path. If they believe long-term yields will fall, they may prefer to secure today's bond return rather than wait until new bonds offer less.
+
+This is why the two-year yield is more useful for near-term policy expectations, while ten-year yields also reflect long-term growth, inflation and risk. Long bonds are also more sensitive to a given change in yield.
+
+### How did a 4.125% Fed rate translate into a roughly 4.9% ten-year yield?
+
+After two further 25 bp hikes, the Fed target range would be 4.50–4.75%, with a midpoint of 4.625%. So why is the ten-year yield even higher?
+
+A useful decomposition is:
+
+```text
+10-year yield ≈ average expected future short-term rates
+                + 10-year term premium
+```
+
+Term premium is compensation for the uncertainty of holding long-duration debt, including future interest rate and inflation risk. It varies with supply, demand and uncertainty; it can even be negative. A ten-year yield does not always trade above the current Fed rate.
+
+We cannot calculate the true term premium just by subtracting 4.125% or 4.625% from 4.9%. Neither is the expected average short-term rate for the next decade.
+
+### Use a model estimate rather than assuming a premium
+
+The [New York Fed's Adrian–Crump–Moench (ACM) model](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) estimates the two components using the Treasury curve and statistical estimates of rate dynamics. Its data includes fitted yields, expected short rates and term premia.
+
+The latest dated model observations I could verify were these, as reproduced by [Flash Finance from the NY Fed series](https://flashfinanceusa.com/data/treasury/treasury-term-premium/):
+
+| Date | Average expected short Treasury rates | Term premium | Model-fitted 10Y yield |
+|---|---:|---:|---:|
+| 7 Dec 2026 | 4.36% | 0.67% | 5.04% |
+| 8 Dec 2026 | 4.36% | 0.61% | 4.98% |
+
+![ACM model decomposition on 8 December: estimated 4.36 percent expected average short rates and 0.61 percent term premium, with a fitted ten-year yield of 4.98 percent](/images/blogs/understanding-fed-rates-and-bonds/term-premium.svg)
+
+The components are independently rounded. Using the displayed numbers on 8 December gives 4.36% + 0.61% = 4.97%, close to the fitted 4.98%.
+
+The observed constant-maturity *par* yield that day was 5.01%. The ACM fitted yield is a model-based zero-coupon measure, not the same instrument. Don't subtract a 7 December model premium from a 10 December market yield and call it the exact market-implied rate path. And don't assume 61 bp is a fixed or fair premium forever.
+
+### How would I estimate a fair yield myself?
+
+I would specify a future rate path, then add a reasonable term-premium assumption. For example, suppose expected average short rates are 4.6% for the first two years and 3.8% for the remaining eight:
+
+- Simple ten-year average = (2 × 4.6% + 8 × 3.8%) ÷ 10 = **3.96%**
+- With an assumed term premium of 0.61%, approximate yield = **4.57%**.
+
+If comparable market yields are near 4.9%, bonds offer more yield than this assumed path suggests. But I might be underestimating either future rates or risk compensation. This is a scenario, not a forecast of the actual fair value. For a more precise estimate use the full forward and discount curve.
+
+To check how many *upcoming hikes* are priced in, I would use Fed funds futures, not reverse-engineer them from the ten-year yield alone.
+
+## 6. What actually happened on 9 December 2026?
+
+### What was expected before the meeting?
+
+[Reuters reported before the decision](https://www.reuters.com/business/wall-street-sees-fed-walking-tightrope-rates-after-hikes-2026-12-09/) that Fed funds futures implied a peak around 4.71% in September 2027, followed by an implied rate near 4.6% in early 2028.
+
+The December 25 bp hike was widely expected. Roughly two additional 25 bp hikes were already reflected in the market's path, with some weight on more tightening. Futures reflect probability-weighted expectations and risk premiums, not a promise that certain meetings will produce a hike.
+
+### What did the Fed actually say?
+
+| | September projection | December projection |
+|---|---:|---:|
+| 2027 year-end Fed rate (median) | 4.1% | 4.6% |
+| 2027 PCE inflation | 2.3% | 2.4% |
+| 2027 core PCE inflation | 2.5% | 2.7% |
+| 2027 real GDP growth | 2.4% | 2.5% |
+
+Source: [official December Summary of Economic Projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm). The exact median 2027 midpoint was 4.625%.
+
+All 12 voters supported the actual hike. Of the 18 officials submitting projections, nine expected two net 25 bp hikes in 2027, eight expected three and one projected two net cuts. The projections are individual policy views, not votes on future decisions. The Fed expects headline PCE inflation to fall from 3.7% in 2026 to 2.4% in 2027, conditional on appropriate policy. That doesn't mean it can skip the projected hikes.
+
+The Fed became more hawkish compared with September, but its median rate path was broadly consistent with what the market was already anticipating. Both statements can be true.
+
+### What happened to bond yields before and after the announcement?
+
+![Treasury two-year and ten-year constant-maturity yields on December 8, 9 and 10; the ten-year fell 9 basis points on the hike day and rose 1 basis point the next day](/images/blogs/understanding-fed-rates-and-bonds/december-yields.svg)
+
+| Daily par yield | 8 Dec | 9 Dec (hike day) | 10 Dec (CPI day) |
+|---|---:|---:|---:|
+| 2-year | 4.83% | 4.78% | 4.78% |
+| 10-year | 5.01% | 4.92% | 4.93% |
+| 10Y − 2Y spread | 18 bp | 14 bp | 15 bp |
+
+Sources: [US Treasury daily yield curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve), [December 8–9 historical readings](https://ahasignals.com/10y-treasury-yield-tracker/) and [December 10 print](https://arcane.markets/markets/rates).
+
+The daily chart hides something important. Reuters reported these observations on 9 December, all in New York time:
+
+| Time | 10-year benchmark yield |
+|---|---:|
+| 10:44 am, before decision | 4.977% |
+| 2:00 pm | Fed announces 25 bp hike |
+| 2:18 pm, after announcement | 4.987% |
+| 3:55 pm, after press conference | 4.931% |
+
+[Before the meeting](https://www.fidelity.com/news/article/us-markets/202612091044RTRSNEWSCOMBINED_L6N47K0YU_1), [after the statement](https://www.fidelity.com/news/article/us-markets/202612091418RTRSNEWSCOMBINED_L6N47K170_1), [later trading](https://www.fidelity.com/news/article/us-markets/202612091555RTRSNEWSCOMBINED_L6N47K1AD_1). These are selected reported market quotes, not a continuous intraday series or the official daily par yields.
+
+Yields initially moved up after the statement, then fell during the press conference. A plausible explanation for the later decline is that investors saw continued tightening as a reason to expect weaker long-term growth and ultimately lower rates. Falling oil prices also mattered. We cannot identify the exact motivation of every buyer.
+
+The key is that the ten-year yield was still below its pre-meeting level the next day, although it did rise one basis point on the official daily series.
+
+### Did the CPI release change the rate outlook?
+
+On 10 December, the [BLS published November CPI](https://www.bls.gov/news.release/archives/cpi_12102026.htm).
+
+| CPI | Prior | Pre-release consensus | Actual |
+|---|---:|---:|---:|
+| Headline, monthly | +0.4% | −0.1% | −0.1% |
+| Headline, annual | 3.7% (Sep) | 3.7% | 3.7% |
+| Core, monthly | +0.3% | +0.2% | +0.2% |
+| Core, annual | 2.6% (Sep) | 2.9% | 2.9% |
+
+Consensus: [Reuters headline monthly poll](https://www.reuters.com/markets/us/view-soft-inflation-report-does-little-reduce-inflation-concerns-2026-12-10/) and [U.S. Bank/Bloomberg 4 December consensus](https://www.usbank.com/content/dam/usbank/en/documents/pdfs/corporate-and-commercial-banking/econ-weekly-pdf-12-04-26.pdf#page=6). October annual figures were unavailable because of the previous year's government shutdown.
+
+This is slower monthly core inflation, but largely in line with expectations. The Fed targets PCE, not CPI. Softer inflation than the Fed's already-expected trajectory could reduce the number of hikes; one in-line report doesn't establish that. [The WSJ reported](https://www.wsj.com/economy/central-banking/u-s-treasury-yields-turn-higher-as-investors-absorb-feds-hawkish-shift-a143b7a7) market pricing of roughly 76% odds of a January hike on 10 December, using LSEG data.
+
+## 7. What does all this mean for stocks, FIIs and gold?
+
+If US bonds offered close to 5% before the meeting, an investor already had the opportunity to allocate money to them. The expected Fed hike does not suddenly make the same bonds more attractive. Some funds will rebalance later for operational or risk reasons, but there is no reason to assume automatic fresh Indian equity outflows.
+
+What could actually change the allocation? More expensive loans, weaker future corporate earnings or additional risks that weren't previously anticipated.
+
+- **Debt-heavy AI businesses:** floating-rate debt or borrowing that needs refinancing becomes more expensive. A business with $1 billion of unhedged floating-rate debt would pay around $5 million more in annual interest if its borrowing rate rose by 50 bp. New data centre projects may become harder to finance. Hardware suppliers can be affected indirectly through weaker future orders.
+- **Quality companies:** if earnings grow fast enough and valuations remain reasonable, they can still perform. Higher yields are a higher hurdle, not proof that all equities must fall.
+- **Indian equities:** foreign investors also compare growth, currency risk and relative valuations. Banks may initially benefit when floating-rate loan income reprices faster than deposit costs, but higher funding costs and credit losses can offset that. See [my banking research framework](/blog/how-to-analyse-banking-stocks/).
+- **Gold:** expected hikes may already be reflected in prices. My base case is consolidation or a short-term correction, not a guaranteed floor. Rising US real yields or a stronger dollar can still hurt gold; falling real yields and safe-haven demand can support it. I can't time the bottom, so my approach is to add gradually within my target gold allocation rather than make a binary bet on the next meeting.
+
+**Rate hikes can be priced in without their eventual impact on business earnings being priced in.** To me, that's the real risk to watch.
+
+As a long-term investor, I use these events to look for opportunities in sectors that may benefit, while keeping the main focus on sustainable earnings growth and the price I pay for it. If the macro change actually alters a company's future earnings, it is no longer just short-term noise.
+
+## 8. My checklist before reacting to the next Fed headline
+
+| Check | Where | Question |
+|---|---|---|
+| Expected policy path | [CME FedWatch](https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html) | What was expected before the decision, and what changed? |
+| Fed projections | [FOMC calendars and materials](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) | Are the official forecasts becoming more or less restrictive? |
+| Short and long yields | [2Y](https://fred.stlouisfed.org/series/DGS2), [10Y](https://fred.stlouisfed.org/series/DGS10) | Is repricing happening near term, long term, or both? |
+| Estimated term premium | [NY Fed ACM](https://www.newyorkfed.org/research/data_indicators/term-premia-tabs) | Is the higher yield coming from expected rates or risk compensation? |
+| Inflation | [BLS CPI](https://www.bls.gov/cpi/) and [BEA PCE](https://www.bea.gov/data/personal-consumption-expenditures-price-index) | Is inflation cooling faster or slower than expected? |
+| Real yields and credit spreads | [10Y TIPS](https://fred.stlouisfed.org/series/DFII10), [corporate spreads](https://fred.stlouisfed.org/series/BAMLC0A0CM) | Is the cost of capital actually improving? |
+| Earnings and foreign flows | Company filings, [NSDL FPI data](https://www.fpi.nsdl.co.in/) | Has the investment thesis changed or just the headline? |
+
+The question I want to answer is not simply whether the Fed hiked. It's whether the decision changed the expected future rate path, and whether that change is large enough to affect future earnings, valuations and risk.
+
+For a broader view of the connections among inflation, the Fed, RBI, and equity markets, see [my macro framework](/blog/how-macro-moves-markets/).
+
+*Educational research and personal investment framework, not investment advice.*
