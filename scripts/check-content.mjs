@@ -93,6 +93,14 @@ for (const file of files) {
     errors.push(`${file}: "date" is not parseable (${fm.date})`);
   }
 
+  if (!fm.updated) {
+    errors.push(`${file}: frontmatter missing "updated"`);
+  } else if (Number.isNaN(new Date(fm.updated).getTime())) {
+    errors.push(`${file}: "updated" is not parseable (${fm.updated})`);
+  } else if (fm.updated.slice(0, 10) < fm.date.slice(0, 10)) {
+    errors.push(`${file}: "updated" cannot precede publication`);
+  }
+
   // Every referenced local image must exist on disk, or it 404s in production.
   const body = raw.slice(raw.indexOf("\n---\n") + 5);
   const refs = [...body.matchAll(/!\[([^\]]*)\]\((\/[^)]+)\)/g)];

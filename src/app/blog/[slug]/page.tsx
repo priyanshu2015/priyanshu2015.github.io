@@ -122,7 +122,9 @@ export default async function PostPage({
           {post.title}
         </h1>
         <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs text-muted-foreground">
-          <time dateTime={post.date}>{formatDate(post.date)}</time>
+          <span>Published: <time dateTime={post.date}>{formatDate(post.date)}</time></span>
+          <span aria-hidden>·</span>
+          <span>Updated at: <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time></span>
           <span aria-hidden>·</span>
           <span>{readingTime(post.content)} min read</span>
           {post.tags.length > 0 ? (

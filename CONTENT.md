@@ -31,7 +31,8 @@ If that passes, push to `main`. The site redeploys itself in a couple of minutes
 title: What I learned about connection pooling
 description: |
   A short summary. Shows up in search results, the RSS feed, and social cards.
-date: 2026-07-20T00:00:00.000Z
+date: 2026-07-20
+updated: 2026-07-20
 image: /images/blogs/my-post-title/thumbnail.png
 tags: ["PostgreSQL", "Performance"]
 draft: false
@@ -39,6 +40,8 @@ draft: false
 
 Your post starts here. Markdown, plus JSX if you want it.
 ```
+
+Set `updated` to the publication date for a new article, and change it when the article content is revised. Both dates are shown on the article.
 
 3. Write. That's it — the homepage, `/blog`, the RSS feed, the sitemap, and `llms.txt`
    all pick it up automatically. There's no list to add it to.
