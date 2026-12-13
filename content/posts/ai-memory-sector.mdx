@@ -4,13 +4,13 @@ seoTitle: "AI memory stocks: DRAM, HBM and NAND outlook for 2027–28"
 description: |
   What changed since November, why conventional DRAM is winning, how MiniMax's SSD-based KV cache changes memory demand, and what to track before investing in Micron, SK Hynix or the DRAM ETF.
 date: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 tags: ["AI", "Valuation"]
 section: research
 draft: false
 ---
 
-On [18 November, I made a video](https://www.instagram.com/p/Df3ckJQhzkN/) explaining why I was interested in the memory sector despite the correction in AI stocks.
+On [18 November 2026, I made a video](https://www.instagram.com/p/Df3ckJQhzkN/) explaining why I was interested in the memory sector despite the correction in AI stocks.
 
 Micron's forward P/E had fallen from around 10x to 4.4x. Cheap, right? But the concern was never whether Micron could deliver good earnings over the next few quarters. It was how long those earnings and margins could sustain once new supply came in.
 
@@ -32,11 +32,13 @@ Inside an AI server, the processor performs the computation, but it needs data a
 | Conventional DRAM (DDR5, LPDDR) | CPU: applications, databases, data preparation, cache buffering | Fast, relatively large working memory for servers |
 | NAND flash | SSD: datasets, model files, persistent data and reusable KV cache | Much cheaper capacity per GB |
 
-HBM is a specialized form of DRAM, not a third independent memory technology. It stacks DRAM dies close to the accelerator. NAND is separate.
+HBM is a specialized form of DRAM, not a third independent memory technology. It stacks DRAM dies close to the accelerator. NAND is separate. **Yes, NAND flash is the actual storage medium in modern SSDs.** The SSD is the finished product: NAND chips store the data, a controller manages reads and writes, and some drives have a small DRAM buffer. NVMe is the communication protocol, not a different kind of memory. So more enterprise SSD capacity generally means more NAND demand, although demand for drives and demand for NAND bits are not identical. [Samsung explains the components here.](https://semiconductor.samsung.com/support/tools-resources/dictionary/semiconductors-101-part-3-inner-workings-of-the-ssd/)
 
 The companies making these chips sell memory, modules and enterprise SSDs to accelerator vendors, server OEMs and cloud providers. Higher numbers of servers, more memory per server and higher average selling prices (ASPs) translate into revenue. The bottlenecks are wafer capacity, advanced process yields, HBM stacking and packaging, and customer qualification of new products.
 
-| Company | All DRAM | HBM | NAND | Enterprise SSD |
+**Who leads each market? (Q3 2026, global revenue market share)**
+
+| Company | All DRAM (incl. HBM) | HBM | NAND | Enterprise SSD |
 |---|---:|---:|---:|---:|
 | SK Hynix (incl. Solidigm) | 29% | 44% | 19% | 22.4% |
 | Samsung | 38% | 35% | 28% | 31.9% |
@@ -45,14 +47,38 @@ The companies making these chips sell memory, modules and enterprise SSDs to acc
 | SanDisk | — | — | 11% | 8% |
 | YMTC (China) | — | — | 13% | — |
 | CXMT (China) | 9% | — | — | — |
+| Nanya | 2% | — | — | — |
+| Other suppliers / rounding residual | 1% | 0% | 0% | 7.4% |
+| **Total** | **100%** | **100%** | **100%** | **100%** |
 
-Q3 2026 global revenue shares; rounding and coverage differ; — means not a leading supplier in that market, not necessarily zero sales. Sources: [Counterpoint HBM](https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share), [NAND](https://counterpointresearch.com/cn/insights/global-nand-memory-market-share), [TrendForce enterprise SSDs](https://www.trendforce.com/presscenter/news/20261207-13341.html).
+Read each column vertically, not each row. SK Hynix earns 44% of worldwide HBM sales; that does not mean HBM accounts for 44% of SK Hynix revenue. Each column has a different market denominator, and HBM is included in all DRAM while SSDs contain NAND. The residual is calculated as 100% minus the displayed shares; published shares are rounded (Counterpoint reports 2% other DRAM, and TrendForce’s aggregate top-five SSD share is 92.4%). — means not separately listed, not necessarily zero. A 0% residual can hide small players because of rounding. Sources: [Counterpoint HBM](https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share), [NAND](https://counterpointresearch.com/cn/insights/global-nand-memory-market-share), [TrendForce enterprise SSDs](https://www.trendforce.com/presscenter/news/20261207-13341.html).
 
 SanDisk and Kioxia are focused on flash, and jointly manufacture NAND. Micron, Samsung and SK Hynix have exposure across all three products. So investing in Micron isn't just a bet on HBM.
 
-## 2. What has changed since my last video?
+**What percentage of each company's revenue actually comes from memory?**
 
-| 18 Nov → 11 Dec | Start | End | Price change |
+| Company / period | DRAM (HBM included) | NAND | Other | Total |
+|---|---:|---:|---:|---:|
+| Micron FY26 | 75.6% | 23.9% | 0.5% (primarily NOR flash) | 100% |
+| SK Hynix Q3 2026 | 75% | 24% | ~1% | 100% |
+
+Sources: [Micron FY26 10-K, Note 16](https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm), [SK Hynix Q3 results presentation, p. 17](https://file.alphasquare.co.kr/media/pdfs/company-ir/20261028SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4_2026%EB%85%84_3%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81.pdf#page=17). These are company revenue shares. Neither company's disclosed technology split gives a separately comparable HBM versus conventional DRAM breakdown.
+
+The remaining companies disclose revenue differently, so I wouldn't invent a four-way split:
+
+| Company / period | Reported business breakdown (% of revenue) | Total |
+|---|---|---:|
+| Samsung, 9M 2026 | Semiconductor segment 71.2%; devices 30.5%; displays 4.4%; Harman 2.5%; intersegment elimination −8.7% (rounded) | ~100% |
+| SanDisk FQ1 FY27 | Data center 43.5%; edge 52.9%; consumer 3.6% | 100% |
+| Kioxia H1 FY26 | SSD & storage 65.7%; smart devices 31.0%; other 3.3% | 100% |
+
+Sources: [Samsung interim report p. 6](https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_3Q_Interim_Report.pdf#page=6), [SanDisk earnings](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-10-29-sandisk-reports-fiscal-first-quarter-2027-financial-results), [Kioxia semiannual report p. 17](https://www.kioxia-holdings.com/content/dam/kioxia-hd/en-jp/ir/library/securities/asset/Semi-Annual-Securities-Report-FY2026-EN.pdf#page=17). Samsung's semiconductor segment also includes non-memory chips; SanDisk and Kioxia report flash-related products by application, not pure NAND die sales. Enterprise SSD revenue is not additive to NAND revenue.
+
+The insight: Micron and SK Hynix are primarily DRAM businesses, not necessarily primarily HBM businesses. SanDisk and Kioxia are much more directly exposed to NAND pricing.
+
+## 2. What has changed since my 18 November 2026 video?
+
+| 18 Nov → 11 Dec 2026 | Start | End | Price change |
 |---|---:|---:|---:|
 | Kioxia | ¥8,025 | ¥8,750 | **+9.0%** |
 | Micron | $705.42 | $756.75 | **+7.3%** |
@@ -74,6 +100,7 @@ These are the most relevant developments since the video:
 | 1 Dec | Global DRAM revenue reached $192.6B in Q3, +24.5% QoQ. | Extra US cloud orders for server DDR5 drove the increase. |
 | 7 Dec | Top five enterprise SSD suppliers' revenue rose 48.2% QoQ to $55.69B. Contract prices rose nearly 20%. | SSD demand was already rising before MiniMax's release. |
 | 7 Dec | MiniMax released MFlashKV. | More inference context can potentially move from HBM/host RAM into NAND. |
+| 8 Dec | Mirae Asset published its [2027 outlook](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28): DRAM tight through 2028, NAND surplus from 2027. | Even strong enterprise SSD growth may not absorb the coming NAND supply. |
 | 9 Dec | Broadcom's quarterly AI semiconductor revenue hit $22.3B (+245% YoY); it expects $26B next quarter. | Custom AI accelerators and networking demand remain strong, not just NVIDIA GPUs. |
 
 Sources: [TrendForce, 25 Nov](https://www.trendforce.com/presscenter/news/20261125-13321.html), [DRAM, 1 Dec](https://www.trendforce.com/presscenter/news/20261201-13333.html), [SSD, 7 Dec](https://www.trendforce.com/presscenter/news/20261207-13341.html), [MiniMax](https://www.minimax.io/blog/mflashkv-open), [Broadcom results](https://www.nasdaq.com/press-release/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and), [Reuters on its outlook](https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/).
@@ -82,7 +109,7 @@ Just before my video, NVIDIA had also reported $107.6B of quarterly data-center 
 
 One important distinction: [Counterpoint](https://counterpointresearch.com/en/insights/nand-revenue-jumps-23-percent-to-a-record-on-just-6-percent-bit-growth-samsung-leads) reported NAND revenue growth of 23% QoQ on only 6% physical bit growth in Q3. The difference is pricing and product mix, not just more demand. TrendForce expects conventional DRAM contract prices to grow another 10–15% in Q4, but at a slower pace.
 
-My inference: AI hardware demand hasn't disappeared. But buyers are becoming more sensitive to cost, and the 2027 growth expected from rising memory prices is less certain.
+**My conclusion from these developments:** AI compute and server memory demand are still strong, so I don't see enough evidence to exit the diversified memory thesis on the MiniMax headline alone. But DRAM's price momentum is moderating and NAND has an identifiable supply risk. My approach would be to hold existing diversified exposure, avoid chasing the rally, and consider adding in phases only when earnings guidance and pricing confirm demand is absorbing supply. For a new pure NAND position, I'd want evidence that enterprise SSD demand is beating the existing forecast.
 
 ## 3. Conventional DRAM is the product I wouldn't overlook
 
@@ -123,41 +150,82 @@ The implications:
 
 The technology is open-source, but the result depends on the model architecture, prefetch accuracy, SSD latency, networking and endurance. It won't automatically work on every dense model or eliminate GPU memory. Read [MiniMax's announcement](https://www.minimax.io/blog/mflashkv-open) and [technical repository](https://github.com/MiniMax-AI/MFlashKV).
 
-And this direction isn't new. NVIDIA's [CMX context-memory platform](https://developer.nvidia.com/blog/introducing-nvidia-bluefield-4-powered-inference-context-memory-storage-platform-for-the-next-frontier-of-ai/) already uses flash for long-context AI inference. [SanDisk and SK Hynix](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf) are also developing High Bandwidth Flash (HBF), which brings flash closer to accelerators. Existing SSD forecasts therefore already include some offloading; incremental adoption beyond those forecasts is the upside.
+And this direction isn't new. NVIDIA's [CMX context-memory platform](https://developer.nvidia.com/blog/introducing-nvidia-bluefield-4-powered-inference-context-memory-storage-platform-for-the-next-frontier-of-ai/) already uses flash for long-context AI inference. [SanDisk and SK Hynix](https://www.sandisk.com/company/newsroom/press-releases/2026/2026-08-03-Sandisk-and-sk-hynix-advance-global-standardization-of-hbf) are also developing High Bandwidth Flash (HBF), which brings flash closer to accelerators. The market was already expecting increased flash use before MiniMax; what matters is incremental adoption beyond that baseline. This is not proof that any particular forecast incorporates MFlashKV.
 
-## 5. How do we know if memory efficiency is growing faster than AI demand?
+## 5. The three factors that actually determine my memory thesis
 
-In August, TrendForce estimated cloud-provider capex would rise 98% in 2026 and 50% in 2027, with DRAM and NAND taking 47% and 68% respectively. [That was an August forecast](https://www.trendforce.com/presscenter/news/20260825-13198.html), not an updated December estimate. More efficient designs and later order cuts can change it.
+### Factor 1: AI demand versus AI compute supply
 
-The mistake would be to use capex growth as a direct estimate of memory bit demand. Capex includes prices, power, buildings and other hardware; memory can become more expensive even if consumption rises more slowly.
+Are people using AI more, and are cloud providers able to serve that demand? More deployed and utilized accelerators generally mean more memory purchases. If infrastructure is built faster than customers use it, orders can slow.
 
-For a comparable class of inference work, I use this framework:
+Mirae's [8 December outlook, p. 5](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=5) projects AI infrastructure capex across nine major companies and sovereign initiatives of roughly $1.0T in 2026, $1.5T in 2027 (+51.4% YoY) and $1.7T in 2028 (+10.3%). That implies strong growth next year but a much slower rate in 2028. It is an investment forecast, not an actual measure of token usage or GPU utilization. NVIDIA and Broadcom's reported growth supports the near-term direction, but not every dollar is spent on memory.
 
-**Memory demand = workload volume × memory capacity required per workload.**
+What I want to see: AI usage, deployed compute and utilization rising together. Capex going up while utilization or paid usage stalls would be a warning.
 
-Suppose AI workloads double but memory required per equivalent workload falls by 30%. Demand for that memory still grows 40% (2 × 0.7 − 1). If workloads rise only 20%, demand falls 16% (1.2 × 0.7 − 1).
+### Factor 2: Is AI demand growing faster than memory efficiency?
 
-Now compare that result with how quickly the supply of *that same memory product* grows.
+Imagine you run 100 simultaneous AI requests, each requiring 1 GB of a particular type of memory. You need 100 GB.
 
-![Sensitivity curves showing how required workload growth rises as memory per workload falls; for 30 percent efficiency savings, workload growth must exceed 43 percent to maintain demand and 71 percent to match hypothetical supply growth of 20 percent.](/images/blogs/ai-memory-sector/efficiency-break-even.svg)
+Now software makes each equivalent request 30% more memory-efficient. Each request needs just 0.7 GB.
 
-This chart is a mathematical sensitivity, not a forecast of actual AI growth or supply. The curves show the workload growth needed to match different illustrative supply-growth rates, assuming an initially balanced market. It doesn't assume MiniMax reduces total HBM demand by 30%.
+- If concurrent requests rise from 100 to 120 (+20%), you need 84 GB. Memory demand **falls 16%**.
+- If requests rise from 100 to 200 (+100%), you need 140 GB. Memory demand **rises 40%**, despite better efficiency.
 
-In reality, longer context and larger models can increase memory required per workload, while routing, quantization and offloading reduce it. Track actual deployed workloads and hardware specifications. There is no reliable, comparable industry-wide efficiency series I can use to plot alongside global AI demand today.
+Suppose suppliers have increased capacity from 100 GB to 120 GB. In the first scenario, they have excess supply. In the second, demand exceeds supply.
 
-Here are actual supply-demand forecasts instead:
+![Illustrative horizontal comparison: 100 GB originally, 84 GB with 20% workload growth, 140 GB with 100% workload growth; available supply grows to 120 GB.](/images/blogs/ai-memory-sector/efficiency-break-even.svg)
 
-![Mirae Asset's December 2026 global memory balances: DRAM shortages of 2.4, 0.6 and 1.0 percent for 2026, 2027 and 2028; NAND shortage of 4.4 percent in 2026, followed by surpluses of 3.5 and 5.8 percent.](/images/blogs/ai-memory-sector/supply-demand.svg)
+Read left to right: the horizontal axis is required memory capacity in GB, the vertical axis lists the three scenarios. The dashed line is new available supply, 120 GB. This is an example, not a market forecast. A 30% reduction in memory per equivalent request requires about 43% more concurrent requests simply to keep capacity demand unchanged, and about 71% more to absorb 20% additional supply.
 
-Source: [Mirae Asset Securities 2027 semiconductor outlook, 8 December, pp. 26–28](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28). These estimates are forecasts, not observed shortages. DRAM includes HBM. Mirae also estimates 2026 NAND bit demand growth of 21%; excluding enterprise SSDs, NAND demand would decline 5.5%.
+The same calculation needs to be done **separately for HBM, conventional DRAM and NAND**. MiniMax can reduce HBM or host DRAM per long-context request while increasing NAND storage per request. A 99% lower KV storage cost does not mean a 99% drop in all HBM demand.
 
-So here's the interesting part. If NAND is estimated to be oversupplied by just 3.5% in 2027, unexpectedly large SSD demand could absorb a meaningful part of that supply and slow the price correction. But China cutting SSD orders and weaker consumer demand work in the opposite direction. I haven't seen a credible revised industry forecast isolating MiniMax's impact yet.
+How can we actually track this? Look at the same model and context length before and after an optimization: GPU memory consumed per concurrent session, throughput at the same latency, and SSD capacity required. Then compare with actual deployment, concurrency and utilization growth. Token volume is a useful directional proxy, not a direct measure of simultaneous memory needs. We don't have a reliable global series for memory efficiency across all models, and one MiniMax benchmark cannot tell us the sector-wide change.
 
-**Base case:** DRAM stays tight through 2027, with price increases moderating, while NAND gradually becomes looser. SSD-based inference demand offers NAND upside, particularly from late 2027.
+### Factor 3: After accounting for efficiency, will memory demand exceed memory supply?
 
-**Best case:** Cheaper inference improves AI monetization, agent usage grows faster than efficiency improves, and enterprise SSD orders absorb the projected NAND surplus. Memory demand and earnings remain stronger for longer.
+This is the most important output for memory stock earnings. Even if AI usage grows and the number of bits sold goes up, if manufacturers produce more bits than customers need, selling prices and margins can come down.
 
-**Downside:** AI workloads or capex disappoint as new capacity arrives. Offloading further lowers HBM and host DRAM requirements, and suppliers redirect HBM wafer allocation to conventional DRAM. Both pricing and margins normalize faster than expected.
+![Mirae Asset forecast: DRAM shortage of 2.4%, 0.6% and 1.0%; NAND moves from shortage of 4.4% in 2026 to surplus of 3.5% in 2027 and 5.8% in 2028.](/images/blogs/ai-memory-sector/supply-demand.svg)
+
+The horizontal axis is the forecast year; the vertical axis is the forecast difference between supply and demand as a percentage of demand. Below zero = shortage; above zero = excess supply. The two bars are the separate global markets. DRAM includes HBM, not just HBM.
+
+| Mirae forecast (YoY physical bits) | 2026 | 2027 | 2028 |
+|---|---:|---:|---:|
+| DRAM demand growth | 29.5% | 23.1% | 25.4% |
+| DRAM production growth | 31.7% | 25.3% | 24.8% |
+| NAND demand growth | 21.0% | 18.7% | 24.2% |
+| NAND production growth | 25.3% | 28.5% | 27.0% |
+| Enterprise SSD NAND demand growth | 84.5% | 52.4% | 36.5% |
+
+Source: [Mirae Asset Securities, 8 December 2026, pp. 26–33](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28). The growth rates compare with the previous year, while the chart shows the level of shortage or surplus; a market can remain undersupplied even when supply grows faster because it started with a shortage.
+
+**What is already accounted for in this forecast?**
+
+- AI data-center investment, increasing server shipments and more memory per server. Server DRAM demand is projected to rise 28.3% in 2027.
+- Huge existing enterprise SSD growth: 835 billion GB in 2027 (57.7% of all NAND demand), rising to 1,140 billion GB in 2028 (63.4%).
+- Weak consumer device shipments, some recovery as memory becomes affordable, fab capacity additions, process improvements and Chinese production growth. YMTC's NAND bit production is forecast to grow 46.4% in 2027.
+
+**Has it incorporated the MiniMax announcement?** The report was published on 8 December, one day after MFlashKV was open-sourced. I checked the report text and found no explicit reference to MiniMax or KV cache, or a separately quantified SSD-offloading adjustment. It already captures a major increase in SSD demand, but we cannot verify how much MFlashKV-like technology is factored in. Treat it as a base case, not a post-MiniMax revised model. The speed and breadth of adoption, extra SSD capacity and endurance requirements, HBM displacement, and any extra demand induced by cheaper AI are the key uncertainties.
+
+Here's how much incremental demand would actually change the NAND outcome, keeping Mirae's production forecast unchanged:
+
+| Forecast (billion GB) | 2027 | 2028 |
+|---|---:|---:|
+| Total NAND production | 1,499 | 1,903 |
+| Total NAND demand | 1,448 | 1,798 |
+| Projected excess supply | 51 | 105 |
+| Enterprise SSD demand already assumed | 835 | 1,140 |
+| **Extra enterprise SSD demand needed to absorb surplus** | **~6.1%** | **~9.2%** |
+
+Calculation: projected excess supply divided by forecast enterprise SSD demand. This is incremental demand above the existing forecast, not expected MiniMax impact. No change in other NAND demand or supply is assumed. An aggregate NAND surplus would normally pressure prices, but high-performance enterprise drives may remain tighter than consumer NAND, and contracted volumes and prices can cushion the impact. The reverse matters too: just a small downward revision in aggregate DRAM demand could eliminate the projected 0.6% shortage in 2027. That is not equivalent to a specific HBM shortage.
+
+**Putting all three together:**
+
+- **Base case:** AI deployment grows, software efficiency improves, DRAM remains relatively tight and NAND moves into surplus. DRAM pricing moderates; NAND pricing is more vulnerable despite SSD volume growth.
+- **Best case:** Cheaper inference stimulates usage, AI compute remains well utilized, and SSD offloading drives enterprise demand above Mirae's already high baseline. NAND's projected surplus shrinks or disappears, while more active sessions preserve DRAM demand.
+- **Downside:** AI demand disappoints relative to available compute, efficiency reduces memory needed per session, and fabs still ramp production. Both DRAM and NAND can become oversupplied; NAND-focused companies face the most direct NAND pricing risk.
+
+So I am constructive on AI demand today, cautious about measuring the efficiency impact, and relatively more constructive on DRAM than NAND on the current supply-demand forecasts. I would change that view if the next NAND balance forecast materially improves.
 
 ## 6. What does all this mean for valuations?
 
@@ -175,30 +243,38 @@ In my November video I showed Micron FY27 EPS of $176.50 and FY28 of $207.76. To
 
 The low multiple tells me that investors are not paying for these earnings as if they'll last forever. That's sensible for a cyclical business. If prices stabilize but bit shipments continue rising, revenues can still grow. But if price declines outweigh volume growth, revenues and margins can both fall.
 
-How would I think about each stock if SSD-based inference gains adoption?
+### Which stocks are better positioned under the current forecast?
 
-- **Micron and SK Hynix:** Their HBM opportunity becomes more dependent on training, GPU deployment and active inference memory. Server DRAM and enterprise SSDs diversify that exposure, but don't guarantee equivalent profits.
-- **Samsung:** Has the broadest memory mix and can benefit from NAND demand as well as an HBM recovery. Execution and its other businesses also matter.
-- **SanDisk and Kioxia:** More direct exposure to NAND demand. A slower-than-expected NAND price decline would be a meaningful positive, but the projected supply surplus remains a risk.
+| Stock | Base case: DRAM tight, NAND surplus | What could change the view |
+|---|---|---|
+| Micron | Relatively favorable: 75.6% DRAM revenue; strong server DRAM, HBM and enterprise SSD portfolio. | Weaker DDR5/HBM pricing, weaker FY28 guidance, or much stronger SSD orders. |
+| SK Hynix | Relatively favorable: 75% DRAM revenue, HBM leadership and Solidigm SSDs. | More exposed to HBM-specific capacity displacement and competition; long-term customer contracts provide some visibility. |
+| Samsung | Diversified: largest DRAM and NAND market shares, opportunity to gain HBM share; other businesses dilute memory exposure. | HBM4 qualification, pricing and competitiveness in both products. |
+| SanDisk | More vulnerable to NAND excess supply; direct upside if enterprise SSD demand beats estimates. | High margins normalize if prices fall; 43.5% of sales were data center, so not all sales are AI storage. |
+| Kioxia | Similarly sensitive to NAND pricing, with 65.7% SSD & storage revenue (includes client storage). | Enterprise demand exceeds forecast, or client storage demand recovers sooner. |
+
+Under today's supply-demand assumptions, I prefer the business exposure of Micron and SK Hynix over a pure NAND bet. Samsung offers a broader mix. SanDisk and Kioxia offer more direct upside if there's a positive surprise in NAND demand, but also more direct downside if the projected surplus materializes. This is a relative business outlook, not a forecast of stock returns; valuation and expectations can reverse the ranking.
 
 For a broader exposure, the [Roundhill Memory ETF](https://www.roundhillinvestments.com/etf/dram/) holds HBM, DRAM and NAND businesses. As of 11 December, roughly 76% of its reported direct and swap exposure was attributable to Micron, Samsung and SK Hynix, versus about 5.5% to SanDisk and Kioxia combined ([holdings](https://www.schwab.wallst.com/schwab/Prospect/research/etfs/schwabETF/index.asp?symbol=DRAM&type=holdings)). It's diversified across companies, not across unrelated sectors. Holding Micron separately increases that exposure.
 
-## 7. What I'm tracking now
+## 7. What I would track before adding more
 
-I don't want to react to every AI headline. I want evidence that earnings can last.
+You don't need to follow every announcement. I would review three things once a month and at major quarterly earnings:
 
-| Track | Where | What strengthens / weakens the thesis |
+| What to track | Where to check | What I want to see |
 |---|---|---|
-| Actual AI demand | NVIDIA, Broadcom and cloud earnings; deployed racks, workloads and token volumes | Rising deployed capacity and utilization / delayed projects or cuts to orders |
-| Memory efficiency | Model technical reports; HBM GB per accelerator, KV cache usage per comparable workload | Workload growth offsets efficiency / customers reduce memory specs faster than volumes rise |
-| Physical supply and demand | TrendForce and Mirae quarterly outlooks; capex, fab ramp, bit shipments and inventories | Tight balances persist / inventory buildup and supply outpaces demand |
-| Product pricing | DDR5, HBM4 contracts and enterprise SSD ASPs | Stable pricing with growing shipments / price cuts outweigh volumes |
-| Earnings durability | Micron 17 Dec call; SK Hynix and SanDisk calls; FY27 and FY28 earnings revisions | Margins, cash flow and FY28 estimates sustain / guidance deteriorates |
+| **AI demand vs compute supply** | NVIDIA, Broadcom and major cloud earnings: next-quarter AI sales, capex, deployed compute and utilization / demand commentary | Actual deployment and paid usage growing, not simply higher announced capex. |
+| **Memory efficiency** | Major model releases (MiniMax, NVIDIA and others): memory per comparable concurrent session, HBM capacity per accelerator, SSD GB per server | More sessions offset memory savings; check whether SSD adoption expands beyond one model. |
+| **Memory supply vs demand (most important)** | [TrendForce press center](https://www.trendforce.com/presscenter/) and [Mirae Asset's forecast](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28): DRAM / NAND bit balance, contract prices and actual shipment growth | Stable or improving balance and prices, rather than weakening orders and rising inventory. |
 
-My conclusion hasn't changed fundamentally since November: the important thing isn't whether memory prices keep rising every quarter, but whether demand continues to outpace supply and prices remain strong enough to support earnings.
+On earnings days, especially Micron on 17 December, cross-check those three signals against guidance, gross margin and FY27–28 earnings revisions. That is how I tell whether memory pricing is actually translating into durable earnings.
 
-What has changed is that I now look at the **entire memory hierarchy**, not simply HBM. Conventional server DRAM is an important earnings driver today, while NAND has an increasingly interesting inference opportunity in the next cycle. Both opportunities depend on actual orders, prices and supply, not just technical breakthroughs. For Micron and SK Hynix, a higher proportion of NAND sales does not automatically compensate for lost HBM profits: watch the gross profit generated, not just the number of bits sold.
+**How I would act:**
 
-For me, this is a constructive 2027 thesis with more uncertainty around 2028. The next earnings calls and revised supply-demand forecasts will determine whether the low valuations reflect excessive pessimism or a justified discount to peak earnings.
+- **Hold** diversified DRAM-heavy exposure while actual AI deployment grows, contract pricing holds and earnings guidance remains intact.
+- **Consider adding in phases** rather than all at once if a correction offers an attractive valuation and the next earnings calls confirm sustained demand, stable pricing and no meaningful deterioration in forward earnings.
+- **Wait or reassess** if DRAM enters surplus, inventories rise or guidance weakens. For SanDisk and Kioxia, I would look for credible upward revisions in enterprise SSD demand or downward revisions in NAND supply before increasing exposure on the MiniMax narrative alone.
+
+The key question isn't whether AI can use cheaper memory. It is whether the growth in AI demand after efficiency gains is enough to absorb new memory supply. If the answer is yes, the sector can still do well. If the answer becomes no, even a low forward P/E can be misleading.
 
 *This is my research framework, not a price target or a recommendation to invest.*
