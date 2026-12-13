@@ -100,10 +100,10 @@ These are the most relevant developments since the video:
 |---|---|---|
 | 25 Nov | TrendForce cut its 2027 memory revenue forecasts: DRAM to $1.15T (+69% YoY), NAND to $419.3B (+29%). | China reduced orders amid GPU supply constraints; US buyers absorbed released DRAM capacity, but not all NAND orders. |
 | 1 Dec | Global DRAM revenue reached $192.6B in Q3, +24.5% QoQ. | Extra US cloud orders for server DDR5 drove the increase. |
+| 2 Dec | Mirae Asset dated its [2027 outlook](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28): DRAM tight through 2028, NAND surplus from 2027. | Even strong enterprise SSD growth may not absorb the coming NAND supply. |
 | 7 Dec | Top five enterprise SSD suppliers' revenue rose 48.2% QoQ to $55.69B. Contract prices rose nearly 20%. | SSD demand was already rising before MiniMax's release. |
 | 7 Dec | MiniMax released MFlashKV. | More inference context can potentially move from HBM/host RAM into NAND. |
 | 7 Dec | Bernstein downgraded Micron; stock closed down ~6.7%. | Analyst highlighted slower conventional DRAM price/volume growth and earlier memory price peaks, not just MiniMax. |
-| 8 Dec | Mirae Asset published its [2027 outlook](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28): DRAM tight through 2028, NAND surplus from 2027. | Even strong enterprise SSD growth may not absorb the coming NAND supply. |
 | 9 Dec | Broadcom's quarterly AI semiconductor revenue hit $22.3B (+245% YoY); it expects $26B next quarter. | Custom AI accelerators and networking demand remain strong, not just NVIDIA GPUs. |
 | 10 Dec | UBS lowered its 2027 NAND outlook and moved forward its expected DRAM pricing peak. | Chinese cloud order cuts, new capacity and export restrictions remain important; UBS still favored the three diversified DRAM leaders. |
 
@@ -188,7 +188,7 @@ There is also a counterforce: new accelerators have more memory. NVIDIA's [GB200
 
 Are people using AI more, and are cloud providers able to serve that demand? More deployed and utilized accelerators generally mean more memory purchases. If infrastructure is built faster than customers use it, orders can slow.
 
-Mirae's [8 December outlook, p. 5](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=5) projects AI infrastructure capex across nine major companies and sovereign initiatives of roughly $1.0T in 2026, $1.5T in 2027 (+51.4% YoY) and $1.7T in 2028 (+10.3%). That implies strong growth next year but a much slower rate in 2028. It is an investment forecast, not an actual measure of token usage or GPU utilization. NVIDIA and Broadcom's reported growth supports the near-term direction, but not every dollar is spent on memory.
+Mirae's [2 December outlook, p. 5](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=5) projects AI infrastructure capex across nine major companies and sovereign initiatives of roughly $1.0T in 2026, $1.5T in 2027 (+51.4% YoY) and $1.7T in 2028 (+10.3%). That implies strong growth next year but a much slower rate in 2028. It is an investment forecast, not an actual measure of token usage or GPU utilization. NVIDIA and Broadcom's reported growth supports the near-term direction, but not every dollar is spent on memory.
 
 Actual usage is growing too: [Alphabet Q3 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q3-2026/) said its first-party model APIs processed nearly 32 billion tokens per minute, +40% QoQ. [OpenRouter's 2026 report](https://openrouter.ai/state-of-ai/2026) recorded 3.13 quadrillion tokens vs. 127 trillion the previous comparable year (24.6x), while requests increased 6.9x. Its mix shifted toward agents. These are platform-specific proxies, not global token usage. The same report shows paid token prices falling 84% from January to November: usage can expand far faster than spend.
 
@@ -230,8 +230,9 @@ The horizontal axis is the forecast year; the vertical axis is the forecast diff
 | NAND demand growth | 21.0% | 18.7% | 24.2% |
 | NAND production growth | 25.3% | 28.5% | 27.0% |
 | Enterprise SSD NAND demand growth | 84.5% | 52.4% | 36.5% |
+| NAND wafer capacity growth | −0.9% | 4.0% | 11.4% |
 
-Source: [Mirae Asset Securities, 8 December 2026, pp. 26–33](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28). The growth rates compare with the previous year, while the chart shows the level of shortage or surplus; a market can remain undersupplied even when supply grows faster because it started with a shortage.
+Source: [Mirae Asset Securities, 2 December 2026, pp. 26–33](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28). The growth rates compare with the previous year, while the chart shows the level of shortage or surplus; a market can remain undersupplied even when supply grows faster because it started with a shortage.
 
 **What is already accounted for in this forecast?**
 
@@ -239,9 +240,16 @@ Source: [Mirae Asset Securities, 8 December 2026, pp. 26–33](https://securitie
 - Huge existing enterprise SSD growth: 835 billion GB in 2027 (57.7% of all NAND demand), rising to 1,140 billion GB in 2028 (63.4%).
 - Weak consumer device shipments, some recovery as memory becomes affordable, fab capacity additions, process improvements and Chinese production growth. YMTC's NAND bit production is forecast to grow 46.4% in 2027.
 
+**Why can NAND enter surplus even when enterprise SSD demand is growing 52%?** Two reasons:
+
+- Enterprise SSD is a finished product using NAND, but phones and consumer drives use NAND too. Mirae forecasts 2027 enterprise SSD demand +52.4%, client SSD demand −20.7% and mobile NAND demand −7.2%. Overall NAND demand therefore grows only 18.7%. TrendForce also reports reduced Chinese cloud SSD orders due to GPU constraints, inventory and monetization pressures.
+- Manufacturers don't need a new factory to make substantially more NAND. They can stack more memory layers, move to QLC (four bits per cell versus three in TLC), improve yields and upgrade or expand existing production lines. Mirae forecasts just **4% more NAND wafer capacity, but 28.5% more NAND bit production** in 2027. China's YMTC alone is projected to increase NAND bit output 46.4%.
+
+Sources: [Mirae, pp. 32–33](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=32) and [TrendForce, 19 November](https://www.trendforce.com/presscenter/news/20261119-13314.html). These are forecasts, not actual production. QLC and higher-layer technologies still require equipment, process qualification and yield improvements. Enterprise SSDs also need qualified controllers, firmware, endurance and sustained performance; an aggregate NAND surplus does not guarantee every enterprise SSD category is oversupplied.
+
 **What we know about the pre-MiniMax baseline:** TrendForce's [21 July NAND outlook](https://www.trendforce.com/presscenter/news/20260721-13148.html) explicitly discussed KV compression and expected NAND supply to ease in 2H27. Its [19 November revision](https://www.trendforce.com/presscenter/news/20261119-13314.html) brought expected NAND price declines forward to Q1 2027 due to Chinese order cuts. Its [2 December report](https://www.trendforce.com/presscenter/news/20261202-13336.html) already identified KV cache as a driver of high-performance SSD demand. This is direct evidence offloading had been considered before MiniMax; do not simply add the entire SSD opportunity again.
 
-**Has it incorporated the MiniMax announcement?** The report was published on 8 December, one day after MFlashKV was open-sourced. I checked the report text and found no explicit reference to MiniMax or KV cache, or a separately quantified SSD-offloading adjustment. It already captures a major increase in SSD demand, but we cannot verify how much MFlashKV-like technology is factored in. Treat it as a base case, not a post-MiniMax revised model. The speed and breadth of adoption, extra SSD capacity and endurance requirements, HBM displacement, and any extra demand induced by cheaper AI are the key uncertainties.
+**Has it incorporated the MiniMax announcement?** The report is dated 2 December 2026 on its cover, before the public MFlashKV release. I checked the report text and found no explicit reference to MiniMax or KV cache, or a separately quantified SSD-offloading adjustment. It already captures a major increase in SSD demand, but we cannot verify how much MFlashKV-like technology is factored in. Treat it as a base case, not a post-MiniMax revised model. The speed and breadth of adoption, extra SSD capacity and endurance requirements, HBM displacement, and any extra demand induced by cheaper AI are the key uncertainties.
 
 Here's how much incremental demand would actually change the NAND outcome, keeping Mirae's production forecast unchanged:
 
@@ -335,11 +343,28 @@ You don't need to follow every announcement. I would use this simple dashboard, 
 
 On earnings days, especially Micron on 17 December, cross-check those three signals against guidance, gross margin and FY27–28 earnings revisions. That is how I tell whether memory pricing is actually translating into durable earnings.
 
-**How I would act:**
+### My monthly investment decision checklist
 
-- **Hold** diversified DRAM-heavy exposure while actual AI deployment grows, contract pricing holds and earnings guidance remains intact.
-- **Consider adding in phases** rather than all at once if a correction offers an attractive valuation and the next earnings calls confirm sustained demand, stable pricing and no meaningful deterioration in forward earnings.
-- **Wait or reassess** if DRAM enters surplus, inventories rise or guidance weakens. If NAND is still strong, treat this as a possible shift in spending rather than an automatic reason to exit all memory exposure. If both DRAM and NAND enter surplus with weakening prices and earnings guidance, reconsider the sector exposure itself. For SanDisk and Kioxia, I would look for credible upward revisions in enterprise SSD demand or downward revisions in NAND supply before increasing exposure on the MiniMax narrative alone.
+I would spend 15 minutes each month checking three signals; the earnings review takes longer each quarter. The most useful leading indicator is the **direction of memory contract prices and the next year's supply-demand forecast**, confirmed by company earnings revisions. Stock prices often react before revenue and margins peak.
+
+| When | Check | What I would look for |
+|---|---|---|
+| Monthly | [TrendForce](https://www.trendforce.com/presscenter/): server DDR5, HBM and enterprise SSD contract pricing and supply-demand outlook | Compare with last month and prior forecasts. Rising supply with slowing pricing or growing inventory calls for caution; several weak readings matter more than one spot-price move. |
+| Monthly | [OpenRouter usage](https://openrouter.ai/rankings), AI capacity news and major efficiency releases | Is actual usage and deployment still expanding? Is there evidence of widespread memory-saving adoption, not just a lab benchmark? |
+| Quarterly | [Micron](https://investors.micron.com/), [SK Hynix](https://news.skhynix.com/), [SanDisk](https://www.sandisk.com/company/newsroom) earnings and FY27–28 estimates | Compare bit shipments, ASP, capacity guidance, inventory, gross margin and forward EPS against the prior quarter. Check actual customer orders and forward estimates rather than just past profits. |
+
+How I would act on those signals (a decision framework, not mechanically timed trades):
+
+| Decision | Conditions |
+|---|---|
+| **Hold** | Demand and deployment growing; balance and guidance still consistent with the thesis, even if the share price corrects. |
+| **Add in phases** | Forecast shortages remain or improve, contract pricing and forward earnings estimates hold or rise, valuation offers room versus normalized earnings, and the stock stabilizes or reverses after a dip. Don't add just because forward P/E looks cheap at peak margins. |
+| **Stop adding / consider trimming** | Forecast balance deteriorates, inventories rise, pricing growth slows materially and forward earnings estimates weaken. Look for corroboration across industry reports and earnings, not a single headline. |
+| **Reduce / reconsider exposure** | Sustained oversupply, falling contract prices and earnings downgrades invalidate the original thesis. If only DRAM weakens but NAND tightens, reassess the companies separately; if both weaken, reconsider the sector as a whole. |
+
+For SanDisk and Kioxia specifically, an upward revision of roughly **6.1% to 2027 enterprise SSD demand above Mirae's baseline**, if supply and other demand remain unchanged, would erase the projected NAND surplus. For DRAM-heavy businesses, a roughly **0.6% downward revision** in 2027 aggregate DRAM demand at unchanged supply could erase the projected shortage. I would treat these as reasons to review the thesis, not automatic buy or sell thresholds.
+
+I cannot identify the exact top in a cycle in advance. The aim is to react when the evidence changes, before a seemingly cheap trailing valuation becomes a trap. Keep the position within your risk limits and use phased decisions; no one indicator guarantees a timely exit.
 
 The key question isn't whether AI can use cheaper memory. It is whether the growth in AI demand after efficiency gains is enough to absorb new memory supply. If the answer is yes, the sector can still do well. If the answer becomes no, even a low forward P/E can be misleading.
 
