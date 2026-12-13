@@ -38,6 +38,7 @@ services.html
 /docs/
 .superpowers/
 .seo-snapshots/
+.playwright-mcp/
 
 # Built from content/skills by scripts/pack-skills.mjs
 /public/skills/
