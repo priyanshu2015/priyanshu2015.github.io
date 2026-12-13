@@ -1,6 +1,7 @@
 import type { MDXComponents } from "mdx/types";
 import Link from "next/link";
 import { CodeBlock } from "@/components/mdx/code-block";
+import { MemoryCycleTracker } from "@/components/mdx/memory-cycle-tracker";
 
 /**
  * How MDX elements render.
@@ -9,6 +10,7 @@ import { CodeBlock } from "@/components/mdx/code-block";
  * what prose classes can't: link routing, image loading, and the copy button.
  */
 export const mdxComponents: MDXComponents = {
+  MemoryCycleTracker,
   pre: (props) => <CodeBlock {...props} />,
 
   // Wide tables scroll inside their own box instead of stretching the page on phones.
