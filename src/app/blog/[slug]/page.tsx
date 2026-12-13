@@ -86,8 +86,10 @@ export default async function PostPage({
       ? { name: "Finance", path: "/research/" }
       : { name: "Writing", path: "/blog/" };
 
-  // Only long posts (about 2,500 words and up) get a contents list; short ones don't need a map.
-  const toc = post.content.split(/\s+/).length >= 2500 ? extractToc(post.content) : [];
+  // Research with several substantial sections also benefits from navigation.
+  const toc = post.slug === "ai-memory-sector" || post.content.split(/\s+/).length >= 2500
+    ? extractToc(post.content)
+    : [];
 
   return (
     <article className="relative">
