@@ -331,27 +331,39 @@ For a broader exposure, the [Roundhill Memory ETF](https://www.roundhillinvestme
 
 ## 7. What I would track before adding more
 
-You don't need to follow every announcement. I would use this simple dashboard, with the current reference points written down. Compare like-for-like periods and update the same metrics.
+An individual investor cannot spend hours every day tracking technical papers, suppliers, cloud companies and the stock market. I don't think that is necessary either.
 
-| Factor | Current reference point | How to update |
+**Track the investment thesis, not the news.** For me, that means three reference points:
+
+| What matters | Current baseline | When to investigate |
 |---|---|---|
-| **1. AI demand / compute supply** | Google first-party API usage: ~32B tokens/min (+40% QoQ), Q3 2026. OpenRouter tokens: 24.6x YoY for Dec 2025–Nov 2026. Mirae AI infrastructure capex +51.4% forecast for 2027. | Each month: [OpenRouter usage](https://openrouter.ai/rankings); each earnings season: [Alphabet CEO remarks](https://blog.google/company-news/inside-google/message-ceo/), NVIDIA/Broadcom guidance, and hyperscaler capacity/utilization commentary. Compare usage growth with deployed compute, not just spending. |
-| **2. Memory efficiency** | MiniMax M4 SSD vs. all-HBM: 38.5k vs. 38.8k tokens/s at 768 sessions; more capacity at higher concurrency. No global memory-per-workload index is available. | On major technical releases: record HBM GB and CPU RAM GB per same-quality, same-context concurrent session at matched latency, plus SSD GB. Note actual customer adoption and whether the model needs retraining. [MiniMax paper](https://arxiv.org/html/2612.09588v1), [NVIDIA Dynamo](https://developer.nvidia.com/blog/how-to-reduce-kv-cache-bottlenecks-with-nvidia-dynamo/). |
-| **3. Physical memory supply / demand** (most important) | Mirae 2027 balance: DRAM −0.6%, NAND +3.5%. Enterprise SSD demand forecast +52.4%. | Monthly: [TrendForce press center](https://www.trendforce.com/presscenter/) DDR5, HBM and enterprise SSD contract prices; quarterly: forecast updates and supplier bit shipments, production capacity, inventory. Compare with [Mirae December baseline](https://securities.miraeasset.com/bbs/download/2148933.pdf?attachmentId=2148933#page=28). |
+| AI demand | Google API usage +40% QoQ in Q3; Mirae forecasts +51.4% AI infrastructure capex in 2027. | A material change in cloud spending, actual usage or deployment. [OpenRouter usage](https://openrouter.ai/rankings) is a directional proxy. |
+| Memory efficiency | MiniMax demonstrated comparable throughput using SSDs on its model; no reliable global efficiency index. | A major optimization with evidence of broader commercial adoption or meaningful changes in memory needed per equivalent workload. |
+| **Memory supply vs. demand** | Mirae 2027: DRAM shortage 0.6%; NAND surplus 3.5%. | A new supply-demand forecast, material order or production change, or weakening contract prices. [TrendForce](https://www.trendforce.com/presscenter/) is my starting point. |
 
-**The practical trigger:** Check whether demand is keeping up with supply for each product, not just whether AI usage is rising. If AI usage growth remains strong but DRAM contract prices / balance weaken and NAND improves, check whether SSD adoption is the reason or whether new capacity, customer order cuts and weaker consumer demand explain it. Never treat a falling DRAM price alone as proof that MiniMax is displacing RAM. If NAND demand beats the 2027 enterprise SSD forecast by roughly 6% while supply remains on plan, it's a reason to reassess the NAND thesis. If total DRAM demand is revised down around 0.6% relative to the forecast without an offsetting supply cut, reassess the DRAM thesis.
+### A routine that doesn't become another job
 
-On earnings days, especially Micron on 17 December, cross-check those three signals against guidance, gross margin and FY27–28 earnings revisions. That is how I tell whether memory pricing is actually translating into durable earnings.
+- **Once a month:** Spend about 15 minutes checking the latest memory supply-demand outlook and contract pricing, and whether earnings expectations have changed.
+- **Once a quarter:** Read the earnings summary and guidance for the companies you actually own. Check whether pricing, shipments, inventory and forward earnings still support your thesis.
+- **In between:** Use one filtered news digest or alert system for material developments only. Subscribe to official company announcements if you hold individual stocks. An alert is a reason to investigate, not an instruction to trade. No meaningful change? No action.
 
-### My monthly investment decision checklist
+You can use an AI assistant to do the first pass instead of visiting ten different sites every day. For example, give it this instruction and the links to your research baseline:
 
-I would spend 15 minutes each month checking three signals; the earnings review takes longer each quarter. The most useful leading indicator is the **direction of memory contract prices and the next year's supply-demand forecast**, confirmed by company earnings revisions. Stock prices often react before revenue and margins peak.
+> Monitor my memory investment thesis. Report only genuinely new developments that could materially change HBM, conventional DRAM or NAND demand, supply, pricing, or forward earnings. Prioritize original company announcements, TrendForce research, credible reporting and original technical papers. For each item, give the date and source, what changed versus the previous forecast, which businesses are affected, and whether it is confirmed or still uncertain. Ignore duplicates, routine price moves and speculation. If nothing material changed, say so. Do not invent missing information or treat a headline as a trade signal.
 
-| When | Check | What I would look for |
-|---|---|---|
-| Monthly | [TrendForce](https://www.trendforce.com/presscenter/): server DDR5, HBM and enterprise SSD contract pricing and supply-demand outlook | Compare with last month and prior forecasts. Rising supply with slowing pricing or growing inventory calls for caution; several weak readings matter more than one spot-price move. |
-| Monthly | [OpenRouter usage](https://openrouter.ai/rankings), AI capacity news and major efficiency releases | Is actual usage and deployment still expanding? Is there evidence of widespread memory-saving adoption, not just a lab benchmark? |
-| Quarterly | [Micron](https://investors.micron.com/), [SK Hynix](https://news.skhynix.com/), [SanDisk](https://www.sandisk.com/company/newsroom) earnings and FY27–28 estimates | Compare bit shipments, ASP, capacity guidance, inventory, gross margin and forward EPS against the prior quarter. Check actual customer orders and forward estimates rather than just past profits. |
+A scheduled digest is not a real-time feed and may miss or delay news. Use the original release to verify any decision. [Micron investor alerts](https://investors.micron.com/resources/investor-email-alerts/default.aspx) and [SanDisk investor alerts](https://investor.sandisk.com/ir-resources/email-alerts) are optional direct sources for holders.
+
+### What if something unexpected happens before my next review?
+
+I wouldn't wait a month if a verified development changes the thesis. But I wouldn't sell because an influencer says a new technology will destroy a sector either. Ask three questions:
+
+1. Is this genuinely new, or was it already part of the industry forecast?
+2. Which of my assumptions changes: demand, supply, pricing, or sustainable earnings? By how much, if known?
+3. Is there credible evidence (customer orders, production plans, independent benchmarks, company guidance), or is it still speculation?
+
+If the impact is material and confirmed, reassess immediately. If it's plausible but not demonstrated, put it on the watchlist and wait for evidence. MiniMax is exactly such an example: promising technical progress but uncertain adoption and financial impact.
+
+The practical trigger is memory balance and pricing. If AI usage is strong but DRAM prices weaken and NAND improves, check whether SSD adoption, customer orders or new capacity explain that change. A falling price alone does not establish the cause.
 
 How I would act on those signals (a decision framework, not mechanically timed trades):
 
