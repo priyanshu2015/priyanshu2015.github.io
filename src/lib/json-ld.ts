@@ -25,41 +25,47 @@ export function serializeJsonLd(data: unknown): string {
     .replace(/&/g, "\\u0026");
 }
 
-export function personJsonLd() {
+export function profilePageJsonLd() {
   return {
     "@context": "https://schema.org",
-    "@type": "Person",
+    "@type": "ProfilePage",
+    url: `${DATA.url}/`,
     name: DATA.name,
-    url: DATA.url,
-    image: `${DATA.url}${DATA.avatarUrl}`,
-    description: DATA.description,
-    email: `mailto:${DATA.contact.email}`,
-    jobTitle: DATA.work[0]?.title,
-    worksFor: DATA.work
-      .filter((job) => job.end === "Present")
-      .map((job) => ({
-        "@type": "Organization",
-        name: job.company,
-        ...(job.href ? { url: job.href } : {}),
+    mainEntity: {
+      "@id": `${DATA.url}/#person`,
+      "@type": "Person",
+      name: DATA.name,
+      url: DATA.url,
+      image: `${DATA.url}${DATA.avatarUrl}`,
+      description: DATA.description,
+      email: `mailto:${DATA.contact.email}`,
+      jobTitle: DATA.work[0]?.title,
+      worksFor: DATA.work
+        .filter((job) => job.end === "Present")
+        .map((job) => ({
+          "@type": "Organization",
+          name: job.company,
+          ...(job.href ? { url: job.href } : {}),
+        })),
+      alumniOf: DATA.education.map((edu) => ({
+        "@type": "EducationalOrganization",
+        name: edu.school,
+        ...(edu.href ? { url: edu.href } : {}),
       })),
-    alumniOf: DATA.education.map((edu) => ({
-      "@type": "EducationalOrganization",
-      name: edu.school,
-      ...(edu.href ? { url: edu.href } : {}),
-    })),
-    knowsAbout: [
-      "Data Infrastructure",
-      "AI Agents",
-      "Retrieval-Augmented Generation",
-      "Claude Code",
-      "Model Context Protocol",
-      "Financial Technology",
-      "Backend Engineering",
-      "Distributed Systems",
-      "Python",
-      "Django",
-    ],
-    sameAs: DATA.contact.social.map((s) => s.url),
+      knowsAbout: [
+        "Data Infrastructure",
+        "AI Agents",
+        "Retrieval-Augmented Generation",
+        "Claude Code",
+        "Model Context Protocol",
+        "Financial Technology",
+        "Backend Engineering",
+        "Distributed Systems",
+        "Python",
+        "Django",
+      ],
+      sameAs: DATA.contact.social.map((s) => s.url),
+    },
   };
 }
 
@@ -76,6 +82,7 @@ export function blogPostingJsonLd(post: PostMeta) {
     dateModified: post.updated ?? post.date,
     author: {
       "@type": "Person",
+      "@id": `${DATA.url}/#person`,
       name: DATA.name,
       url: DATA.url,
     },

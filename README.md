@@ -3,7 +3,7 @@
 My personal site and blog. Next.js, exported to static HTML, served by GitHub Pages.
 
 
-**Live:** <https://priyanshu2015.github.io>
+**Live:** <https://priyanshu.one>
 
 If you want to change what the site *says*, you probably want [CONTENT.md](./CONTENT.md)
 instead — it covers adding a post, adding a job, and editing the bio, without touching

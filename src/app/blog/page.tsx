@@ -3,20 +3,17 @@ import { getWritingPosts } from "@/lib/posts";
 import { PostList } from "@/components/post-list";
 import { blogJsonLd, breadcrumbJsonLd, serializeJsonLd } from "@/lib/json-ld";
 
+const seoTitle = "AI Engineering & Backend Systems";
+const description =
+  "Practical notes on building AI and RAG systems, scaling Django and WebSockets, and running task queues and distributed services in production.";
+const image = { url: "/og/blog.png", width: 1200, height: 630, alt: "Writing" };
+
 export const metadata: Metadata = {
-  title: "Writing",
-  description:
-    "Notes on backend systems, distributed architecture, message brokers, and the things that break in production.",
-  alternates: { canonical: "/blog" },
-  openGraph: {
-    title: "Writing",
-    description:
-      "Notes on backend systems, distributed architecture, message brokers, and the things that break in production.",
-    url: "/blog",
-    type: "website",
-    images: [{ url: "/og/blog.png", width: 1200, height: 630, alt: "Writing" }],
-  },
-  twitter: { card: "summary_large_image", images: ["/og/blog.png"] },
+  title: seoTitle,
+  description,
+  alternates: { canonical: "/blog/" },
+  openGraph: { title: seoTitle, description, url: "/blog/", type: "website", images: [image] },
+  twitter: { card: "summary_large_image", title: seoTitle, description, images: [image.url] },
 };
 
 export default function BlogPage() {

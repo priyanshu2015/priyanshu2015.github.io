@@ -185,8 +185,8 @@ await write("og/research.png", {
 });
 await write("og/resources.png", {
   label: "Resources",
-  title: "Talks, courses and reading I recommend",
-  subtitle: "For AI engineering, serving models and building backend systems. Updated regularly.",
+  title: "Resources for AI, product, and career growth",
+  subtitle: "Find your direction, learn how AI works, and build better products.",
 });
 count += 4;
 

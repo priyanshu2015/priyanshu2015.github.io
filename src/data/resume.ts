@@ -69,7 +69,7 @@ export type Project = {
 export const DATA = {
   name: "Priyanshu Gupta",
   initials: "PG",
-  url: "https://priyanshu2015.github.io",
+  url: "https://priyanshu.one",
   location: "Göttingen, Germany",
 
   /**
@@ -228,7 +228,7 @@ export const DATA = {
     },
     {
       title: "LoRA and Efficient LLM Serving for Financial Expert Agents",
-      href: "https://drive.google.com/drive/folders/1IssVKiYtG9WxIElw2vZtsRNu8tJuk4XJ?usp=sharing",
+      href: "https://drive.google.com/file/d/1a1RXOZw5CFp7A3B-itLYWY0cBj7Wbp2v/view?usp=sharing",
       dates: "2025",
       description:
         "How do you serve a hundred specialised financial models without buying a hundred GPUs? A research survey of parameter-efficient fine-tuning and multi-tenant serving: LoRA training 10,000x fewer parameters, and where vLLM, S-LoRA, and dLoRA actually earn their claimed 4x throughput rather than just quoting it. Evaluated FinLoRA, FinGPT, and layered RAG agent architectures for financial reasoning.",
@@ -236,7 +236,7 @@ export const DATA = {
       links: [
         {
           type: "Paper",
-          href: "https://drive.google.com/drive/folders/1IssVKiYtG9WxIElw2vZtsRNu8tJuk4XJ?usp=sharing",
+          href: "https://drive.google.com/file/d/1a1RXOZw5CFp7A3B-itLYWY0cBj7Wbp2v/view?usp=sharing",
         },
       ],
     },

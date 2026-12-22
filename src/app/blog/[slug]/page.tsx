@@ -30,7 +30,7 @@ export async function generateMetadata({
 
   if (!post) return { title: "Not found" };
 
-  const url = `/blog/${post.slug}`;
+  const url = `/blog/${post.slug}/`;
 
   // Posts carry their own thumbnail, which already reads as a title card. Posts without
   // one get a generated card with their title (scripts/generate-og.mjs).
@@ -83,7 +83,7 @@ export default async function PostPage({
 
   const parent =
     post.section === "research"
-      ? { name: "Finance", path: "/research/" }
+      ? { name: "Finance", path: "/finance/" }
       : { name: "Writing", path: "/blog/" };
 
   // Research with several substantial sections also benefits from navigation.
@@ -137,7 +137,7 @@ export default async function PostPage({
                   {post.tags.map((tag) => (
                     <Link
                       key={tag}
-                      href={`/research/?tag=${encodeURIComponent(tag)}#articles-h`}
+                      href={`/finance/?tag=${encodeURIComponent(tag)}#articles-h`}
                       className="rounded border px-1.5 py-0.5 transition-colors hover:border-link hover:text-link"
                     >
                       {tag}

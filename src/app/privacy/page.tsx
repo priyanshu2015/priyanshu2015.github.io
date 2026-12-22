@@ -6,10 +6,11 @@ const description =
   "What this site collects: analytics, the contact form, and nothing else. No ads, no selling data.";
 
 export const metadata: Metadata = {
-  title: "Privacy",
+  title: "Privacy Policy",
   description,
   alternates: { canonical: "/privacy/" },
-  openGraph: { title: "Privacy", description, url: "/privacy/", type: "website", images: [{ url: "/og.png", width: 1200, height: 630, alt: DATA.name }] },
+  openGraph: { title: "Privacy Policy", description, url: "/privacy/", type: "website", images: [{ url: "/og.png", width: 1200, height: 630, alt: DATA.name }] },
+  twitter: { card: "summary_large_image", title: "Privacy Policy", description, images: ["/og.png"] },
 };
 
 export default function PrivacyPage() {

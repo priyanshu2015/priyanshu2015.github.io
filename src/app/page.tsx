@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { DATA } from "@/data/resume";
@@ -12,7 +13,14 @@ import { ProjectList } from "@/components/project-list";
 import { PostList } from "@/components/post-list";
 import { ContactForm } from "@/components/contact-form";
 import { SocialLinks } from "@/components/social-links";
-import { personJsonLd, serializeJsonLd, websiteJsonLd } from "@/lib/json-ld";
+import { profilePageJsonLd, serializeJsonLd, websiteJsonLd } from "@/lib/json-ld";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+    types: { "application/rss+xml": `${DATA.url}/rss.xml` },
+  },
+};
 
 const LEARN = [
   { label: "Resource hub", note: "Books, talks and courses I recommend. I keep adding to it.", href: "/resources", internal: true },
@@ -31,7 +39,7 @@ export default function Home() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: serializeJsonLd(personJsonLd()) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(profilePageJsonLd()) }}
       />
       <script
         type="application/ld+json"

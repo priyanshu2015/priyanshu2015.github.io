@@ -82,7 +82,7 @@ flip it to `false`.
 ## Financial research
 
 **Article:** add a post as above, with `section: research` in the frontmatter. It's listed
-on `/research/` instead of `/blog/` (the URL stays `/blog/<slug>/`). Use one or two relevant tags per article, reusing existing topics where possible
+on `/finance/` instead of `/blog/` (the URL stays `/blog/<slug>/`). Use one or two relevant tags per article, reusing existing topics where possible
 (e.g. `Macro`, `Banking`, `Valuation`, `Investing`, `Pharma`, `Defence`, `IPO`).
 The Finance page automatically creates topic filters and article counts from published posts.
 Article tags link back to the filtered Finance list.

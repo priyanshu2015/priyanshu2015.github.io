@@ -2,7 +2,7 @@ import { DATA } from "@/data/resume";
 import { getAllPosts, formatDate } from "@/lib/posts";
 import { getAllSkills } from "@/lib/skills";
 import { PLAYBOOK } from "@/data/playbook";
-import { RESOURCES } from "@/data/resources";
+import { RESOURCES, resourcesIn } from "@/data/resources";
 
 export const dynamic = "force-static";
 
@@ -93,22 +93,22 @@ ${PLAYBOOK.map(
 
 ## Finance
 
-Stock research articles and downloadable skills. Full page: ${DATA.url}/research/
+Stock research articles and downloadable skills. Full page: ${DATA.url}/finance/
 
 ${getAllSkills()
   .map(
     (s) =>
-      `- [${s.title}](${DATA.url}/research/skills/${s.slug}/) (download: ${DATA.url}/skills/${s.slug}.zip): ${s.description}`
+      `- [${s.title}](${DATA.url}/finance/skills/${s.slug}/) (download: ${DATA.url}/skills/${s.slug}.zip): ${s.description}`
   )
   .join("\n")}
 
 ## Resources
 
-Talks, courses and reading I recommend. Full page: ${DATA.url}/resources/
+Books, courses and references I recommend on computer science, infrastructure, AI, product, business and careers. Full page: ${DATA.url}/resources/
 
 ${RESOURCES.map(
   (g) =>
-    `### ${g.title}\n\n${g.items
+    `### ${g.title}\n\n${resourcesIn(g)
       .map((r) => `- [${r.title}](${r.href})${r.by ? ` by ${r.by}` : ""}: ${r.note}`)
       .join("\n")}`
 ).join("\n\n")}
