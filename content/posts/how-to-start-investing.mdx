@@ -2,10 +2,10 @@
 title: "What I've learned about investing, from zero to a stock thesis"
 seoTitle: "How to Start Investing: Risk, Funds & Stocks"
 description: |
-  How much loss you can take decides how much goes into equity, and every later choice spends from the same number: fund mix, countries, an industry, a stock. Plus how to write a thesis, check what the price expects, and track it.
+  How much loss you can handle decides your asset and market-cap allocation. Build a stock thesis, time additions using market analysis and sector rotation, and measure risk-adjusted returns.
 date: 2026-11-28
-updated: 2026-12-03
-seoDescription: "A beginner’s investing framework for choosing a risk budget, deciding between funds and individual stocks, and tracking a stock thesis."
+updated: 2026-12-23
+seoDescription: "A practical investing framework for risk budgets, funds, sector and segment allocation, stock theses, rotation and risk-adjusted returns."
 tags: ["Investing"]
 section: research
 draft: false
@@ -15,7 +15,7 @@ Most of us start from the wrong end. A friend tells us a stock name. It's alread
 
 I still struggle with this myself, mostly with how much money to put where. So this is how I think about it today. It's not investment advice, and I can be wrong.
 
-[![Flow diagram of the investing journey: safety first, risk, asset split, market, themes, industry, stock screening, research, thesis, valuation, sizing, buying, tracking against an index and exit](/images/research/investing-framework.webp)](/images/research/investing-framework.webp)
+[![Investment framework from objective, risk budget and asset allocation to company research, broad market analysis, tactical sector rotation, execution and ongoing thesis-based rebalancing](/images/research/investing-framework-v2.svg)](/images/research/investing-framework-v2.svg)
 
 To keep it simple, take one imaginary guy, Aman. He's 27, works in IT, spends about ₹50,000 a month and has ₹13 lakh saved. No big goal right now.
 
@@ -44,25 +44,93 @@ Now, how big can a fall be? Here's what the Nifty 50 has done:
 
 The last two were small. Mid and small caps usually fall more. By February 2025 they were [over 20% below their highs](https://www.5paisa.com/news/mid-and-small-cap-indices-slide-over-20-from-september-2024-highs). But not always. In 2026 the Midcap 150 fell about 14%, less than the Nifty 50.
 
+The reason behind the fall matters too: 2008 was a financial crisis, 2020 a pandemic shock, and later corrections were smaller. Look at the larger falls rather than only the last correction. For a rough estimate of cap-level downside:
+
+| Historical episode | Nifty 100 | Midcap 150 | Smallcap 250 |
+|---|---:|---:|---:|
+| 2008 global financial crisis | 61.1% | 71.7% | 72.8% |
+| 2020 pandemic sell-off | 38.0% | 43.1% | 59.8% |
+
+Source: [NSE Midcap 150 whitepaper, 2021](https://www.niftyindices.com/docs/default-source/indices/nifty-midcap-150/nifty-midcap-150-whitepaper_2021.pdf). Individual index drawdowns needn't have occurred on exactly the same dates; I use them as stress assumptions rather than an actual portfolio backtest.
+
 A percentage doesn't hurt like rupees. So I ask it in rupees. Aman's honest answer: he can watch **₹2.5 lakh** disappear on screen and not panic sell.
+
+Aman imagines his ₹10 lakh at ₹8 lakh, ₹7.5 lakh or ₹6 lakh. Could he afford the loss and stick to the plan for years? A 40% fall needs a 67% gain to recover. He takes the smaller of his financial capacity and emotional tolerance, then considers his goal and horizon.
+
+If I can't decide on a loss limit, I use this rough starting scale for a long-term portfolio, **after** setting aside emergency and near-term money:
+
+| Investor profile (my rough scale) | Illustrative portfolio loss limit | On ₹10 lakh |
+|---|---:|---:|
+| Moderate | 30% | ₹3 lakh |
+| Growth-focused | 40% | ₹4 lakh |
+| Very aggressive | 50% | ₹5 lakh |
+
+These aren't standard definitions or targets everyone should accept. Even a 30% fall is substantial; if I can't afford it or would panic, I set the limit lower, like Aman's 25%. Conviction in future growth doesn't increase the amount I can actually afford to lose.
+
+I use a 2020-type fall as the main stress and a harsher scenario as a check. History doesn't tell me the maximum possible fall. If I have a hard loss limit, I size the portfolio for the harsher test too.
 
 ## 3. How much goes into equity
 
-Aman can lose ₹2.5 lakh. How much equity can he hold? That depends on how far equity can fall. I plan for 45%. That's my own pick, somewhere between 2020 (38%) and 2008 (60%).
+Aman can lose ₹2.5 lakh. How much equity can he hold? Start with the simplest arithmetic: if equity could fall 45%, somewhere between 2020 and 2008, and everything else were stable, ₹2.5 lakh ÷ 0.45 ≈ ₹5.5 lakh. But gold can fall too, and cap allocation changes equity's potential fall. So I refine the calculation.
 
-₹2.5 lakh ÷ 0.45 = about **₹5.5 lakh** in equity. The other ₹4.5 lakh goes into debt, gold and some waiting cash. Waiting cash needs a rule from day one, like "if the index falls 15% from its top, I put in one third". Otherwise it just waits forever.
+First, look at diversified indices to see how different market-cap buckets have behaved.
+
+| Index | 10-year annualised return | Annualised volatility |
+|---|---:|---:|
+| Nifty 100 (large cap) | 13.46% | 16.18% |
+| Nifty Midcap 150 | 18.21% | 17.55% |
+| Nifty Smallcap 250 | 15.63% | 19.24% |
+| Nifty 500 | 14.35% | 16.16% |
+
+Source: [NSE Nifty 500 whitepaper, as of September 2025](https://niftyindices.com/docs/default-source/indices/nifty-500/nifty-500-whitepaper_2025.pdf), total-return indices. Over this period mids delivered the highest annualised returns. Small caps had higher volatility, without the highest returns. Neither result is guaranteed to repeat.
+
+I start from Nifty 500's cap weights (71/19/10) and adjust for my objective, conviction, valuations and loss limit.
+
+### Work backwards from the loss limit
+
+Aman chooses 10% gold for diversification, not because it has to be 10%. Gold can fall alongside equity.
+
+I stress gold down 15% for the main test and 30% for the harsher check, close to [the fall in Indian gold from its January 2026 peak by mid-December](https://economictimes.indiatimes.com/wealth/invest/gold-rate-prices-crash-29-from-january-2026-did-you-buy-gold-at-january-peak-heres-what-you-should-do-in-new-year/articleshow/136844175.cms). Each 10% fall in a 10% gold allocation costs one percentage point of the portfolio. These are assumptions, not forecasts.
+
+| Large / mid / small (within equity) | 2020-type equity stress | Max equity with a 25% portfolio loss budget and 10% gold* |
+|---|---:|---:|
+| 71 / 19 / 10 (index-like) | 41.1% | 57.1% |
+| 60 / 25 / 15 (Aman's tilt) | 42.5% | 55.2% |
+| 40 / 35 / 25 (larger tilt) | 45.2% | 52.0% |
+
+*The main test uses the equity drawdowns in section 2, 15% for gold and assumes zero loss on cash/short-duration high-quality debt for simplicity. These are simultaneous stress assumptions, not a historical backtest. Debt can also fall, especially with duration or credit risk.*
+
+Aman chooses 60/25/15 for some extra mid- and small-cap growth. His equity stress:
+
+**60% × 38% + 25% × 43.1% + 15% × 59.8% = 42.5%.**
+
+Gold uses 10% × 15% = 1.5 percentage points of his 25% loss budget. Equity can use the remaining 23.5 points.
+
+**Equity allocation = 23.5% ÷ 42.5% ≈ 55%.** At the same equity mix and loss limit, 0% gold allows roughly 59% equity; 15% gold allows about 53.5%. I choose the gold weight for diversification and the broader objective, then recalculate equity and leave the rest in debt or cash.
+
+| Where | Allocation | Amount |
+|---|---:|---:|
+| Equity | 55% | ₹5.5 lakh |
+| Gold | 10% | ₹1 lakh |
+| Debt / cash | 35% | ₹3.5 lakh |
+
+At 60/25/15, ₹5.5 lakh means ₹3.30 lakh large, ₹1.38 lakh mid and ₹82,500 small. For an overseas allocation (section 5), apply this mix to Indian equity only, stress-test overseas equity separately in rupees and recheck the total.
+
+**Main test:** loss 24.9% (₹2.49 lakh). **Harsh check:** with gold down 30%, loss 26.4% (₹2.64 lakh); a hard 25% limit means equity closer to 52%. A simultaneous 2008-type equity fall and 30% gold fall gives ~39% loss at 55% equity; a hard 25% limit would require ~34% equity. If the direct stocks are riskier, stress them accordingly. A fall can still be worse.
+
+Waiting cash needs a rule from day one, like "if the index falls 15% from its top, I put in one third". Otherwise it just waits forever.
 
 This is the number everything else spends from. The ₹2.5 lakh is a budget, and each choice in the next sections takes a piece of it:
 
 | What | Amount | Comes from |
 |---|---|---|
 | Loss he can take | ₹2.5 lakh | His answer in section 2 |
-| Equity | ₹5.5 lakh | ÷ 45%, above |
+| Equity | ₹5.5 lakh | After allowing for the gold and equity stresses above |
 | Direct stocks | ₹1.1 lakh | 20% of equity ([section 4](#4-which-funds-and-how-much-in-each)) |
-| One industry, bought directly | About ₹42,000 | What's left after his funds' share ([section 8](#8-pick-an-industry-and-decide-how-much)) |
-| Most he can lose on one stock | ₹22,000 | 4% of equity, about 9% of the budget ([section 13](#13-how-much-in-one-stock)) |
+| Broad auto-sector headroom for direct stocks | About ₹31,750 | What's left after his funds' share; not necessarily money to deploy ([section 8](#8-pick-an-industry-and-decide-how-much)) |
+| Outer loss allowance for one stock | ₹22,000 | 4% of equity before smaller concentration limits are applied ([section 13](#13-how-much-in-one-stock)) |
 
-So a tilt isn't free. Small caps, one industry, a few direct stocks can each fall more than the Nifty 50. If I hold a lot of them, 45% is too low. Either I raise it, which shrinks equity, or I keep these parts small.
+So a tilt isn't free. Small caps, one industry or a few direct stocks can fall more than a diversified index. If the equity stress becomes more severe, I either reduce the equity allocation or keep those higher-risk parts small.
 
 ## 4. Which funds, and how much in each
 
@@ -73,6 +141,20 @@ Aman is still learning. So he starts with 80% of his equity in funds and 20% in 
 **Index or active?** An index fund is a good starting point, not the end. Over 10 years to mid 2025, [about 73% of large cap funds and 82% of mid and small cap funds did worse than their benchmark](https://cafemutual.com/news/industry/35917-73-of-indian-large-cap-and-82-of-mid-and-small-cap-funds-have-underperformed-sp-india-benchmarks-over-a-10-year-period). So an active fund has to earn its place. As Aman learns, he adds one flexi cap fund, where the manager can shift between large, mid and small caps. He checks the factsheet to see what it really holds. Four funds with the same companies is basically one fund.
 
 **Funds or direct stocks?** He starts at 80/20. The direct part grows only if the scorecard at the end shows his research is working. That scorecard is built from the thesis he writes in section 11 and the numbers he tracks in section 15.
+
+### Market cap is a useful proxy, not a risk score
+
+Market cap works as a risk proxy for diversified indices, not individual stocks. A large growth company such as Groww can be more volatile than a smaller established components business such as SJS; I measure risk rather than assuming size means safety.
+
+For a concentrated direct-stock sleeve, I also group businesses by the nature of the bet:
+
+| Direct-stock risk bucket | What I look for |
+|---|---|
+| Steady growth | Visible earnings, cash flows, resilient demand and a reasonable balance sheet |
+| High growth | Long growth runway and profitable reinvestment, but more valuation/earnings sensitivity |
+| Speculative | Unproven economics, early-stage execution, heavy leverage or a large dependency on a turnaround |
+
+For a growth-oriented direct portfolio, an illustrative mix is 40% steady, 50% high growth, 10% speculative; a lower-risk investor could hold more steady stocks or funds, with no speculative positions. This isn't a substitute for cap allocation. I check both, plus portfolio volatility, beta and drawdowns.
 
 ## 5. How much outside India
 
@@ -112,21 +194,37 @@ The split isn't fixed. These are the things that move it:
 
 ### The buffer, and where it moves
 
-Apart from drift, I move money on purpose. Every split (each fund, each country, each industry) has 5 to 10% of room around its target. That room is what I move, so I don't have to sell something in a hurry.
+Apart from drift, I move money on purpose. I allow about 5 to 10% of relative room around a target weight where it makes sense (a 10% target, for example, has a 9 to 11% band at 10% relative tolerance). A small segment doesn't get a 10 percentage-point buffer. That room is what I move, so I don't have to sell something in a hurry.
 
-It moves **from** the part that is expensive, where demand is falling, or where the price is at a peak and likely to come down soon. It moves **to** the part that is in a trend and still cheap. How I tell:
+It can move **from** a part that's become overweight, where valuations look stretched or the outlook is getting worse. It can move **to** a part with a better combination of earnings prospects, valuation and relative momentum. I don't think I can reliably identify the exact peak. How I tell:
 
 - **Expensive** means the P/E against its own stage and history ([section 12](#12-costly-stock-find-out-what-the-bet-is)).
 - **Demand falling, price at a peak** is the demand, supply and price I watch in [section 15](#15-track-it-without-making-it-a-second-job).
 - **In a trend and cheap** is what the parking list in [section 7](#7-themes-where-fomo-hits-the-hardest) waits for.
 
-This is different from the yearly 5 point check, which only fixes drift. This is a deliberate move, and it still has to fit inside the ₹2.5 lakh budget from section 3.
+This is different from the yearly 5 point check, which only fixes drift. This is a deliberate move, and it still has to fit inside the ₹2.5 lakh budget from section 3. I've written about how I do this in practice, with CDMO and PSU banks as examples, in [sector rotation: when I book profits and when I just hold](/blog/sector-rotation/).
 
 ## 7. Themes, where FOMO hits the hardest
 
 A theme is a change that keeps running for years. Data centres, defence, renewables, more household savings going into financial products. Your own job is a good place to spot one.
 
-The problem is that every few months there's a new "hot sector". A Budget announcement, a government push, some reel. If I put fresh money in each one, 4 sectors become 8 and I can't track anything. A Value Research study of 61 sector and theme funds found [investors earned up to about 11 points a year less than the funds](https://www.valueresearchonline.com/stories/224046/sectoral-funds-hot-returns-cold-reality/). Their money came in after the rally, so they paid a higher P/E, and section 12 shows why that cuts the return even when the business does well.
+### Sector, industry, segment and theme are not the same thing
+
+The [NSE industry classification](https://www.niftyindices.com/resources/industry-classification) has four levels: 12 macro-economic sectors, 22 sectors, 59 industries and 197 basic industries (as shown in December 2026). It classifies companies by their actual business activities. I use that as the base for measuring exposure, then make my own investment segments where the official categories are too broad.
+
+| Layer | What it tells me | Example |
+|---|---|---|
+| Macro-economic sector | Broad economic exposure | Industrials |
+| Sector | Main area of the economy | Capital goods |
+| Industry and basic industry | What a business primarily does | Electrical equipment or aerospace components |
+| Custom investment segment | A group of businesses sharing similar earnings drivers | Defence electronics, aerospace precision engineering, grid equipment |
+| Theme | A long-term change that can benefit several sectors or segments | Defence indigenisation, AI data centres, electric mobility |
+
+A theme isn't necessarily above one sector. It's a different way of looking at the same companies. AI data centres need compute, connectivity, grid equipment and cooling. Aeroflex's core business is flow-control equipment, but it also has material exposure to data centre liquid cooling. Sansera can be relevant to both auto components and aerospace precision engineering. I can tag a stock with both themes when I track it, but I don't allocate its money twice.
+
+For allocation, each company gets one primary business segment, based on the economics of the business and the investment thesis I wrote. If reliable segment-level revenue or profit data lets me split the exposure, I'll do that. For rotation and thematic monitoring, I keep the relevant extra tags. An official NSE sector index is a useful benchmark; it doesn't need to be the exact basket I invest in.
+
+The problem is that every few months there's a new "hot sector". A Budget announcement, a government push, some reel. If I put fresh money in each one, 4 segments become 20 and I can't track anything. A Value Research study of 61 sector and theme funds found [investors earned up to about 11 points a year less than the funds](https://www.valueresearchonline.com/stories/224046/sectoral-funds-hot-returns-cold-reality/). Their money came in after the rally, so they paid a higher P/E, and section 12 shows why that cuts the return even when the business does well.
 
 So I keep a **parking list**:
 
@@ -134,7 +232,7 @@ So I keep a **parking list**:
 |---|---|---|---|---|
 | Today | Green hydrogen (example) | Government announcement | Note it down | Orders and sales showing in results |
 
-Nothing goes from news to portfolio on the same day. And a new sector has to be better than the weakest one I already hold. If it is, it replaces that one.
+A theme in the news goes on this list first. A new segment has to offer something better than my weakest existing bet after accounting for price, risk and overlap. It doesn't automatically get fresh money.
 
 ## 8. Pick an industry, and decide how much
 
@@ -156,9 +254,28 @@ For autos, that could be vehicles per thousand people, India against China or th
 
 Then the analysts. Do their estimates roughly match my years? If they're far apart, someone is missing something, and I find out who before I buy. I don't start from their numbers. Then I'm just repeating them. This is the [stage of life](/blog/how-stock-valuations-work/#2-stage-of-life-matters-more-than-the-sector-name) idea from the valuation article.
 
+### How many sectors and segments should I hold?
+
+I don't think there's a mathematically correct number. It depends on how much sits in direct stocks, how correlated the businesses are, and how much I can track. My starting ranges for someone actively researching stocks, not a rule for everyone:
+
+| Level | My starting range | What matters |
+|---|---|---|
+| Broad sectors | About 6 to 8 important exposures to monitor | Funds can cover the rest; I don't need direct stocks in every sector |
+| Investment segments | About 8 to 12 researched segments, not all necessarily held | Diversify earnings drivers, not just names |
+| High-conviction segments | 3 to 4, together about 40–50% of direct equity; review if they approach 60% | Typically 10–15% of direct equity per conviction segment; review above 20% |
+| Other researched segments | Typically 5–10% of direct equity each, where there is room | The remaining allocation, including cash if I don't see an opportunity |
+| Exploratory positions | Usually 1–3% of direct equity | Smaller while the thesis is being tested |
+| One established stock | Typically 3–7% of direct equity; review at 10% | Lower if volatile, illiquid or strongly correlated with other positions |
+
+These are example limits for an active portfolio, not minimum allocations. They need to sum to no more than 100%, and can be much smaller when the risk budget requires it. Within the 8 to 12 researched segments, I might only hold the ones that pass my thesis and valuation checks. I prefer owning 3 to 4 distinct high-conviction bets over putting money in every sub-industry of the same theme.
+
+For example, four conviction segments at 12.5% each use half of direct equity. Six other segments at approximately 8.3% each would use the other half. That's one possible split, not a number I try to fill mechanically.
+
+[![Aman's allocation layers: 55% equity, 10% gold, 35% debt/cash; market-cap mix and funds/direct stock split shown separately; four conviction segments totalling 50% of direct-stock exposure](/images/blogs/how-to-start-investing/allocation-layers.svg)](/images/blogs/how-to-start-investing/allocation-layers.svg)
+
 ### How much money in one industry?
 
-I start from the index. In the Nifty 500, auto is [about 7.5% (July 2026)](https://www.niftyindices.com/Factsheet/ind_nifty_500.pdf), IT about 6.4% and financials about 31%. If I have no special view, my funds already cover this. If I do have a view, direct stocks add money on top. This comes out of the direct part from section 4, so it's capped by it. First I score the bet:
+I start from the index, on the same geographic equity sleeve. In the Nifty 500, auto is [about 7.5% (July 2026)](https://www.niftyindices.com/Factsheet/ind_nifty_500.pdf), IT about 6.4% and financials about 31%. If I have no special view, my funds already cover this. If I do have a view, direct stocks add money on top. This comes out of the direct part from section 4, so it's capped by it. First I score the bet:
 
 | Question | 1 means | 5 means |
 |---|---|---|
@@ -176,18 +293,28 @@ I start from the index. In the Nifty 500, auto is [about 7.5% (July 2026)](https
 
 If I understand it at 2 or less, I skip it. For very small industries, I stop at about double the index weight.
 
-**Say Aman picks auto.** It scores 18, so the target is 7.5 + 5 = **12.5% of equity**, which is ₹68,750. His Indian funds (₹3.6 lakh) already hold about ₹27,000 of auto, if they hold it like the index. So he buys only about **₹42,000** directly.
+**Say Aman picks auto.** It scores 18, so the upper broad-sector target is 7.5 + 5 = **12.5% of Indian equity**, which is ₹58,750 out of ₹4.7 lakh. His Indian funds (₹3.6 lakh) already hold about ₹27,000 of auto, if they hold it like the index. So he has about **₹31,750 of headroom** for direct auto exposure, not a requirement to use it all.
 
-| Industry | Index | Through funds | Score | Target | Buy directly |
+| Broad area | Index | Through funds | Score | Upper target | Direct headroom |
 |---|---|---|---|---|---|
-| Auto | 7.5% | 4.9% | 18 | 12.5% | About ₹42,000 |
-| IT | 6.4% | 4.2% | 12 | No bet | Nothing |
-| Financials | 31% | 20.3% | Not scored | No bet | Nothing |
+| Auto | 7.5% | 5.7% | 18 | 12.5% | About ₹31,750 |
+| IT | 6.4% | 4.9% | 12 | No bet | Nothing |
+| Financials | 31% | 23.7% | Not scored | No bet | Nothing |
 
 Two things became clear to me from this:
 
-- **All bets together can't be more than the direct stock money.** Auto takes about 7.6 of Aman's 20%, so the "too many good sectors" problem solves itself. Where I buy nothing, I'm a little below the index. That's fine, as long as I chose it.
-- **Connected bets count as one.** Auto makers, tyre companies and parts makers fall together, so they share one slice of the loss budget.
+- **All bets together can't be more than the direct stock money.** Aman's auto headroom is about 6.8 percentage points of Indian equity, or 29% of his direct money. That's too much for one conviction segment under my starting ranges. If he likes auto components, he might give that narrower segment 12.5% of his direct money (₹13,750). He doesn't need to use the rest of the broad auto allowance.
+- **Connected bets share a risk budget.** Auto makers, tyre companies and parts makers can all be hurt by the same slowdown. Even if I track them separately, I stress-test them together.
+
+### How I balance direct stocks with the entire portfolio
+
+If 50% of Aman's direct money is in four conviction segments, that's ₹55,000, or 10% of his equity and 5.5% of the entire ₹10 lakh. But the funds may already hold those same companies or industries. I add their underlying exposures to the direct holdings.
+
+For each sector or segment, the look-through weight is the sum of each fund's portfolio weight multiplied by its weight in that sector, plus the direct stock weight. All the percentages need the same denominator. I compare Indian equity exposure with the Nifty 500, rather than comparing an Indian index weight with my combined India and global allocation. In Aman's example, his ₹4.7 lakh of Indian equity is the denominator.
+
+As the direct part grows, the same conviction weight has a bigger impact. If 60% of my equity is direct stocks and 50% of that is in four bets, the four bets already make up 30% of my equity, before any overlap through funds. The other funds need to balance the broad exposures and risks, not blindly repeat the same bets. If all four rely on government capex, exports or one customer, I have less diversification than the number of segments suggests.
+
+I also check allocation weights against the original loss budget. If a high-conviction block is 30% of equity and I stress a simultaneous 50% fall in those stocks, that block alone could cost 15% of equity. I can then reduce the block, reduce the direct-stock share or keep more money outside equity. This is a stress test, not a prediction.
 
 ## 9. Shortlist in ten minutes
 
@@ -319,7 +446,7 @@ A rising P/E alone isn't a reason to sell. If estimates are rising too, I hold. 
 
 **Money I'm okay losing on this stock ÷ how much it can fall.**
 
-This is where the ₹2.5 lakh budget from section 3 ends up. Aman is okay losing 4% of his equity on one stock, which is ₹22,000. If ABC can fall 50%, his limit is **₹44,000**. But his room for auto is ₹42,000, which is lower. So that becomes the limit. The industry slice from section 8 caps the stock.
+This is where the ₹2.5 lakh budget from section 3 ends up. Aman's outer loss allowance is 4% of his equity, which is ₹22,000. If he assumes ABC could fall 50%, that gives a theoretical position ceiling of ₹44,000. But the broad auto headroom is ₹31,750, the narrower auto-components budget is ₹13,750, and 10% of his ₹1.1 lakh direct portfolio is ₹11,000. The smallest ceiling wins, so he initially targets **₹10,000** in ABC. An individual stock can fall more than 50%, even to zero; these ceilings don't guarantee a maximum loss.
 
 There's no magic number of stocks. Mostly direct stocks and only a handful of them is risky. If funds are doing the heavy lifting, fewer is fine. Just don't own more than you can keep track of.
 
@@ -329,15 +456,29 @@ This is a real problem when you have a job and limited time. So the money goes i
 
 | Stage | What Aman has done | Money in |
 |---|---|---|
-| Trial | Quick check of business, debt, pledge and price | ₹10,000 |
-| Thesis | Filled the table in step 11 | ₹16,000 more |
-| Proof | One or two results support it | ₹16,000 more |
+| Trial | Quick check of business, debt, pledge and price | ₹2,000 |
+| Thesis | Filled the table in step 11 | ₹4,000 more |
+| Proof | One or two results support it | ₹4,000 more |
 
 The trial has a deadline. If he hasn't done the work by the next result, he sells. Otherwise he ends up with 25 small stocks bought in a hurry.
 
 Even better is to study two or three areas while nobody is talking about them, and note the price where you'd buy. If an idea works only when you reach first, it's a trade. And people with jobs usually lose that race.
 
 Average down only if the reasons still hold and just the price has fallen. No borrowed money and no F&O. SEBI found that [more than 91% of individual F&O traders lost money in FY25](https://www.business-standard.com/amp/markets/news/net-losses-of-traders-in-fo-widens-in-fy25-sebi-study-125070701221_1.html).
+
+### Timing additions: broad market analysis and tactical rotation
+
+As I discussed in [my reel on market phases](https://www.instagram.com/reel/DhN-kugAsbi/), a flat index can hide a strong rally or sell-off in individual sectors. Within my allocation buffers, I time discretionary additions using two views: **broad markets** (interest rates, inflation, yields, earnings, currency, liquidity and breadth across equity, gold and debt) and **segment rotation** (relative strength, momentum, earnings and valuations).
+
+| Market phase | My approach |
+|---|---|
+| Normal market | Regular core investments within the target |
+| Clear downtrend | Planned tranches at key levels in the core or well-researched value stocks |
+| Early recovery | Add more to the core once the trend starts recovering |
+| Confirmed uptrend | Selective momentum exposure or ETFs within the risk budget |
+| Stretched valuation, weakening sentiment | Reassess, potentially trim the overweight |
+
+This isn't about switching every SIP off on a headline. A tactical plan needs predefined levels, a deployment schedule and cash limits; I don't want to miss a recovery waiting for certainty. For stocks, add when research confirms the thesis and valuation is fair, or selectively on pullbacks and recovery.
 
 ## 15. Track it without making it a second job
 
@@ -360,6 +501,19 @@ One number missed, so he **stops adding**. For each industry I also watch demand
 | All fine, price is fair | Add up to your limit |
 | All fine, price is stretched | Hold, put new money somewhere else |
 
+### Add sector rotation and broader market conditions to the tracking
+
+Every week I check broad markets and 8-week relative strength, 2-week relative momentum and momentum acceleration against Nifty 500. A quadrant can change in days; confirm across weekly observations, breadth and earnings estimates. At every result, revisit the original earnings thesis; in between, track valuation concerns and negative sentiment.
+
+| Stage | If the long-term thesis is intact |
+|---|---|
+| Improving | Research early; add in phases if recovery, earnings and valuation support it |
+| Leading | Ride the trend; selectively add on positive earnings triggers or pullback reversals |
+| Weakening | Distinguish profit booking from worse earnings or a negative catalyst; trim excess if stretched and sentiment weakens |
+| Lagging | Don't add just because it fell. Look for fundamental improvement and recovering momentum |
+
+I may hold CDMO through a normal correction if long-term earnings remain intact, but trim an overstretched PSU bank position after a temporary negative event. Falling earnings estimates aren't automatically value, and if the thesis breaks, I reassess regardless of the quadrant. The [sector rotation article](/blog/sector-rotation/) has the calculations, charts and examples.
+
 When I shift money, I use fresh money first, because jumping in and out costs. In a [well-known US study](https://faculty.haas.berkeley.edu/odean/papers/returns/Returns.html), the households that traded the most earned 11.4% a year when the market gave 17.9%.
 
 ### Compare the whole money first
@@ -372,14 +526,32 @@ I compare everything against a **benchmark mix** with the same split as mine. Ea
 | Flexi cap | ₹1.1 lakh | 12% | 14% | +₹2,200 |
 | Global index fund | ₹0.8 lakh | 14% | 13.8% | −₹160 |
 | Direct stocks | ₹1.1 lakh | 12% | 8% | −₹4,400 |
-| Debt, gold, cash | ₹4.5 lakh | 7.6% | 7.6% | +₹250 |
-| **Total** | **₹10 lakh** | **10.2%** | **9.9%** | **−₹2,610** |
+| Debt, gold, cash | ₹4.5 lakh | 7.6% | 7.6% | ₹0 |
+| **Total** | **₹10 lakh** | **10.2%** | **9.9%** | **−₹2,860** |
 
-His funds are doing their job. The stocks are pulling him down. One year doesn't prove skill either way, but it shows where to look. If money goes in on different dates, use XIRR.
+His funds are doing their job. The stocks are pulling him down. One year doesn't prove skill either way, but it shows where to look. If money goes in on different dates, I use XIRR to know my actual money-weighted return. To compare investment performance with a benchmark, I also use time-weighted returns, which remove the effect of deposits and withdrawals; alternatively I match the cash-flow dates in a benchmark XIRR comparison.
+
+### Did I take more risk to get that return?
+
+Making 16% against a market that made 12% sounds good. But what if my money fell 35% on the way, compared with 15% for the market? I need to compare how much risk I took to get those extra four points.
+
+| Metric | What I measure | Why I compare it with the benchmark |
+|---|---|---|
+| Annualised return | Geometric return over the same period | How much more (or less) I made |
+| Annualised volatility | Standard deviation of periodic returns, annualised (daily × square root of 252, approximately) | How much my portfolio fluctuates |
+| Maximum drawdown | Largest percentage decline from an earlier peak to a subsequent trough | How bad the worst observed fall was |
+| Beta | Covariance of portfolio and benchmark returns divided by the variance of benchmark returns | How sensitive my portfolio has been to the market; 1.2 means roughly 20% more market sensitivity, not a guaranteed 20% larger fall |
+| Sharpe ratio | Annualised excess return over the risk-free rate divided by annualised volatility, using a consistent periodic convention | How much excess return I earned per unit of total volatility |
+
+For an illustration, suppose the direct stock portfolio made 16% annualised with 28% volatility, a 35% maximum drawdown and beta of 1.3. Nifty 500 TRI made 12%, with 16% volatility and a 15% drawdown over the same period. Using a 6% risk-free rate and the simplified annual return calculation, my Sharpe ratio is about 0.36, compared with 0.38 for the benchmark. I made more money, but didn't significantly improve the return per unit of volatility. The drawdown may also exceed my loss budget. All these numbers are imaginary.
+
+I calculate these using the same dates, currency, return frequency and dividend treatment, with cash-flow-adjusted portfolio NAV returns. For actual Sharpe ratios I use periodic excess returns and annualise them consistently, rather than using XIRR as the numerator. I prefer a rolling one-year view for recent behaviour and three years where history allows. A short sample can be misleading. I compare the equity sleeve to its equity benchmark and the whole portfolio to its policy benchmark mix (including debt, gold and cash), rather than making a lower-risk whole portfolio compete against a 100% equity index.
+
+I don't need every metric to be better all the time. A growth tilt may have higher beta and volatility. But if it consistently produces worse risk-adjusted returns or a drawdown I can't tolerate, I reconsider how much I've allocated to it. Past beta and drawdown aren't a ceiling for future losses, so I still run the stress test from section 8.
 
 ### Then each industry bet
 
-Two questions: was the industry right, and was my company right within it? Say Nifty 500 gave 12%, [Nifty Auto](https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-auto) gave 18%, and Aman's auto stocks gave 14% (imaginary). The industry call was good, but his picking was 4 points behind. A simple auto index fund would have done better. If the industry is behind too, I check the thesis again. And if my stocks beat a lagging industry, it's a good company in the wrong place, or too early.
+Two questions: was the industry right, and was my company right within it? Say Nifty 500 gave 12%, [Nifty Auto](https://www.niftyindices.com/indices/equity/sectoral-indices/nifty-auto) gave 18%, and Aman's auto stocks gave 14% (imaginary). The industry call was good, but his picking was 4 points behind. A simple auto index fund would have done better. If the industry is behind too, I check the thesis again. And if my stocks beat a lagging industry, they may be relatively stronger, but the industry itself can remain weak. I use a separate relative strength and momentum chart for this. I've explained the actual calculation, how I pick 8-week and 2-week windows, and real examples in [my sector rotation article](/blog/sector-rotation/).
 
 ## 16. When to sell
 
