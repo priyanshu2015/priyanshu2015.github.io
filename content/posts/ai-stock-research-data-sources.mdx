@@ -62,6 +62,12 @@ Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use
 
 **Claude Code:** Extract the same ZIP files into `.claude/skills/` in your project, then open Claude Code from that folder. You can also ask it to use the skills by name.
 
+**ChatGPT:** Open **Skills**, choose **Add**, then **Upload from your computer**. Select each downloaded ZIP. Once installed, select the skills in a chat or ask ChatGPT to use them.
+
+**Claude:** Open **Customize → Skills**, choose **+ → Create skill → Upload a skill**, and select each ZIP. Enable code execution in Claude’s settings if prompted.
+
+To make a version with your own preferred sources, ask ChatGPT to create a skill using the downloaded instructions and your changes. In Codex, invoke `$skill-creator` and describe the changes. Review the resulting skill before using it.
+
 **For portfolio data:** Connect only the broker you use, or use Kite CLI if you’re on Zerodha. For public quotes or charts, use the market-data connector that covers the exchange and timeframe you need. The connector supplies data. The skills tell Codex how to use it.
 
 **For strategy runs:** Set up Kite Investment Lab alongside Kite CLI. I use Codex and the skills to review the business and valuation. Kite CLI supplies market data, and the repo runs the same rotation, reversal and entry rules each time. The setup walkthrough includes a demo that runs without signing in to Kite. [Setting up Zerodha Kite CLI and Codex for investment research](/blog/zerodha-kite-cli-codex-investing/)
