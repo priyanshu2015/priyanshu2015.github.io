@@ -1,8 +1,8 @@
 ---
 title: "Setting up Zerodha Kite CLI and Codex for investment research"
-seoTitle: "Setting Up Zerodha Kite CLI and Codex for Investment Research"
+seoTitle: "Zerodha Kite CLI vs Kite MCP for Investment Research"
 description: "A Codex setup for monitoring a Zerodha portfolio, researching a company using live account and market data, and running custom strategies for entry timing."
-seoDescription: "See how Zerodha Kite CLI and Codex work together for portfolio review, stock research, sector rotation and potential entry timing."
+seoDescription: "Compare Zerodha Kite CLI and Kite MCP, and see how to use Codex for portfolio monitoring, stock research, sector rotation and entry timing."
 date: 2026-12-25
 updated: 2026-12-25
 image: /images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-social.webp
@@ -17,7 +17,7 @@ When Zerodha introduced Kite CLI in December, I put together a setup in Codex to
 
 The basic setup works for anyone with a Kite account who wants to review holdings, check prices or research a stock. The strategies I built on top of it are for a more specific use case.
 
-## When does Kite CLI make more sense than MCP?
+## When does Zerodha Kite CLI make more sense than Kite MCP?
 
 For a question like “What do I hold, and how has it moved?”, Kite MCP can bring the data straight into an AI chat. I wanted to be able to do that in Codex, then use the same data source in scripts I could run again on my own. Kite CLI gives me both. Codex can call it from chat to fetch holdings or prices, and a terminal script can call it to get the data it needs. Kite CLI also handles sign-in and gives me a screen for monitoring the market. I’d use the APIs directly if I were building a separate app.
 
