@@ -13,33 +13,54 @@ draft: false
 
 [![Codex research chat beside the Kite CLI market watchlist and Nifty Bank chart](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)
 
-Zerodha recently released Kite CLI, a way to use Kite from the terminal. Once it’s installed, run `kite` and sign in to open the dashboard. It shows live market data, charts, holdings and P&L, and lets you place and manage orders. You can keep it open alongside an AI chat in Codex or Claude Code. [Zerodha’s Kite CLI](https://github.com/zerodha/kite-cli)
+Zerodha recently released Kite CLI. It brings Kite’s market data, charts, portfolio and order management to the terminal. Open that dashboard alongside Codex or Claude Code to monitor the market and research stocks from the same workspace.
 
-I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run sector rotation, reversal and entry strategies. It’s for long-term investors who already follow a set of stocks or themes and want to identify potential entry zones. The setup below brings these strategies and company research into the same workspace. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+## What Kite CLI can do
+
+Install Kite CLI, open a terminal and run:
+
+```sh
+kite
+```
+
+Sign in when prompted. This opens Kite’s terminal user interface (TUI). Use the number keys `1`–`6` to switch between its views.
+
+| View | What it shows |
+| --- | --- |
+| **Overview** | Market indices and movers, portfolio value, holdings and P&L |
+| **Trading** | Live watchlists, interactive charts and market depth. You can also place and manage orders here. |
+| **Portfolio** | Holdings, positions, mutual funds and margins |
+| **Option Chain** | Calls and puts by expiry, open interest and charts |
+| **Orders** | Open, completed, cancelled and rejected orders, plus GTTs and price alerts |
+| **IPO & Bids** | IPO issues, bids and submitted IPO application status. Press `a` in the IPO section to switch to applications. Open the issue on Kite Web to apply. |
+
+[Kite CLI installation](https://github.com/zerodha/kite-cli#installation) · [Kite terminal interface guide](https://github.com/zerodha/kite-cli/blob/main/docs/guide/tui.md)
 
 ## When to use Kite CLI, Kite MCP or Kite Connect
 
-- **Kite MCP** connects Kite data to an AI chat. It works well for questions about holdings, prices or market moves. [Kite MCP](https://zerodha.com/products/mcp/)
-- **Kite CLI** provides a terminal dashboard and commands that scripts can call. For a recurring scan, write and test the rules once. The same script applies the same calculations each time, with or without an AI chat. For example, a reversal rule can specify the lookback, moving averages and confirmation needed. Codex or Claude Code can help write and test it.
-- **Kite Connect APIs** give developers direct access to build an app or a service. Kite CLI already provides the interface for viewing charts, tracking the portfolio and managing orders from the terminal. [Kite Connect documentation](https://kite.trade/docs/connect/v3/)
+**Kite CLI** is useful when you want a market dashboard and terminal commands that scripts can run. For a recurring scan, put the rules in a script and test them once. The script applies the same calculation to the same inputs each time, whether you run it directly or ask Codex or Claude Code to run it.
 
-## Portfolio review and company research
+**Kite MCP** gives an AI assistant access to Kite data in chat. It works well for a question about holdings, prices or market moves. For recurring calculations, a script keeps the lookback, formula and confirmation rules explicit across runs. [Kite MCP](https://zerodha.com/products/mcp/)
 
-The terminal dashboard shows holdings, their market value and P&L. In chat, the **Kite skill** tells the assistant how to fetch holdings and prices through Kite CLI. It’s included in Kite Investment Lab.
+**Kite Connect APIs** give developers direct access to build an application or service. For an individual workflow, Kite CLI already provides the dashboard, sign-in and commands for retrieving data. [Kite Connect documentation](https://kite.trade/docs/connect/v3/)
 
-For company research, use the **Data-backed stock analysis** skill. It guides the review of how a business makes money, what could change its earnings, and what the current price already assumes. The separate **Stock research data sources** skill tells the assistant where to look for evidence, such as company filings, earnings calls and market data. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
+## Custom strategies with Kite Investment Lab
 
-[![Full Codex dashboard with the research chat and a terminal rotation chart comparing Indian indices against Nifty 500](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)
+I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run checks for long-term investors looking for potential entry zones. The strategies can complement a business and valuation review. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
-## Technical checks for entry timing
-
-Kite Investment Lab runs three checks that can be used after the business and valuation review.
-
-- **Rotation** shows which sectors or instruments are gaining ground against a benchmark.
+- **Sector rotation** shows which sectors or instruments are gaining ground against a benchmark.
 - **Reversal** checks whether a pullback is starting to turn, using a breakout level, momentum and volume.
 - **Entry** checks how that move fits with the 50-day and 200-day averages. When the rules qualify, it gives a price band to watch.
 
-A sector can outperform Nifty 500 while an individual stock in it is still below its 200-day average. The rotation chart shows how the sector is doing relative to the market. The stock-level checks show whether the recovery has gone far enough to identify a potential entry zone.
+[![Codex research chat beside a terminal rotation chart comparing Indian indices against Nifty 500](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)
+
+## Market monitoring and research in one workspace
+
+Open Kite Investment Lab as a project in Codex or Claude Code. Keep `kite` running in a terminal pane for watchlists, charts and portfolio monitoring. Use another terminal pane in the repo to run the strategy scripts.
+
+Use the assistant chat for company and portfolio research. The **Kite skill** bundled with the repo tells the assistant how to fetch holdings and prices. The **Data-backed stock analysis** skill guides the qualitative research through the business, its competitive position, its earnings outlook and what the price already assumes. The **Stock research data sources** skill tells the assistant where to find the evidence, such as company filings and earnings calls. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
+
+For a stock under review, use chat to assess the business and valuation, run the technical checks to find levels worth watching, and open the chart in Kite to inspect those levels. The same workspace keeps portfolio exposure and market conditions in view.
 
 ## Set up Kite Investment Lab and the research skills
 
