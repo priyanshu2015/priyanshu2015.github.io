@@ -13,27 +13,27 @@ draft: false
 
 [![Codex research chat beside the Kite CLI market watchlist and Nifty Bank chart](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)
 
-Zerodha recently released Kite CLI. This setup brings portfolio reviews, company research and custom strategies into one Codex workspace. The chat is used for research, while the terminal shows the market dashboard and strategy results.
+Zerodha recently released Kite CLI, a way to use Kite from the terminal. Once it’s installed, run `kite` and sign in to open the dashboard. It shows live market data, charts, holdings and P&L, and lets you place and manage orders. You can keep it open alongside an AI chat in Codex or Claude Code. [Zerodha’s Kite CLI](https://github.com/zerodha/kite-cli)
 
-The basic setup works for anyone with a Kite account who wants to review holdings, check prices or research a stock. The included strategies focus on long-term investors looking for potential entry zones.
+I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run sector rotation, reversal and entry strategies. It’s for long-term investors who already follow a set of stocks or themes and want to identify potential entry zones. The setup below brings these strategies and company research into the same workspace. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
-## Choosing between Zerodha Kite CLI and Kite MCP
+## When to use Kite CLI, Kite MCP or Kite Connect
 
-Kite MCP connects portfolio and market data to an AI chat. Kite CLI also lets Codex fetch that data in chat, and lets scripts use it for repeatable calculations. Its terminal dashboard shows the portfolio and market, and handles Kite sign-in. Kite Connect APIs provide direct access for a separate application.
-
-Codex or Claude Code can write and test a rule for a stock recovering after a drop. Specify the lookback, moving averages and confirmation needed. Once the rule is in the repo, run it from the terminal, or ask the assistant to change it or explain a result.
+- **Kite MCP** connects Kite data to an AI chat. It works well for questions about holdings, prices or market moves. [Kite MCP](https://zerodha.com/products/mcp/)
+- **Kite CLI** provides a terminal dashboard and commands that scripts can call. For a recurring scan, write and test the rules once. The same script applies the same calculations each time, with or without an AI chat. For example, a reversal rule can specify the lookback, moving averages and confirmation needed. Codex or Claude Code can help write and test it.
+- **Kite Connect APIs** give developers direct access to build an app or a service. Kite CLI already provides the interface for viewing charts, tracking the portfolio and managing orders from the terminal. [Kite Connect documentation](https://kite.trade/docs/connect/v3/)
 
 ## Portfolio review and company research
 
-The Kite CLI dashboard in the terminal shows holdings, their market value and P&L. Codex can fetch the latest holdings and prices through Kite CLI. The stock analysis skill can then review a business, its earnings outlook and what the price already assumes.
+The terminal dashboard shows holdings, their market value and P&L. In chat, the **Kite skill** tells the assistant how to fetch holdings and prices through Kite CLI. It’s included in Kite Investment Lab.
 
-A portfolio review can identify positions that depend on the same customers or spending decisions. For a company review, the skill traces how demand turns into sales and cash, checks analyst expectations, and assesses valuation. The source guide tells Codex where to find filings, prices and other research data. [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
+For company research, use the **Data-backed stock analysis** skill. It guides the review of how a business makes money, what could change its earnings, and what the current price already assumes. The separate **Stock research data sources** skill tells the assistant where to look for evidence, such as company filings, earnings calls and market data. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
 
 [![Full Codex dashboard with the research chat and a terminal rotation chart comparing Indian indices against Nifty 500](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)
 
 ## Technical checks for entry timing
 
-The strategies are for long-term investors who already follow a list of stocks or themes and want help deciding when to take a closer look.
+Kite Investment Lab runs three checks that can be used after the business and valuation review.
 
 - **Rotation** shows which sectors or instruments are gaining ground against a benchmark.
 - **Reversal** checks whether a pullback is starting to turn, using a breakout level, momentum and volume.
@@ -41,9 +41,9 @@ The strategies are for long-term investors who already follow a list of stocks o
 
 A sector can outperform Nifty 500 while an individual stock in it is still below its 200-day average. The rotation chart shows how the sector is doing relative to the market. The stock-level checks show whether the recovery has gone far enough to identify a potential entry zone.
 
-## Set up the repo and research skill in Codex
+## Set up Kite Investment Lab and the research skills
 
-These steps are for macOS or Linux with Git, Python 3.10 or later, and Codex installed.
+These steps are for macOS or Linux with Git, Python 3.10 or later, and Codex or Claude Code installed.
 
 ### 1. Clone the repo and try a demo
 
@@ -58,7 +58,7 @@ python -m pip install -r requirements.txt
 python lab.py rotation --demo --terminal-chart
 ```
 
-### 2. Add both skills to the Codex project
+### 2. Add the research skills
 
 The repo includes the Kite skill at `.agents/skills/kite/SKILL.md`. Download both the stock analysis and data-source skills from their pages. The commands below assume the ZIPs are in `~/Downloads`. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Stock research data sources](/finance/skills/stock-research-data-sources/)
 
@@ -70,7 +70,7 @@ unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
 unzip -n ~/Downloads/stock-research-data-sources.zip -d .agents/skills
 ```
 
-You should now have `.agents/skills/kite/SKILL.md`, `.agents/skills/data-backed-stock-analysis/SKILL.md`, and `.agents/skills/stock-research-data-sources/SKILL.md`. Open the repo as a local project in Codex, or run `codex` from the repo folder. In the CLI, type `$` or run `/skills` to see the available skills.
+You should now have `.agents/skills/kite/SKILL.md`, `.agents/skills/data-backed-stock-analysis/SKILL.md`, and `.agents/skills/stock-research-data-sources/SKILL.md`. Open the repo as a local project in Codex, or run `codex` from the repo folder. In the CLI, type `$` or run `/skills` to see the available skills. For Claude Code, extract the research ZIPs into `.claude/skills/` and copy the bundled `.agents/skills/kite` folder there. [Skill installation options](/blog/ai-stock-research-data-sources/#install-the-skills)
 
 ### 3. Run a portfolio review or a strategy
 
