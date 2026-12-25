@@ -90,7 +90,7 @@ When citing an investor’s view, name the author and link their profile as well
 
 ## Install the skills
 
-Download both ZIP files using the links above. Open your project folder in a terminal and run the commands below. They put the skills in the project's `.agents/skills/` folder, where Codex can find them. These commands assume the ZIPs are in your Downloads folder on macOS or Linux.
+Download both ZIP files using the links above. Open your project folder in a terminal and run the commands below. They put the skills in the project's `.agents/skills/` folder, where Codex can find them. For a global install across your projects, use `~/.agents/skills/` in each command. These commands assume the ZIPs are in your Downloads folder on macOS or Linux.
 
 ```sh
 mkdir -p .agents/skills
@@ -100,7 +100,7 @@ unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
 
 Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use `/skills` to select the skills, then ask Codex to use both skills to research a company. If they don't appear, restart Codex.
 
-**Claude Code:** Extract the same ZIP files into `.claude/skills/` in your project, then open Claude Code from that folder. You can also ask it to use the skills by name.
+**Claude Code:** Extract the same ZIP files into `.claude/skills/` for one project or `~/.claude/skills/` for all your projects. You can also ask it to use the skills by name.
 
 **ChatGPT:** Open **Skills**, choose **Add**, then **Upload from your computer**. Select each downloaded ZIP. Once installed, select the skills in a chat or ask ChatGPT to use them.
 
