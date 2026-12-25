@@ -1,5 +1,5 @@
 ---
-title: "Data sources I tell AI to prioritise for stock research"
+title: "Data sources to prioritise for AI stock research"
 seoTitle: "AI Stock Research Data Sources for India and the US"
 description: "My source order for researching stocks and mutual funds with AI, from filings and earnings calls to broker data, valuation history, institutional flows and investor views."
 seoDescription: "Choose reliable data sources for AI stock research. Use NSE, BSE, SEC EDGAR, Screener, AMFI and broker data, with two downloadable research skills."
@@ -10,11 +10,11 @@ section: research
 draft: false
 ---
 
-These are the data sources I tell AI to prioritise when researching stocks and my portfolio. The sources depend on the question. Company filings and earnings calls come first for reported results and management commentary.
+Use these sources when asking AI to research a stock, review a portfolio or check a valuation.
 
-## My custom skills
+## Research skills
 
-The structure I give AI for business and valuation research is [Data-backed stock analysis](/finance/skills/data-backed-stock-analysis/). The [stock research data sources skill](/finance/skills/stock-research-data-sources/) tells it where to look for the data.
+[Data-backed stock analysis](/finance/skills/data-backed-stock-analysis/) gives AI a structure for business and valuation research. [Stock research data sources](/finance/skills/stock-research-data-sources/) tells it which sources to use.
 
 [Download the data sources skill](/skills/stock-research-data-sources.zip) · [Download the stock analysis skill](/skills/data-backed-stock-analysis.zip)
 
@@ -43,11 +43,16 @@ The structure I give AI for business and valuation research is [Data-backed stoc
 | Analysis, earnings call transcripts and investor articles | [Seeking Alpha](https://seekingalpha.com/earnings/earnings-call-transcripts) |
 | Company filings | [SEC EDGAR](https://www.sec.gov/search-filings) |
 
-## Valuations and institutional flows
+## Valuations
 
 | Need | Source |
 | --- | --- |
 | Indian market valuation and historical ranges | [TipSheet](https://tipsheet.markets/stocks/valuation/) |
+
+## Institutional flows
+
+| Need | Source |
+| --- | --- |
 | Daily FII/DII buying and selling | [NSE FII/DII activity](https://www.nseindia.com/reports/fii-dii) |
 
 ## Insider trades
@@ -58,13 +63,23 @@ The structure I give AI for business and valuation research is [Data-backed stoc
 | India | [NSE bulk and block deals](https://www.nseindia.com/report-detail/display-bulk-and-block-deals) | Reported large trades |
 | US | [SEC EDGAR Form 4](https://www.sec.gov/edgar/search/#/forms=4) | Changes in insider ownership |
 
-## Social sentiment and investor views
+## Social sentiment
 
-I use [X](https://x.com/), [Reddit](https://www.reddit.com/) and [Stocktwits](https://stocktwits.com/) to understand what investors are discussing. For investor articles and theses, I also look at [Seeking Alpha](https://seekingalpha.com/) and [Substack](https://substack.com/).
+Use social discussion to gauge sentiment.
+
+| Platform | What to look for |
+| --- | --- |
+| [X](https://x.com/) | Discussion among fund managers, analysts and traders |
+| [Reddit](https://www.reddit.com/) | Retail investor discussion, including r/IndianStockMarket, r/stocks and r/wallstreetbets |
+| [Stocktwits](https://stocktwits.com/) | Bullish and bearish sentiment and spikes in discussion |
+
+## Experienced investors’ views and theses
+
+Use [Seeking Alpha](https://seekingalpha.com/) and [Substack](https://substack.com/) for investor articles, investing approaches and theses.
 
 When citing an investor’s view, name the author and link their profile as well as the article. State their experience where it can be verified. If their track record cannot be verified, say so. Keep the opinion separate from company facts.
 
-## Priority rule I give AI
+## Source priority for AI
 
 1. Company filings and earnings calls come first for company results and management statements.
 2. Use Screener.in for historical Indian company numbers and check material figures against the filing.
@@ -83,7 +98,7 @@ unzip -n ~/Downloads/stock-research-data-sources.zip -d .agents/skills
 unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
 ```
 
-Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use `/skills` to select the skills, then try the prompt above. If they don't appear, restart Codex.
+Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use `/skills` to select the skills, then ask Codex to use both skills to research a company. If they don't appear, restart Codex.
 
 **Claude Code:** Extract the same ZIP files into `.claude/skills/` in your project, then open Claude Code from that folder. You can also ask it to use the skills by name.
 
@@ -95,4 +110,4 @@ To make a version with your own preferred sources, ask ChatGPT to create a skill
 
 **For portfolio data:** Connect only the broker you use, or use Kite CLI if you’re on Zerodha. For public quotes or charts, use the market-data connector that covers the exchange and timeframe you need. The connector supplies data. The skills tell Codex how to use it.
 
-**For strategy runs:** Set up Kite Investment Lab alongside Kite CLI. I use Codex and the skills to review the business and valuation. Kite CLI supplies market data, and the repo runs the same rotation, reversal and entry rules each time. The setup walkthrough includes a demo that runs without signing in to Kite. [Setting up Zerodha Kite CLI and Codex for investment research](/blog/zerodha-kite-cli-codex-investing/)
+**For strategy runs:** Set up Kite Investment Lab alongside Kite CLI. Use Codex and the skills to review the business and valuation. Kite CLI supplies market data, and the repo runs the same rotation, reversal and entry rules each time. The setup walkthrough includes a demo that runs without signing in to Kite. [Setting up Zerodha Kite CLI and Codex for investment research](/blog/zerodha-kite-cli-codex-investing/)
