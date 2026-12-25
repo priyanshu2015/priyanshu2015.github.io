@@ -25,7 +25,7 @@ If I want to check whether a stock has recovered after a drop, I can ask Codex o
 
 ## Portfolio review and company research
 
-The Kite dashboard shows my holdings, their market value and P&L. In chat, I can ask Codex to fetch the latest holdings and prices through Kite CLI. I use my stock analysis skill to look at the business, its earnings outlook and what the price already assumes. [Data-backed stock analysis skill](https://priyanshu.one/finance/skills/data-backed-stock-analysis/)
+The Kite dashboard shows my holdings, their market value and P&L. In chat, I can ask Codex to fetch the latest holdings and prices through Kite CLI. I use my stock analysis skill to look at the business, its earnings outlook and what the price already assumes.
 
 For a portfolio review, I look for positions that depend on the same customers or spending decisions. For a company review, the skill helps me trace how demand turns into sales and cash, check what analysts already expect, and judge whether the valuation leaves room if the business delivers.
 
@@ -41,7 +41,44 @@ I built the strategies for long-term investors who already follow a list of stoc
 
 A sector can outperform Nifty 500 while an individual stock in it is still below its 200-day average. The rotation chart shows how the sector is doing relative to the market. The stock-level checks show whether the recovery has gone far enough to identify a potential entry zone.
 
-The repo has setup instructions. Once Kite is set up, these commands print the market chart and the watchlist review directly. Use `--demo` to try them with sample data, `--symbols` to choose stocks, or `--benchmark` to change the comparison. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+## Set up the repo and research skill in Codex
+
+These steps are for macOS or Linux with Git, Python 3.10 or later, and Codex installed.
+
+### 1. Clone the repo and try a demo
+
+Open a terminal and run these commands. The demo uses sample prices and works without a Kite login. If you want to use your own holdings or market data, follow the Kite CLI installation steps in the repo README, sign in with `kite auth login`, and run `kite doctor` to check the session. Sign in yourself in the terminal. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+
+```sh
+git clone https://github.com/priyanshu2015/kite-investment-lab.git
+cd kite-investment-lab
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python lab.py rotation --demo --terminal-chart
+```
+
+### 2. Add both skills to the Codex project
+
+The repo already includes the Kite skill at `.claude/skills/kite/SKILL.md`. Make it available to Codex from the repo’s `.agents/skills/` folder. Choose **Download .zip** on the research skill page. The unzip command below assumes your browser saved the ZIP to `~/Downloads`. [Data-backed stock analysis skill](https://priyanshu.one/finance/skills/data-backed-stock-analysis/)
+
+Run these commands from the repo folder:
+
+```sh
+mkdir -p .agents/skills
+ln -s ../../.claude/skills/kite .agents/skills/kite
+unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
+```
+
+You should now have `.agents/skills/kite/SKILL.md` and `.agents/skills/data-backed-stock-analysis/SKILL.md`. Open the repo as a local project in Codex, or run `codex` from the repo folder. In the CLI, type `$` or run `/skills` to see the available skills.
+
+### 3. Run a portfolio review or a strategy
+
+With Kite signed in, try this in Codex:
+
+> Use `$kite` to read my holdings. Use `$data-backed-stock-analysis` to research a company I name. Show what drives its earnings and what the current price already assumes.
+
+For a technical review, ask Codex to run a strategy using the repo’s `.venv/bin/python`, or run the commands below yourself from the activated environment. Use `--symbols` to choose stocks or `--benchmark` to change the comparison.
 
 ```sh
 python lab.py rotation --terminal-chart
