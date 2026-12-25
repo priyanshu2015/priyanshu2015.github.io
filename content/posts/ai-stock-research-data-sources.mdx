@@ -93,7 +93,11 @@ Articles, investing philosophy and theses from experienced investors. [Seeking A
 
 ## Install the skills
 
-Download both ZIP files using the links above. Open your project folder in a terminal and run the commands below. They put the skills in the project's `.agents/skills/` folder, where Codex can find them. For a global install across your projects, use `~/.agents/skills/` in each command. These commands assume the ZIPs are in your Downloads folder on macOS or Linux.
+Download both ZIP files using the links above. Choose one installation option based on where you’ll use the skills.
+
+### Option 1 — Install from the terminal
+
+**Codex.** From your project folder, run these commands on macOS or Linux. For a global install across your projects, use `~/.agents/skills/` in each command.
 
 ```sh
 mkdir -p .agents/skills
@@ -101,13 +105,15 @@ unzip -n ~/Downloads/stock-research-data-sources.zip -d .agents/skills
 unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
 ```
 
-Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use `/skills` to select the skills, then ask Codex to use both skills to research a company. If they don't appear, restart Codex.
+Open the project in Codex or run `codex` from its terminal. Type `$` or use `/skills` to select the skills. If the skills don’t appear, restart Codex.
 
-**Claude Code:** Extract the same ZIP files into `.claude/skills/` for one project or `~/.claude/skills/` for all your projects. You can also ask it to use the skills by name.
+**Claude Code.** Extract both ZIP files into `.claude/skills/` for one project or `~/.claude/skills/` for all your projects. Open Claude Code and ask it to use the skills by name.
 
-**ChatGPT:** Open **Skills**, choose **Add**, then **Upload from your computer**. Select each downloaded ZIP. Once installed, select the skills in a chat or ask ChatGPT to use them.
+### Option 2 — Upload from the app
 
-**Claude:** Open **Customize → Skills**, choose **+ → Create skill → Upload a skill**, and select each ZIP. Enable code execution in Claude’s settings if prompted.
+**ChatGPT.** Open **Skills**, choose **Add**, then **Upload from your computer**. Select each ZIP. Ask ChatGPT to use the skills by name.
+
+**Claude.** Open **Customize → Skills**, choose **+ → Create skill → Upload a skill**, and select each ZIP. Enable code execution in Claude’s settings if prompted.
 
 To make a version with your own preferred sources, ask ChatGPT to create a skill using the downloaded instructions and your changes. In Codex, invoke `$skill-creator` and describe the changes. Review the resulting skill before using it.
 
