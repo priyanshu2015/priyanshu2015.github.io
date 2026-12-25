@@ -7,6 +7,10 @@ description: Choose and verify sources for Indian and US stock research, Indian 
 
 Use this skill to choose the right evidence for each claim. Use Data-backed stock analysis alongside it when the task calls for a business thesis, earnings analysis, or valuation judgment.
 
+To install this skill, download the ZIP from this page and extract it into your project's `.agents/skills/` folder for Codex or `.claude/skills/` for Claude Code. Open your assistant in that project and ask it to use `$stock-research-data-sources`. For the complete source list, installation steps and an example prompt, see [Data sources I tell AI to prioritise for stock research](/blog/ai-stock-research-data-sources/).
+
+Web access is needed to look up online sources. A broker connection is useful when the question requires your holdings or account prices. Add the separate [Data-backed stock analysis skill](/finance/skills/data-backed-stock-analysis/) for a business and valuation review.
+
 ## Identify what needs verification
 
 - Confirm the issuer, listing, currency, fiscal period, and cutoff date. For a live quote, report the exchange, timestamp, time zone and whether the price was live, delayed, or the latest completed close.
