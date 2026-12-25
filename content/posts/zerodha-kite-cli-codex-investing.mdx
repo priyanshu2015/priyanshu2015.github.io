@@ -1,8 +1,8 @@
 ---
 title: "Setting up Zerodha Kite CLI and Codex for investment research"
 seoTitle: "Setting Up Zerodha Kite CLI and Codex for Investment Research"
-description: "A setup I recently put together for portfolio monitoring, company research and custom strategies using Zerodha Kite CLI and Codex."
-seoDescription: "Set up Zerodha Kite CLI and Codex for stock research, portfolio monitoring, market charts and custom strategies. See where Kite MCP and APIs fit."
+description: "A Codex setup for monitoring a Zerodha portfolio, researching a company using live account and market data, and running custom strategies for entry timing."
+seoDescription: "See how Zerodha Kite CLI and Codex work together for portfolio review, stock research, sector rotation and potential entry timing."
 date: 2026-12-25
 updated: 2026-12-25
 image: /images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-social.webp
@@ -13,27 +13,39 @@ draft: false
 
 [![Full Codex dashboard with the defence research conversation and a terminal rotation chart comparing Indian indices against Nifty 500](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)
 
-After Zerodha introduced Kite CLI in December, I put together a setup in Codex to see how much of an investment review I could do from one window. To try it out, I reviewed my defence holdings. The chat is on the left for research and strategy changes. On the right, the terminal tabs show my Kite portfolio, the market, and the strategies I built in my repo. Both Codex and the scripts get their Kite data through the CLI. [Zerodha’s Kite CLI announcement](https://zerodha.com/z-connect/business-updates/introducing-kite-cli)
+When Zerodha introduced Kite CLI in December, I put together a setup in Codex to do three things in one window: see what’s happening in my portfolio and the market, research a company, and run a calculation or strategy on current Kite data. I tried it on my defence holdings. The chat is on the left. On the right, one terminal tab has the portfolio and market overview, and another runs the strategies.
+
+The basic setup works for anyone with a Kite account who wants to review holdings, check prices or research a stock. The strategies I built on top of it are for a more specific use case.
+
+## When does Kite CLI make more sense than MCP?
+
+For a question like “What do I hold, and how has it moved?”, Kite MCP can bring the data straight into an AI chat. I wanted to be able to do that in Codex, then use the same data source in scripts I could run again on my own. Kite CLI gives me both. Codex can call it from chat to fetch holdings or prices, and a terminal script can call it to get the data it needs. Kite CLI also handles sign-in and gives me a screen for monitoring the market. I’d use the APIs directly if I were building a separate app.
+
+That matters when a question turns into a rule. I can ask an assistant whether a stock is recovering from a dip, but I want to know which lookback, moving averages and confirmation it used. Once I put those rules in code, I can test them and rerun them on the same terms. I can go back to chat whenever I want to change a rule or understand a result.
+
+## From “what do I own?” to “what needs to happen for this price to make sense?”
+
+I asked Codex to pull my defence holdings from Kite and review them using my stock analysis skill. The portfolio screen showed the holdings and P&L. I used the chat to go further. Where do the businesses make money? Do they depend on the same customers or spending decisions? What are investors already paying for? [Data-backed stock analysis skill](https://priyanshu.one/finance/skills/data-backed-stock-analysis/)
+
+For a shipbuilder such as GRSE, a large signed order matters. To assess the stock, I also need to know when work starts, when it contributes to revenue and cash, and how much of that progress analysts already expect. A portfolio screen shows what I own and how it has performed. The research helps me judge whether the reason for owning it still holds.
 
 [![Full Codex dashboard with the defence research conversation alongside Kite CLI portfolio value, P&L, the seven largest holding rows and market indices](/images/blogs/zerodha-kite-cli-codex-investing/kite-portfolio-codex-dashboard.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-portfolio-codex-dashboard.webp)
 
-## Where Kite CLI, MCP and APIs fit
+## I already like the business. Is there a potential entry?
 
-I’d use **Kite MCP** for a portfolio or market question in an AI chat. **Kite Connect APIs** give an application direct access to market and account data, which makes sense if I’m building a product around it. **Kite CLI** fit this setup because I wanted to run it from the terminal. It handles Kite sign-in, has a dashboard for monitoring, and lets both my scripts and Codex request data as needed. [Kite MCP](https://zerodha.com/products/mcp/) · [Kite Connect API docs](https://kite.trade/docs/connect/v3/) · [Kite CLI on GitHub](https://github.com/zerodha/kite-cli)
+This is who I built the strategies for: long-term investors who already have a reason to own the stock and want help timing an entry or an addition. They answer three different questions.
 
-## How I use the setup
+- **Rotation** shows which sectors or instruments are gaining ground against a benchmark.
+- **Reversal** checks whether a pullback is starting to turn, using a breakout level, momentum and volume.
+- **Entry** checks how that move fits with the 50-day and 200-day averages. When the rules qualify, it gives me a price band to watch.
 
-**Portfolio and company research.** The Kite dashboard gives me a view of my holdings, P&L and market indices. For the defence review, I asked Codex to pull in the holdings through the Kite CLI skill and use my stock analysis skill to review the businesses. I wanted to see where I had overlapping exposure, when signed orders might turn into revenue and cash, and how much growth the current prices already assumed. [Data-backed stock analysis skill](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [My GRSE research](/blog/grse-valuation/)
+On 24 December, the Nifty India Defence index was ahead of Nifty 500 over both the 10-session and 40-session windows. GRSE was above its 50-day average and still below its 200-day. The sector was showing relative strength, while the stock’s longer-term recovery was still unconfirmed. Seeing both in the same review gives me a better idea of what to watch next.
 
-**Technical analysis and custom strategies.** I had Codex turn my rules into local strategy code. Codex or Claude Code can build and test a strategy from an investment thesis or a setup I describe in chat. For this setup, I added rotation for relative performance across sectors and indices, and entry and reversal checks for moving averages, pullbacks and potential price zones. Once the rules are in code, I can rerun them from the terminal and get consistent calculations with the same data and settings. I can open a chart to inspect a result, or go back to chat to change a rule or research something I noticed.
-
-These are two of the commands I ran from my Kite Investment Lab repo:
+The strategies are public. After setting up the repo and signing in to Kite CLI, these commands open the market view and review one stock. You can change the symbol or benchmark. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
 ```sh
 python lab.py rotation --terminal-chart
-python lab.py reversal entry --symbols NSE:GRSE --interactive
+python lab.py reversal entry --symbols NSE:GRSE --benchmark "NSE:NIFTY 500" --interactive
 ```
 
-I built this for long-term investing. The business, forward valuation and portfolio exposure determine what I’m comfortable owning. The technical work helps me narrow down when to revisit a position and which levels to watch.
-
-[Zerodha’s Kite CLI installation guide](https://support.zerodha.com/category/trading-and-markets/general-kite/others-kite/articles/kite-cli) · [Official Kite CLI skill setup prompt](https://raw.githubusercontent.com/zerodha/kite-cli/main/skills/prompt.md)
+If your investment style calls for a different check, describe it to Codex or Claude Code and have it write and test the rule in the repo. Then you can run it from the terminal whenever you need it. For me, the business, forward valuation and portfolio exposure come first. The chart helps me decide which levels are worth watching.
