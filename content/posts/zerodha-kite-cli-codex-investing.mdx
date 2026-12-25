@@ -1,10 +1,10 @@
 ---
 title: "Setting up Zerodha Kite CLI and Codex for investment research"
-seoTitle: "Zerodha Kite CLI vs Kite MCP for Investment Research"
-description: "A Codex setup for monitoring a Zerodha portfolio, researching a company using live account and market data, and running custom strategies for entry timing."
-seoDescription: "Compare Zerodha Kite CLI and Kite MCP, and see how to use Codex for portfolio monitoring, stock research, sector rotation and entry timing."
+seoTitle: "Zerodha Kite CLI vs Kite MCP for Stock Research"
+description: "Learn what Zerodha Kite CLI can do, check your connection, and use Kite Investment Lab in Codex or Claude Code for portfolio monitoring, stock research and entry timing."
+seoDescription: "Set up Zerodha Kite CLI, compare it with Kite MCP and APIs, and use Codex or Claude Code for stock research, portfolio monitoring and custom strategies."
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 image: /images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-social.webp
 tags: ["Investing", "Valuation"]
 section: research
@@ -44,9 +44,23 @@ Sign in when prompted. This opens Kite’s terminal user interface (TUI). Use th
 
 **Kite Connect APIs** give developers direct access to build an application or service. For an individual workflow, Kite CLI already provides the dashboard, sign-in and commands for retrieving data. [Kite Connect documentation](https://kite.trade/docs/connect/v3/)
 
+## Check that Kite CLI is connected
+
+After signing in, run:
+
+```sh
+kite --version
+kite doctor
+kite portfolio holdings
+```
+
+The version confirms the command is installed, `kite doctor` checks the setup and session, and the holdings command confirms Kite can read the account. If the session has expired, run `kite auth login` from your terminal and check again.
+
 ## Custom strategies with Kite Investment Lab
 
 I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run checks for long-term investors looking for potential entry zones. The strategies can complement a business and valuation review. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+
+The strategies call Kite CLI for historical market data. The repo also includes the Kite skill, which tells Codex or Claude Code how to use the CLI from chat.
 
 - **Sector rotation** shows which sectors or instruments are gaining ground against a benchmark.
 - **Reversal** checks whether a pullback is starting to turn, using a breakout level, momentum and volume.
@@ -54,11 +68,11 @@ I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI
 
 [![Codex research chat beside a terminal rotation chart comparing Indian indices against Nifty 500](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-rotation-codex-original.webp)
 
-## Market monitoring and research in one workspace
+## Build a workspace in Codex or Claude Code
 
 Open Kite Investment Lab as a project in Codex or Claude Code. Keep `kite` running in a terminal pane for watchlists, charts and portfolio monitoring. Use another terminal pane in the repo to run the strategy scripts.
 
-Use the assistant chat for company and portfolio research. The **Kite skill** bundled with the repo tells the assistant how to fetch holdings and prices. The **Data-backed stock analysis** skill guides the qualitative research through the business, its competitive position, its earnings outlook and what the price already assumes. The **Stock research data sources** skill tells the assistant where to find the evidence, such as company filings and earnings calls. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
+Use the assistant chat for company and portfolio research. The **Data-backed stock analysis** skill guides the qualitative research through the business, its competitive position, its earnings outlook and what the price already assumes. The **Stock research data sources** skill tells the assistant where to find the evidence, such as company filings and earnings calls. [Data-backed stock analysis](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/)
 
 For a stock under review, use chat to assess the business and valuation, run the technical checks to find levels worth watching, and open the chart in Kite to inspect those levels. The same workspace keeps portfolio exposure and market conditions in view.
 
@@ -68,7 +82,7 @@ These steps are for macOS or Linux with Git, Python 3.10 or later, and Codex or 
 
 ### 1. Clone the repo and try a demo
 
-Open a terminal and run these commands. The demo uses sample prices and works without a Kite login. If you want to use your own holdings or market data, follow the Kite CLI installation steps in the repo README, sign in with `kite auth login`, and run `kite doctor` to check the session. Sign in yourself in the terminal. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+Open a terminal and run these commands. The demo uses sample prices and works without a Kite login. For account data or historical market data from Kite, use the signed-in session checked above. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
 ```sh
 git clone https://github.com/priyanshu2015/kite-investment-lab.git
