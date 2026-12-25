@@ -10,14 +10,17 @@ section: research
 draft: false
 ---
 
-I give the assistant two instructions before it starts researching a stock. One tells it which sources to use. The other tells it what to look for in the business, its earnings and its valuation. This matters when an answer brings together a reported profit, a management target and a current share price. Each of those numbers needs a different source.
+I use AI to help with stock research, but I want to know where its numbers come from. These are the sources I ask it to prioritise for company financials, management commentary, prices, valuations and market activity.
 
-## The two skills I use
+## My research skills
 
-- **Stock research data sources** tells the assistant where to look for each type of data and how to reconcile figures that disagree. [Get the source-selection skill](/finance/skills/stock-research-data-sources/)
-- **Data-backed stock analysis** gives the research its structure, from the company’s place in the industry to its competitive position, earnings and what the price already assumes. [Get the research skill](/finance/skills/data-backed-stock-analysis/)
+I use two skills together. **Stock research data sources** tells AI where to find the data and how to verify it. **Data-backed stock analysis** guides the business and valuation review.
 
-> Use `$stock-research-data-sources` to gather evidence and `$data-backed-stock-analysis` to assess the business. Link every material number. Separate reported results, management guidance, analyst forecasts and your own calculations. Tell me the date and source of the price you used.
+[Download the data sources skill](/skills/stock-research-data-sources.zip) · [Download the stock analysis skill](/skills/data-backed-stock-analysis.zip)
+
+The [installation steps](#install-the-skills) are at the end of this article.
+
+> Use `$stock-research-data-sources` and `$data-backed-stock-analysis` to research this company. Link the sources for material numbers, separate reported results from estimates, and show the date and exchange for the price used.
 
 ## Indian stocks and mutual funds
 
@@ -45,9 +48,9 @@ I give the assistant two instructions before it starts researching a stock. One 
 - **US insider trades.** Check the Form 4 transaction code and footnotes. An open-market purchase, a grant and an option exercise can all change reported ownership, but they tell you different things. [SEC Form 4](https://www.sec.gov/files/form4.pdf)
 - **Sentiment and investor theses.** I use [X](https://x.com/), [Reddit](https://www.reddit.com/) and [Stocktwits](https://stocktwits.com/) to see what the market is discussing. For an argument from [Seeking Alpha](https://seekingalpha.com/) or [Substack](https://substack.com/), I link the author’s profile as well as the piece and say what I could verify about their experience. If I can’t verify a track record, I say so. The company data still comes from the relevant filings and data sources.
 
-## What to install
+## Install the skills
 
-**For company research:** Open a Codex project with web access. Download the two skill ZIPs linked at the top and extract both into `.agents/skills/` in that project. Each ZIP already contains its own skill folder. If the ZIPs are in your Downloads folder, run this from the project directory on macOS or Linux:
+Download both ZIP files using the links above. Open your project folder in a terminal and run the commands below. They put the skills in the project's `.agents/skills/` folder, where Codex can find them. These commands assume the ZIPs are in your Downloads folder on macOS or Linux.
 
 ```sh
 mkdir -p .agents/skills
@@ -55,7 +58,9 @@ unzip -n ~/Downloads/stock-research-data-sources.zip -d .agents/skills
 unzip -n ~/Downloads/data-backed-stock-analysis.zip -d .agents/skills
 ```
 
-Open Codex from the same directory and select the skills by name, or use the prompt at the top. Public filings and company research don’t require broker access.
+Open the same folder in Codex, or run `codex` from the terminal. Type `$` or use `/skills` to select the skills, then try the prompt above. If they don't appear, restart Codex.
+
+**Claude Code:** Extract the same ZIP files into `.claude/skills/` in your project, then open Claude Code from that folder. You can also ask it to use the skills by name.
 
 **For portfolio data:** Connect only the broker you use, or use Kite CLI if you’re on Zerodha. For public quotes or charts, use the market-data connector that covers the exchange and timeframe you need. The connector supplies data. The skills tell Codex how to use it.
 

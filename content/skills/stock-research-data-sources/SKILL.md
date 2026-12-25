@@ -21,11 +21,19 @@ Use this skill to choose the right evidence for each claim. Use Data-backed stoc
 
 ## Choose a price or portfolio source
 
-- Use the authorised broker connection for holdings, quantity, average cost and available prices. Use Kite CLI where an existing Kite session is available. Restrict portfolio access to the data needed for the request and perform read-only research.
-- If a broker quote is unavailable, use [TradingView](https://www.tradingview.com/mcp/docs/) or [NSE MCP](https://www.nseindia.in/nse-mcp) for applicable public market data. Check the feed’s coverage, delay and entitlements. State if the latest quote or cost basis is unavailable. Use consistent adjustment, currency and dates when comparing price history and benchmarks.
+- Use the authorised broker connection for holdings, quantity, average cost and available prices. Supported examples include [Kite MCP](https://zerodha.com/products/mcp/), [Groww MCP](https://groww.in/updates/groww-mcp) and [INDmoney MCP](https://www.indmoney.com/mcp). Use Kite CLI where an existing Kite session is available. Restrict portfolio access to the data needed for the request and perform read-only research.
+- If a broker quote is unavailable, use [TradingView](https://www.tradingview.com/mcp/docs/), [NSE MCP](https://www.nseindia.in/nse-mcp), or the community project [TradingMCP](https://github.com/atilaahmettaner/tradingmcp) for applicable public market data. Check the feed’s coverage, delay and entitlements. State if the latest quote or cost basis is unavailable. Use consistent adjustment, currency and dates when comparing price history and benchmarks.
 
 ## Treat secondary sources as context
 
 - Use [TipSheet](https://tipsheet.markets/stocks/valuation/) for Indian market valuation context. Report third-party fair-value estimates only with their date, assumptions and source. A historic range does not by itself establish fair value.
 - Use [NSE institutional activity](https://www.nseindia.com/reports/fii-dii) for aggregate FII/DII flows. Use [NSE insider disclosures](https://www.nseindia.com/companies-listing/corporate-filings-insider-trading), [bulk and block deals](https://www.nseindia.com/report-detail/display-bulk-and-block-deals) or [SEC Form 4](https://www.sec.gov/edgar/search/#/forms=4) for individual disclosures. Check transaction type, transaction date, report date and context before interpreting a trade.
-- Treat posts on X, Reddit and Stocktwits as sentiment. For an investor thesis on Seeking Alpha, Substack or elsewhere, link the piece and the author’s profile, state the experience the profile supports, and label an unverified track record. Verify factual claims against the source appropriate to the claim.
+- Use [X](https://x.com/) for investor and analyst discussion, [Reddit](https://www.reddit.com/) for retail discussion, and [Stocktwits](https://stocktwits.com/) for ticker discussion and sentiment. Treat these as opinion and market context. For an investor thesis on Seeking Alpha, Substack or elsewhere, link the piece and the author’s profile, state the experience the profile supports, and label an unverified track record. Verify factual claims against the source appropriate to the claim.
+
+## Apply the source order
+
+1. Start with company filings and earnings calls for results and management statements.
+2. Use Screener.in to assemble historical figures for Indian stocks, then check material figures against filings.
+3. Use an authorised broker connection for holdings and prices. If unavailable, check the available market-data alternatives and label their delay.
+4. Use industry research, valuation platforms and analyst or investor articles for context. Attribute estimates and check their dates and assumptions.
+5. Link material numbers and their original sources. If a number cannot be verified, say so and leave it out of calculations that depend on it.
