@@ -41,11 +41,12 @@ I built the strategies for long-term investors who already follow a list of stoc
 
 A sector can outperform Nifty 500 while an individual stock in it is still below its 200-day average. The rotation chart shows how the sector is doing relative to the market. The stock-level checks show whether the recovery has gone far enough to identify a potential entry zone.
 
-The repo has setup instructions and a guide that lets you try the strategies with demo data. Once Kite is set up, these commands open the market chart and run a watchlist review. Use `--symbols` to choose stocks or `--benchmark` to change the comparison. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+The repo has setup instructions. Once Kite is set up, these commands print the market chart and the watchlist review directly. Use `--demo` to try them with sample data, `--symbols` to choose stocks, or `--benchmark` to change the comparison. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
 ```sh
 python lab.py rotation --terminal-chart
-python lab.py reversal entry --interactive
+python lab.py reversal
+python lab.py entry
 ```
 
 If your investment style calls for a different check, describe it to Codex or Claude Code and have it write and test the rule in the repo. Then you can run it from the terminal whenever you need it. For me, the business, forward valuation and portfolio exposure come first. The chart helps me decide which levels are worth watching.
