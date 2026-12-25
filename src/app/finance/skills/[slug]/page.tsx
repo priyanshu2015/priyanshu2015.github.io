@@ -82,7 +82,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
         </div>
         <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
           For Claude Code, unzip it into <code className="font-mono text-xs">~/.claude/skills/</code>. In the
-          Claude app, upload the zip under skills in settings. For learning only, not investment advice.
+          Claude app, upload the zip under skills in settings.
         </p>
       </header>
 

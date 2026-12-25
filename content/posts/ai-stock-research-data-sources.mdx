@@ -10,43 +10,68 @@ section: research
 draft: false
 ---
 
-I use AI to help with stock research, but I want to know where its numbers come from. These are the sources I ask it to prioritise for company financials, management commentary, prices, valuations and market activity.
+These are the data sources I tell AI to prioritise when researching stocks and my portfolio. The sources depend on the question. Company filings and earnings calls come first for reported results and management commentary.
 
-## My research skills
+## My custom skills
 
-I use two skills together. **Stock research data sources** tells AI where to find the data and how to verify it. **Data-backed stock analysis** guides the business and valuation review.
+The structure I give AI for business and valuation research is [Data-backed stock analysis](/finance/skills/data-backed-stock-analysis/). The [stock research data sources skill](/finance/skills/stock-research-data-sources/) tells it where to look for the data.
 
 [Download the data sources skill](/skills/stock-research-data-sources.zip) · [Download the stock analysis skill](/skills/data-backed-stock-analysis.zip)
 
-The [installation steps](#install-the-skills) are at the end of this article.
+## Indian stocks
 
-> Use `$stock-research-data-sources` and `$data-backed-stock-analysis` to research this company. Link the sources for material numbers, separate reported results from estimates, and show the date and exchange for the price used.
-
-## Indian stocks and mutual funds
-
-| What I need | Where I look | What I check |
+| Need | Source | How AI uses it |
 | --- | --- | --- |
-| Long-run financials, ratios and shareholding | [Screener.in](https://www.screener.in/) | I start here for the P&L, balance sheet, cash flow and ROCE. For figures that matter to the thesis, I check the filing and use the same standalone or consolidated basis throughout. |
-| Company results, orders and management guidance | Company investor relations pages, [NSE filings](https://www.nseindia.com/companies-listing/corporate-filings-announcements), [BSE announcements](https://www.bseindia.com/corporates/ann.html) | I use the annual report, earnings release, investor deck or call transcript. I check the date and distinguish reported results from targets, such as a margin target or capex plan. |
-| Quotes and my own holdings | [Kite MCP](https://zerodha.com/products/mcp/), [Groww MCP](https://groww.in/updates/groww-mcp) or [INDmoney MCP](https://www.indmoney.com/mcp). In Codex I can also use Kite CLI. | The broker is where I get quantity, average cost and account data. I check the quote timestamp and use the latest completed close when a live price is unavailable. |
-| Public quotes and charts | [TradingView MCP](https://www.tradingview.com/mcp/docs/), [NSE MCP](https://www.nseindia.in/nse-mcp), or [TradingMCP](https://github.com/atilaahmettaner/tradingmcp), a community project | These are alternatives when a broker quote is unavailable. I check exchange coverage and whether the feed is delayed. |
-| Mutual fund NAV, AUM and flows | [AMFI](https://www.amfiindia.com/research-information) | Use the same scheme, plan and option for NAV comparisons. Use the fund house’s factsheet or disclosure for holdings and the scheme benchmark. |
+| Fundamentals, historical financials and ratios | [Screener.in](https://www.screener.in/) | First stop for P&L, balance sheet, cash flow, ROCE and shareholding. Check material figures against company filings. |
+| Company results and announcements | [NSE corporate filings](https://www.nseindia.com/companies-listing/corporate-filings-announcements), [BSE announcements](https://www.bseindia.com/corporates/ann.html) and company investor relations pages | Annual reports, investor presentations, results and order wins. |
+| Guidance and management commentary | Earnings call transcripts on company investor relations pages or exchange filings | Order book, margin guidance, capex plans and management statements. |
+| Prices and holdings | [Kite MCP](https://zerodha.com/products/mcp/), [Groww MCP](https://groww.in/updates/groww-mcp) or [INDmoney MCP](https://www.indmoney.com/mcp) | Price, positions, quantity and average cost. Kite CLI can also supply Kite data. |
+| Public prices and charts | [TradingView MCP](https://www.tradingview.com/mcp/docs/), [TradingMCP](https://github.com/atilaahmettaner/tradingmcp) or [NSE MCP](https://www.nseindia.in/nse-mcp) | Alternatives when broker data is unavailable. Check exchange coverage and whether prices are delayed. |
 
-## US stocks and market valuation
+## Mutual funds
 
-| What I need | Where I look | What I check |
+| Need | Source |
+| --- | --- |
+| NAV, AUM, scheme data and monthly industry flows | [AMFI India](https://www.amfiindia.com/research-information) |
+
+## US stocks
+
+| Need | Source |
+| --- | --- |
+| Memory, semiconductor and display pricing and supply | [TrendForce](https://www.trendforce.com/) |
+| Historical P/E and valuation charts | [Koyfin](https://www.koyfin.com/help/charts-and-graphs/), [Stock Analysis](https://stockanalysis.com/) |
+| Analysis, earnings call transcripts and investor articles | [Seeking Alpha](https://seekingalpha.com/earnings/earnings-call-transcripts) |
+| Company filings | [SEC EDGAR](https://www.sec.gov/search-filings) |
+
+## Valuations and institutional flows
+
+| Need | Source |
+| --- | --- |
+| Indian market valuation and historical ranges | [TipSheet](https://tipsheet.markets/stocks/valuation/) |
+| Daily FII/DII buying and selling | [NSE FII/DII activity](https://www.nseindia.com/reports/fii-dii) |
+
+## Insider trades
+
+| Market | Source | What it shows |
 | --- | --- | --- |
-| US company results and disclosures | [SEC EDGAR](https://www.sec.gov/search-filings) and company investor relations pages | Start with the annual 10-K, quarterly 10-Q and relevant 8-K filings. For management commentary, use the company’s earnings call or find the transcript through [Seeking Alpha](https://seekingalpha.com/earnings/earnings-call-transcripts). |
-| Memory, semiconductor and display pricing and supply | [TrendForce](https://www.trendforce.com/) | Check which product and period a figure covers. Spot prices, contract prices and forecasts answer different questions. |
-| Historical P/E and other multiples | [Koyfin](https://www.koyfin.com/help/charts-and-graphs/) and [Stock Analysis](https://stockanalysis.com/) | A trailing P/E and a forward P/E aren’t interchangeable. I check the earnings period, any adjustments and the date of the underlying price. |
-| Indian market valuation | [TipSheet’s valuation dashboard](https://tipsheet.markets/stocks/valuation/) | Use index valuation and historical ranges as context. If I cite someone’s fair-value range, I include the date and assumptions. |
+| India | [NSE insider trading disclosures](https://www.nseindia.com/companies-listing/corporate-filings-insider-trading) | Reported promoter and director transactions |
+| India | [NSE bulk and block deals](https://www.nseindia.com/report-detail/display-bulk-and-block-deals) | Reported large trades |
+| US | [SEC EDGAR Form 4](https://www.sec.gov/edgar/search/#/forms=4) | Changes in insider ownership |
 
-## Institutional flows, insider trades and investor views
+## Social sentiment and investor views
 
-- **FII/DII activity.** The daily NSE report shows aggregate institutional cash-market activity. I use it for market context. To see whether a specific investor’s ownership of a company changed, I look for a company-level disclosure. [NSE FII/DII activity](https://www.nseindia.com/reports/fii-dii)
-- **Indian insider trades and large deals.** The insider disclosures are where I look for reported transactions by promoters and directors. Bulk and block deals are a separate record of reported large trades. In either case, I check who traded, the transaction type and the date before interpreting it. [NSE insider disclosures](https://www.nseindia.com/companies-listing/corporate-filings-insider-trading) · [NSE bulk and block deals](https://www.nseindia.com/report-detail/display-bulk-and-block-deals)
-- **US insider trades.** Check the Form 4 transaction code and footnotes. An open-market purchase, a grant and an option exercise can all change reported ownership, but they tell you different things. [SEC Form 4](https://www.sec.gov/files/form4.pdf)
-- **Sentiment and investor theses.** I use [X](https://x.com/), [Reddit](https://www.reddit.com/) and [Stocktwits](https://stocktwits.com/) to see what the market is discussing. For an argument from [Seeking Alpha](https://seekingalpha.com/) or [Substack](https://substack.com/), I link the author’s profile as well as the piece and say what I could verify about their experience. If I can’t verify a track record, I say so. The company data still comes from the relevant filings and data sources.
+I use [X](https://x.com/), [Reddit](https://www.reddit.com/) and [Stocktwits](https://stocktwits.com/) to understand what investors are discussing. For investor articles and theses, I also look at [Seeking Alpha](https://seekingalpha.com/) and [Substack](https://substack.com/).
+
+When citing an investor’s view, name the author and link their profile as well as the article. State their experience where it can be verified. If their track record cannot be verified, say so. Keep the opinion separate from company facts.
+
+## Priority rule I give AI
+
+1. Company filings and earnings calls come first for company results and management statements.
+2. Use Screener.in for historical Indian company numbers and check material figures against the filing.
+3. Use an authorised broker connection for holdings and prices. Check the timestamp and delay for other market-data sources.
+4. Use industry research, valuation platforms and analyst or investor articles for context. Attribute estimates and check their dates and assumptions.
+5. Treat investor articles and social posts as opinions, with the author identified.
+6. Link material numbers. If a number cannot be verified, say so.
 
 ## Install the skills
 
