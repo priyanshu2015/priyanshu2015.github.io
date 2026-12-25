@@ -1,0 +1,44 @@
+---
+title: "Zerodha Kite CLI: how I use it with Codex for investing"
+seoTitle: "Zerodha Kite CLI vs Kite MCP and APIs: My Codex Workflow"
+description: "How I use Zerodha Kite CLI with Codex to review my portfolio, research stocks and build repeatable strategies for sector rotation and reversals."
+seoDescription: "Why use Zerodha Kite CLI if you already have Kite MCP or Kite Connect APIs? See how I analyse my portfolio and run custom stock strategies with Codex."
+date: 2026-12-25
+updated: 2026-12-25
+tags: ["Investing", "Valuation"]
+section: research
+draft: false
+---
+
+Zerodha introduced Kite CLI in December. My first question was, why would I use it if we already have Kite MCP and Kite Connect APIs? I tried it on my own portfolio, and the difference became clear once I wanted to run the same strategy more than once. [Zerodha’s Kite CLI announcement](https://zerodha.com/z-connect/business-updates/introducing-kite-cli)
+
+## Why Kite CLI if we already have Kite MCP or APIs?
+
+Kite MCP makes sense when I want to open an AI chat and ask what I own or how a stock has moved. The market data can be right and the assistant can still make a mistake calculating a moving average or checking my rules. [Kite MCP](https://zerodha.com/products/mcp/)
+
+Kite Connect APIs make sense if I’m building a custom app. For my own investing, a terminal is enough. Kite CLI already handles sign-in and gives my scripts access to holdings and historical prices. I can use Codex or Claude Code to write and test the rules once, then run the same code from the terminal with or without an AI chat. [Kite Connect API docs](https://kite.trade/docs/connect/v3/) · [Kite CLI on GitHub](https://github.com/zerodha/kite-cli)
+
+## 1. Review the portfolio and research the business
+
+In one Codex chat, I can load the Kite CLI skill and ask:
+
+> Pull up my defence stocks. How much exposure do I already have? Use my Data-backed stock analysis skill to check what the businesses earn, what could drive the next few years of growth and how much of that is already in the price.
+
+Codex uses the CLI to read my holdings. It then uses my research skill to work through the filings and valuation. In this review, I saw that the shipbuilders I owned had some of the same risk around the timing of Navy orders. For GRSE, the question I cared about was when the signed orders would start showing up in sales and cash. [My Data-backed stock analysis skill](https://priyanshu.one/finance/skills/data-backed-stock-analysis/) · [My GRSE write-up](/blog/grse-valuation/)
+
+![My Kite CLI portfolio overview with the seven largest holding names visible and account figures covered](/images/blogs/zerodha-kite-cli-codex-investing/kite-portfolio-overview.webp)
+
+## 2. Get the market view and check my entry timing
+
+I’ve used Codex to build three strategies in my Kite Investment Lab repo. **Rotation** shows which sectors are getting stronger versus a benchmark. **Entry** shows where a stock sits relative to its 50-day and 200-day averages. **Reversal** checks whether a recent dip is starting to turn. I can ask Codex to run them in chat or run them myself from the repo:
+
+```sh
+python lab.py rotation --terminal-chart
+python lab.py reversal entry --symbols NSE:GRSE --interactive
+```
+
+![My terminal rotation chart comparing Indian indices with Nifty 500 over 10 and 40 sessions](/images/blogs/zerodha-kite-cli-codex-investing/kite-market-rotation.webp)
+
+As a long-term investor, I already have a list of businesses I want to follow. I use the business, forward valuation and portfolio exposure to decide where I’m comfortable putting more money. The strategies help me figure out which of those stocks to look at again and which price levels are worth watching.
+
+To try it, start with the install guide or give Codex the official Kite CLI skill setup prompt. [Zerodha’s install and support guide](https://support.zerodha.com/category/trading-and-markets/general-kite/others-kite/articles/kite-cli) · [Kite CLI setup prompt for Codex and Claude Code](https://raw.githubusercontent.com/zerodha/kite-cli/main/skills/prompt.md)
