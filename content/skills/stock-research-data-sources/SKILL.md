@@ -10,7 +10,7 @@ Use this skill to choose the right evidence for each claim. Use Data-backed stoc
 Download the ZIP and choose one installation option.
 
 - **Option 1 — Terminal.** For Codex, extract the ZIP into `.agents/skills/` for one project or `~/.agents/skills/` for all projects. For Claude Code, use `.claude/skills/` or `~/.claude/skills/`. Open the project in your assistant and ask it to use the stock research data sources skill.
-- **Option 2 — App upload.** In ChatGPT, go to **Skills → Add → Upload from your computer**. In Claude, go to **Customize → Skills → + → Create skill → Upload a skill**. Select the ZIP in the app you use.
+- **Option 2 — App upload.** In Claude, go to **Plugins → Add → Upload plugin** and select the skill ZIP. In ChatGPT, go to **Plugins → Skills → Add → Upload from your computer** for this skill ZIP. ChatGPT’s plugin ZIP upload is for exported plugin archives.
 
 See the [installation guide and full source list](/blog/ai-stock-research-data-sources/#install-the-skills).
 
