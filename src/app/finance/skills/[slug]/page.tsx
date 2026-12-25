@@ -80,10 +80,12 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
         <div className="mt-5 font-mono text-xs">
           <SkillDownload slug={skill.slug} />
         </div>
-        <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-          For Claude Code, unzip it into <code className="font-mono text-xs">~/.claude/skills/</code>. In the
-          Claude app, upload the zip under skills in settings.
-        </p>
+        {skill.slug !== "stock-research-data-sources" && (
+          <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+            For Claude Code, unzip it into <code className="font-mono text-xs">~/.claude/skills/</code>. In the
+            Claude app, upload the zip under skills in settings.
+          </p>
+        )}
       </header>
 
       {skill.intro ? <Markdown source={skill.intro} /> : null}

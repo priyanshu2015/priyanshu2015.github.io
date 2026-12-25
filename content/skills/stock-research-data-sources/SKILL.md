@@ -7,9 +7,12 @@ description: Choose and verify sources for Indian and US stock research, Indian 
 
 Use this skill to choose the right evidence for each claim. Use Data-backed stock analysis alongside it when the task calls for a business thesis, earnings analysis, or valuation judgment.
 
-To install this skill, download the ZIP from this page and extract it into your project's `.agents/skills/` folder for Codex or `.claude/skills/` for Claude Code. Open your assistant in that project and ask it to use `$stock-research-data-sources`. For the complete source list, installation steps and an example prompt, see [Data sources to prioritise for AI stock research](/blog/ai-stock-research-data-sources/).
+Download the ZIP and choose one installation option.
 
-In ChatGPT, upload the ZIP under **Skills → Add → Upload from your computer**. In Claude, use **Customize → Skills → + → Create skill → Upload a skill**. You can ask the assistant to create a customised version using your preferred sources.
+- **Option 1 — Terminal.** For Codex, extract the ZIP into `.agents/skills/` for one project or `~/.agents/skills/` for all projects. For Claude Code, use `.claude/skills/` or `~/.claude/skills/`. Open the project in your assistant and ask it to use the stock research data sources skill.
+- **Option 2 — App upload.** In ChatGPT, go to **Skills → Add → Upload from your computer**. In Claude, go to **Customize → Skills → + → Create skill → Upload a skill**. Select the ZIP in the app you use.
+
+See the [installation guide and full source list](/blog/ai-stock-research-data-sources/#install-the-skills).
 
 Web access is needed to look up online sources. A broker connection is useful when the question requires your holdings or account prices. Add the separate [Data-backed stock analysis skill](/finance/skills/data-backed-stock-analysis/) for a business and valuation review.
 
