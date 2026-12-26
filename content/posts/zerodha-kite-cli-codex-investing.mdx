@@ -13,17 +13,17 @@ draft: false
 
 [![Codex research chat beside the Kite CLI market watchlist and Nifty Bank chart](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)](/images/blogs/zerodha-kite-cli-codex-investing/kite-codex-market-dashboard.webp)
 
-Zerodha recently released Kite CLI. It brings Kite’s market data, charts, portfolio and order management to the terminal. Open that dashboard alongside Codex or Claude Code to monitor the market and research stocks from the same workspace.
+Zerodha recently released Kite CLI. It brings Kite’s market data, charts, portfolio and order management to the terminal. Open that dashboard alongside Codex or Claude Code to monitor the market and research stocks from the same workspace. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
 
 ## What Kite CLI can do
 
-Install Kite CLI, open a terminal and run:
+On macOS or Linux, install Kite CLI by running this command in a terminal:
 
 ```sh
-kite
+curl -fsSL https://raw.githubusercontent.com/zerodha/kite-cli/main/scripts/install.sh | sh
 ```
 
-Sign in when prompted. This opens Kite’s terminal user interface (TUI). Use the number keys `1`–`6` to switch between its views.
+Then run `kite` and sign in with your Kite credentials. This opens Kite’s terminal user interface (TUI). Use the number keys `1`–`6` to switch between its views.
 
 | View | What it shows |
 | --- | --- |
@@ -34,15 +34,13 @@ Sign in when prompted. This opens Kite’s terminal user interface (TUI). Use th
 | **Orders** | Open, completed, cancelled and rejected orders, plus GTTs and price alerts |
 | **IPO & Bids** | IPO issues, bids and submitted IPO application status. Press `a` in the IPO section to switch to applications. Open the issue on Kite Web to apply. |
 
-[Kite CLI installation](https://github.com/zerodha/kite-cli#installation) · [Kite terminal interface guide](https://github.com/zerodha/kite-cli/blob/main/docs/guide/tui.md)
-
 ## When to use Kite CLI, Kite MCP or Kite Connect
 
 **Kite CLI** is useful when you want a market dashboard and terminal commands that scripts can run. For a recurring scan, put the rules in a script and test them once. The script applies the same calculation to the same inputs each time, whether you run it directly or ask Codex or Claude Code to run it.
 
-**Kite MCP** gives an AI assistant access to Kite data in chat. It works well for a question about holdings, prices or market moves. For recurring calculations, a script keeps the lookback, formula and confirmation rules explicit across runs. [Kite MCP](https://zerodha.com/products/mcp/)
+**Kite MCP** gives an AI assistant access to Kite data in chat. It works well for a question about holdings, prices or market moves. For recurring calculations, a script keeps the lookback, formula and confirmation rules explicit across runs.
 
-**Kite Connect APIs** give developers direct access to build an application or service. For an individual workflow, Kite CLI already provides the dashboard, sign-in and commands for retrieving data. [Kite Connect documentation](https://kite.trade/docs/connect/v3/)
+**Kite Connect APIs** give developers direct access to build an application or service. For an individual workflow, Kite CLI already provides the dashboard, sign-in and commands for retrieving data.
 
 ## Check that Kite CLI is connected
 
@@ -58,7 +56,7 @@ The version confirms the command is installed, `kite doctor` checks the setup an
 
 ## Custom strategies with Kite Investment Lab
 
-I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run checks for long-term investors looking for potential entry zones. The strategies can complement a business and valuation review. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+I built **Kite Investment Lab**, a separate GitHub repository that uses Kite CLI data to run checks for long-term investors looking for potential entry zones. The strategies can complement a business and valuation review.
 
 The strategies call Kite CLI for historical market data. The repo also includes the Kite skill, which tells Codex or Claude Code how to use the CLI from chat.
 
@@ -82,7 +80,7 @@ These steps are for macOS or Linux with Git, Python 3.10 or later, and Codex or 
 
 ### 1. Clone the repo and try a demo
 
-Open a terminal and run these commands. The demo uses sample prices and works without a Kite login. For account data or historical market data from Kite, use the signed-in session checked above. [Kite Investment Lab on GitHub](https://github.com/priyanshu2015/kite-investment-lab)
+Open a terminal and run these commands. The demo uses sample prices and works without a Kite login. For account data or historical market data from Kite, use the signed-in session checked above.
 
 ```sh
 git clone https://github.com/priyanshu2015/kite-investment-lab.git
@@ -122,3 +120,11 @@ python lab.py entry
 ```
 
 If your investment style calls for a different check, describe it to Codex or Claude Code and have it write and test the rule in the repo. Then you can run it from the terminal whenever you need it. Use the business, forward valuation and portfolio exposure to assess the investment. The chart helps identify levels worth watching.
+
+
+## References
+
+1. [Kite CLI on GitHub](https://github.com/zerodha/kite-cli)
+2. [Kite terminal interface guide](https://github.com/zerodha/kite-cli/blob/main/docs/guide/tui.md)
+3. [Kite MCP](https://zerodha.com/products/mcp/)
+4. [Kite Connect API documentation](https://kite.trade/docs/connect/v3/)
