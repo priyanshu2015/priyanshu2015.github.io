@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Check, Copy } from "lucide-react";
+import { Check, Copy, TriangleAlert } from "lucide-react";
 
 /**
  * A code block with a copy button.
@@ -38,15 +38,17 @@ export function CodeBlock({ children, ...props }: React.ComponentProps<"pre">) {
       <button
         type="button"
         onClick={copy}
-        aria-label={status === "copied" ? "Copied" : "Copy code"}
+        aria-label={status === "copied" ? "Copied" : status === "error" ? "Copy failed. Select code to copy" : "Copy code"}
         className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-md border bg-background px-2 py-1.5 text-xs text-muted-foreground shadow-sm transition-colors hover:text-foreground"
       >
         {status === "copied" ? (
           <Check className="size-3.5 text-green-600 dark:text-green-400" aria-hidden />
+        ) : status === "error" ? (
+          <TriangleAlert className="size-3.5 text-red-600 dark:text-red-400" aria-hidden />
         ) : (
           <Copy className="size-3.5" aria-hidden />
         )}
-        <span aria-live="polite">{status === "copied" ? "Copied" : status === "error" ? "Select to copy" : "Copy"}</span>
+        <span className="sr-only sm:not-sr-only" aria-live="polite">{status === "copied" ? "Copied" : status === "error" ? "Select to copy" : "Copy"}</span>
       </button>
     </div>
   );
