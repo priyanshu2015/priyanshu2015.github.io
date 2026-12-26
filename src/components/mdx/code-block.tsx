@@ -14,7 +14,7 @@ import { Check, Copy } from "lucide-react";
  */
 export function CodeBlock({ children, ...props }: React.ComponentProps<"pre">) {
   const ref = useRef<HTMLPreElement>(null);
-  const [copied, setCopied] = useState(false);
+  const [status, setStatus] = useState<"idle" | "copied" | "error">("idle");
 
   async function copy() {
     const text = ref.current?.innerText ?? "";
@@ -22,11 +22,11 @@ export function CodeBlock({ children, ...props }: React.ComponentProps<"pre">) {
 
     try {
       await navigator.clipboard.writeText(text);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      setStatus("copied");
+      setTimeout(() => setStatus("idle"), 2000);
     } catch {
-      // Clipboard access can be denied (insecure origin, permissions policy).
-      // Staying silent is fine — the code is right there to select by hand.
+      setStatus("error");
+      setTimeout(() => setStatus("idle"), 3000);
     }
   }
 
@@ -38,14 +38,15 @@ export function CodeBlock({ children, ...props }: React.ComponentProps<"pre">) {
       <button
         type="button"
         onClick={copy}
-        aria-label={copied ? "Copied" : "Copy code"}
-        className="absolute right-2 top-2 rounded-md border bg-background/80 p-2 text-muted-foreground opacity-0 backdrop-blur-sm transition-all hover:text-foreground focus-visible:opacity-100 group-hover:opacity-100"
+        aria-label={status === "copied" ? "Copied" : "Copy code"}
+        className="absolute right-2 top-2 inline-flex items-center gap-1.5 rounded-md border bg-background px-2 py-1.5 text-xs text-muted-foreground shadow-sm transition-colors hover:text-foreground"
       >
-        {copied ? (
+        {status === "copied" ? (
           <Check className="size-3.5 text-green-600 dark:text-green-400" aria-hidden />
         ) : (
           <Copy className="size-3.5" aria-hidden />
         )}
+        <span aria-live="polite">{status === "copied" ? "Copied" : status === "error" ? "Select to copy" : "Copy"}</span>
       </button>
     </div>
   );
