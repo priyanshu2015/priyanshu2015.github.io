@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 841" role="img" aria-labelledby="title desc">
+<title id="title">Copper: separate the earning engines</title>
+<desc id="desc">Mining supplies concentrate. Smelting and refining supply metal. Fabricators supply conductors. Recycling returns scrap to material processing.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="841" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#171717">
+<text x="30" y="42" font-size="27" font-weight="700">Copper: separate the earning engines</text>
+<rect x="30" y="76" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="105" font-size="23" font-weight="700">Mining</text>
+<text x="48" y="131" font-size="20">Payable metal, grades, recovery, mine costs and sustaining capex</text>
+<path d="M380 164 V184" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="188" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="217" font-size="23" font-weight="700">Smelting and refining</text>
+<text x="48" y="243" font-size="20">Feed terms, processing charges, energy and by-products</text>
+<path d="M380 276 V296" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="300" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="329" font-size="23" font-weight="700">Fabrication and conductors</text>
+<text x="48" y="355" font-size="20">Wires, strips and busbars: volumes and conversion spreads</text>
+<path d="M380 388 V408" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="412" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="441" font-size="23" font-weight="700">Electrical equipment</text>
+<text x="48" y="467" font-size="20">Transformers, motors and distribution systems buy conductors</text>
+<path d="M380 500 V520" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="524" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="553" font-size="23" font-weight="700">Recycling loop</text>
+<text x="48" y="579" font-size="20">Scrap collection and recovery feed material back into processing</text>
+<path d="M380 612 V632" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="636" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="665" font-size="23" font-weight="700">Shareholder cash</text>
+<text x="48" y="691" font-size="20">Deduct inventory funding, customer credit, capex and debt claims</text>
+<text x="30" y="811" font-size="18" fill="#525252">Recycling is a return loop, not a step after every new equipment sale.</text></g></svg>

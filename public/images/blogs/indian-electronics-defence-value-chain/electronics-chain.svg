@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 729" role="img" aria-labelledby="title desc">
+<title id="title">Where electronics companies retain value</title>
+<desc id="desc">The progression from components to assembly, qualified subsystems and systems can increase value capture, but design ownership and investment needs differ.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#2563eb"/></marker></defs>
+<rect width="760" height="729" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#171717">
+<text x="30" y="42" font-size="27" font-weight="700">Where electronics companies retain value</text>
+<rect x="30" y="76" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="105" font-size="23" font-weight="700">Materials and components</text>
+<text x="48" y="131" font-size="20">Conductors, boards, chips, connectors and mechanical inputs</text>
+<path d="M380 164 V184" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="188" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="217" font-size="23" font-weight="700">Assembly and testing</text>
+<text x="48" y="243" font-size="20">Procurement, yields, quality, scale and dependable delivery</text>
+<path d="M380 276 V296" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="300" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="329" font-size="23" font-weight="700">Qualified modules and subsystems</text>
+<text x="48" y="355" font-size="20">Traceability, engineering, testing and repeat production</text>
+<path d="M380 388 V408" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="412" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="441" font-size="23" font-weight="700">Complete systems and design</text>
+<text x="48" y="467" font-size="20">Integration, intellectual property, software and acceptance</text>
+<path d="M380 500 V520" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="30" y="524" width="700" height="86" rx="4" fill="#fafafa" stroke="#d4d4d4"/>
+<text x="48" y="553" font-size="23" font-weight="700">Lifecycle economics</text>
+<text x="48" y="579" font-size="20">Support, redesign, upgrades, repairs and working capital</text>
+<text x="30" y="699" font-size="18" fill="#525252">More complex does not automatically mean more profitable or less replaceable.</text></g></svg>

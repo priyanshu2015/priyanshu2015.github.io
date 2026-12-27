@@ -1,0 +1,539 @@
+{
+  "as_of": "2026-12-27",
+  "description": "Article illustrations and arithmetic, not company price targets",
+  "framework_sources": [
+    "https://priyanshu.one/blog/indian-cdmo-valuations/",
+    "https://priyanshu.one/blog/how-to-analyse-banking-stocks/"
+  ],
+  "cdmo_framework_reused": [
+    {
+      "years": 5,
+      "starting_eps": 1,
+      "growth": 0.22,
+      "equity_return_proxy": 0.3,
+      "required_equity_return": 0.115,
+      "terminal_trailing_pe": 34,
+      "forecast": [
+        {
+          "year": 1,
+          "eps": 1.22,
+          "cash_per_share": 0.32533333333333325,
+          "pv_cash": 0.291778774289985
+        },
+        {
+          "year": 2,
+          "eps": 1.4884,
+          "cash_per_share": 0.3969066666666666,
+          "pv_cash": 0.3192556992231226
+        },
+        {
+          "year": 3,
+          "eps": 1.815848,
+          "cash_per_share": 0.4842261333333332,
+          "pv_cash": 0.34932013726655564
+        },
+        {
+          "year": 4,
+          "eps": 2.2153345599999996,
+          "cash_per_share": 0.5907558826666665,
+          "pv_cash": 0.3822157555741685
+        },
+        {
+          "year": 5,
+          "eps": 2.7027081631999996,
+          "cash_per_share": 0.7207221768533331,
+          "pv_cash": 0.4182091675340677
+        }
+      ],
+      "pv_distributions": 1.7607795338878995,
+      "pv_terminal": 53.32166886059365,
+      "justified_starting_pe": 55.082448394481546,
+      "terminal_fraction": 0.9680337460441518
+    },
+    {
+      "years": 8,
+      "starting_eps": 1,
+      "growth": 0.22,
+      "equity_return_proxy": 0.3,
+      "required_equity_return": 0.115,
+      "terminal_trailing_pe": 34,
+      "forecast": [
+        {
+          "year": 1,
+          "eps": 1.22,
+          "cash_per_share": 0.32533333333333325,
+          "pv_cash": 0.291778774289985
+        },
+        {
+          "year": 2,
+          "eps": 1.4884,
+          "cash_per_share": 0.3969066666666666,
+          "pv_cash": 0.3192556992231226
+        },
+        {
+          "year": 3,
+          "eps": 1.815848,
+          "cash_per_share": 0.4842261333333332,
+          "pv_cash": 0.34932013726655564
+        },
+        {
+          "year": 4,
+          "eps": 2.2153345599999996,
+          "cash_per_share": 0.5907558826666665,
+          "pv_cash": 0.3822157555741685
+        },
+        {
+          "year": 5,
+          "eps": 2.7027081631999996,
+          "cash_per_share": 0.7207221768533331,
+          "pv_cash": 0.4182091675340677
+        },
+        {
+          "year": 6,
+          "eps": 3.2973039591039996,
+          "cash_per_share": 0.8792810557610664,
+          "pv_cash": 0.4575920936247199
+        },
+        {
+          "year": 7,
+          "eps": 4.022710830106879,
+          "cash_per_share": 1.072722888028501,
+          "pv_cash": 0.5006837257597831
+        },
+        {
+          "year": 8,
+          "eps": 4.907707212730393,
+          "cash_per_share": 1.3087219233947711,
+          "pv_cash": 0.5478333142842471
+        }
+      ],
+      "pv_distributions": 3.2668886675566498,
+      "pv_terminal": 69.84874757124152,
+      "justified_starting_pe": 73.11563623879817,
+      "terminal_fraction": 0.9553188779362203
+    },
+    {
+      "years": 10,
+      "starting_eps": 1,
+      "growth": 0.22,
+      "equity_return_proxy": 0.3,
+      "required_equity_return": 0.115,
+      "terminal_trailing_pe": 34,
+      "forecast": [
+        {
+          "year": 1,
+          "eps": 1.22,
+          "cash_per_share": 0.32533333333333325,
+          "pv_cash": 0.291778774289985
+        },
+        {
+          "year": 2,
+          "eps": 1.4884,
+          "cash_per_share": 0.3969066666666666,
+          "pv_cash": 0.3192556992231226
+        },
+        {
+          "year": 3,
+          "eps": 1.815848,
+          "cash_per_share": 0.4842261333333332,
+          "pv_cash": 0.34932013726655564
+        },
+        {
+          "year": 4,
+          "eps": 2.2153345599999996,
+          "cash_per_share": 0.5907558826666665,
+          "pv_cash": 0.3822157555741685
+        },
+        {
+          "year": 5,
+          "eps": 2.7027081631999996,
+          "cash_per_share": 0.7207221768533331,
+          "pv_cash": 0.4182091675340677
+        },
+        {
+          "year": 6,
+          "eps": 3.2973039591039996,
+          "cash_per_share": 0.8792810557610664,
+          "pv_cash": 0.4575920936247199
+        },
+        {
+          "year": 7,
+          "eps": 4.022710830106879,
+          "cash_per_share": 1.072722888028501,
+          "pv_cash": 0.5006837257597831
+        },
+        {
+          "year": 8,
+          "eps": 4.907707212730393,
+          "cash_per_share": 1.3087219233947711,
+          "pv_cash": 0.5478333142842471
+        },
+        {
+          "year": 9,
+          "eps": 5.987402799531079,
+          "cash_per_share": 1.5966407465416208,
+          "pv_cash": 0.5994229985890417
+        },
+        {
+          "year": 10,
+          "eps": 7.304631415427917,
+          "cash_per_share": 1.9479017107807772,
+          "pv_cash": 0.6558709042857674
+        }
+      ],
+      "pv_distributions": 4.522182570431458,
+      "pv_terminal": 83.62354029643538,
+      "justified_starting_pe": 88.14572286686683,
+      "terminal_fraction": 0.9486965172744496
+    }
+  ],
+  "bank_framework_reused": [
+    {
+      "roe": 0.1,
+      "growth": 0.06,
+      "required_equity_return": 0.13,
+      "starting_book": 100.0,
+      "forecast": [
+        {
+          "year": 1,
+          "opening_book": 100.0,
+          "earnings": 10.0,
+          "retained": 6.0,
+          "cash": 4.0,
+          "pv_cash": 3.5398230088495577,
+          "pv_residual": -2.6548672566371683
+        },
+        {
+          "year": 2,
+          "opening_book": 106.0,
+          "earnings": 10.600000000000001,
+          "retained": 6.359999999999999,
+          "cash": 4.240000000000002,
+          "pv_cash": 3.320541937504897,
+          "pv_residual": -2.490406453128671
+        },
+        {
+          "year": 3,
+          "opening_book": 112.36,
+          "earnings": 11.236,
+          "retained": 6.7416,
+          "cash": 4.494400000000001,
+          "pv_cash": 3.114844649340876,
+          "pv_residual": -2.336133487005656
+        },
+        {
+          "year": 4,
+          "opening_book": 119.1016,
+          "earnings": 11.910160000000001,
+          "retained": 7.146096,
+          "cash": 4.764064000000001,
+          "pv_cash": 2.921889671063123,
+          "pv_residual": -2.1914172532973417
+        },
+        {
+          "year": 5,
+          "opening_book": 126.247696,
+          "earnings": 12.6247696,
+          "retained": 7.57486176,
+          "cash": 5.04990784,
+          "pv_cash": 2.7408876560415134,
+          "pv_residual": -2.0556657420311364
+        }
+      ],
+      "ending_book": 133.82255776,
+      "pv_cash": 15.637986922799968,
+      "terminal_value": 76.4700330057143,
+      "pv_terminal": 41.50487022005721,
+      "equity_value": 57.142857142857174,
+      "residual_income_value": 57.14285714285714,
+      "mature_pb": 0.5714285714285717,
+      "mature_forward_pe": 5.714285714285717,
+      "terminal_fraction": 0.7263352288510008
+    },
+    {
+      "roe": 0.13,
+      "growth": 0.06,
+      "required_equity_return": 0.13,
+      "starting_book": 100.0,
+      "forecast": [
+        {
+          "year": 1,
+          "opening_book": 100.0,
+          "earnings": 13.0,
+          "retained": 6.0,
+          "cash": 7.0,
+          "pv_cash": 6.194690265486726,
+          "pv_residual": 0.0
+        },
+        {
+          "year": 2,
+          "opening_book": 106.0,
+          "earnings": 13.780000000000001,
+          "retained": 6.359999999999999,
+          "cash": 7.420000000000002,
+          "pv_cash": 5.810948390633568,
+          "pv_residual": 0.0
+        },
+        {
+          "year": 3,
+          "opening_book": 112.36,
+          "earnings": 14.6068,
+          "retained": 6.7416,
+          "cash": 7.8652,
+          "pv_cash": 5.4509781363465315,
+          "pv_residual": 0.0
+        },
+        {
+          "year": 4,
+          "opening_book": 119.1016,
+          "earnings": 15.483208000000001,
+          "retained": 7.146096,
+          "cash": 8.337112000000001,
+          "pv_cash": 5.113306924360465,
+          "pv_residual": 0.0
+        },
+        {
+          "year": 5,
+          "opening_book": 126.247696,
+          "earnings": 16.412200480000003,
+          "retained": 7.57486176,
+          "cash": 8.837338720000002,
+          "pv_cash": 4.79655339807265,
+          "pv_residual": 0.0
+        }
+      ],
+      "ending_book": 133.82255776,
+      "pv_cash": 27.36647711489994,
+      "terminal_value": 133.82255776,
+      "pv_terminal": 72.6335228851001,
+      "equity_value": 100.00000000000004,
+      "residual_income_value": 100.0,
+      "mature_pb": 1.0000000000000004,
+      "mature_forward_pe": 7.692307692307695,
+      "terminal_fraction": 0.7263352288510008
+    },
+    {
+      "roe": 0.16,
+      "growth": 0.06,
+      "required_equity_return": 0.13,
+      "starting_book": 100.0,
+      "forecast": [
+        {
+          "year": 1,
+          "opening_book": 100.0,
+          "earnings": 16.0,
+          "retained": 6.0,
+          "cash": 10.0,
+          "pv_cash": 8.849557522123895,
+          "pv_residual": 2.6548672566371683
+        },
+        {
+          "year": 2,
+          "opening_book": 106.0,
+          "earnings": 16.96,
+          "retained": 6.359999999999999,
+          "cash": 10.600000000000001,
+          "pv_cash": 8.30135484376224,
+          "pv_residual": 2.490406453128671
+        },
+        {
+          "year": 3,
+          "opening_book": 112.36,
+          "earnings": 17.9776,
+          "retained": 6.7416,
+          "cash": 11.235999999999999,
+          "pv_cash": 7.787111623352188,
+          "pv_residual": 2.336133487005656
+        },
+        {
+          "year": 4,
+          "opening_book": 119.1016,
+          "earnings": 19.056256,
+          "retained": 7.146096,
+          "cash": 11.910160000000001,
+          "pv_cash": 7.304724177657807,
+          "pv_residual": 2.1914172532973417
+        },
+        {
+          "year": 5,
+          "opening_book": 126.247696,
+          "earnings": 20.19963136,
+          "retained": 7.57486176,
+          "cash": 12.6247696,
+          "pv_cash": 6.8522191401037835,
+          "pv_residual": 2.055665742031134
+        }
+      ],
+      "ending_book": 133.82255776,
+      "pv_cash": 39.09496730699991,
+      "terminal_value": 191.17508251428572,
+      "pv_terminal": 103.76217555014301,
+      "equity_value": 142.85714285714292,
+      "residual_income_value": 142.8571428571429,
+      "mature_pb": 1.4285714285714293,
+      "mature_forward_pe": 8.928571428571432,
+      "terminal_fraction": 0.7263352288510008
+    },
+    {
+      "roe": 0.2,
+      "growth": 0.06,
+      "required_equity_return": 0.13,
+      "starting_book": 100.0,
+      "forecast": [
+        {
+          "year": 1,
+          "opening_book": 100.0,
+          "earnings": 20.0,
+          "retained": 6.0,
+          "cash": 14.0,
+          "pv_cash": 12.389380530973453,
+          "pv_residual": 6.194690265486726
+        },
+        {
+          "year": 2,
+          "opening_book": 106.0,
+          "earnings": 21.200000000000003,
+          "retained": 6.359999999999999,
+          "cash": 14.840000000000003,
+          "pv_cash": 11.621896781267136,
+          "pv_residual": 5.810948390633568
+        },
+        {
+          "year": 3,
+          "opening_book": 112.36,
+          "earnings": 22.472,
+          "retained": 6.7416,
+          "cash": 15.730400000000001,
+          "pv_cash": 10.901956272693065,
+          "pv_residual": 5.450978136346533
+        },
+        {
+          "year": 4,
+          "opening_book": 119.1016,
+          "earnings": 23.820320000000002,
+          "retained": 7.146096,
+          "cash": 16.674224000000002,
+          "pv_cash": 10.22661384872093,
+          "pv_residual": 5.113306924360465
+        },
+        {
+          "year": 5,
+          "opening_book": 126.247696,
+          "earnings": 25.2495392,
+          "retained": 7.57486176,
+          "cash": 17.67467744,
+          "pv_cash": 9.593106796145296,
+          "pv_residual": 4.796553398072647
+        }
+      ],
+      "ending_book": 133.82255776,
+      "pv_cash": 54.73295422979988,
+      "terminal_value": 267.64511552,
+      "pv_terminal": 145.2670457702002,
+      "equity_value": 200.00000000000009,
+      "residual_income_value": 200.00000000000006,
+      "mature_pb": 2.000000000000001,
+      "mature_forward_pe": 10.000000000000004,
+      "terminal_fraction": 0.7263352288510008
+    },
+    {
+      "roe": 0.23,
+      "growth": 0.06,
+      "required_equity_return": 0.13,
+      "starting_book": 100.0,
+      "forecast": [
+        {
+          "year": 1,
+          "opening_book": 100.0,
+          "earnings": 23.0,
+          "retained": 6.0,
+          "cash": 17.0,
+          "pv_cash": 15.04424778761062,
+          "pv_residual": 8.849557522123895
+        },
+        {
+          "year": 2,
+          "opening_book": 106.0,
+          "earnings": 24.380000000000003,
+          "retained": 6.359999999999999,
+          "cash": 18.020000000000003,
+          "pv_cash": 14.112303234395808,
+          "pv_residual": 8.30135484376224
+        },
+        {
+          "year": 3,
+          "opening_book": 112.36,
+          "earnings": 25.8428,
+          "retained": 6.7416,
+          "cash": 19.1012,
+          "pv_cash": 13.238089759698719,
+          "pv_residual": 7.787111623352189
+        },
+        {
+          "year": 4,
+          "opening_book": 119.1016,
+          "earnings": 27.393368000000002,
+          "retained": 7.146096,
+          "cash": 20.247272000000002,
+          "pv_cash": 12.418031102018272,
+          "pv_residual": 7.304724177657807
+        },
+        {
+          "year": 5,
+          "opening_book": 126.247696,
+          "earnings": 29.036970080000003,
+          "retained": 7.57486176,
+          "cash": 21.462108320000002,
+          "pv_cash": 11.648772538176432,
+          "pv_residual": 6.8522191401037835
+        }
+      ],
+      "ending_book": 133.82255776,
+      "pv_cash": 66.46144442189986,
+      "terminal_value": 324.9976402742857,
+      "pv_terminal": 176.3956984352431,
+      "equity_value": 242.85714285714295,
+      "residual_income_value": 242.8571428571429,
+      "mature_pb": 2.4285714285714293,
+      "mature_forward_pe": 10.559006211180128,
+      "terminal_fraction": 0.7263352288510008
+    }
+  ],
+  "company_arithmetic": {
+    "qpower_sbi_target_implied_fy28_pe": 37.14902807775378,
+    "centum_continuing_ttm_eps": 69.08,
+    "centum_dec24_pe_on_reconstructed_continuing_eps": 77.35089751013318,
+    "data_patterns_required_h2": [
+      {
+        "full_year_guidance_growth": 0.2,
+        "h2_revenue": 860.48,
+        "prior_h2_revenue": 518.01,
+        "implied_h2_growth": 0.6611262330843035
+      },
+      {
+        "full_year_guidance_growth": 0.25,
+        "h2_revenue": 906.72,
+        "prior_h2_revenue": 518.01,
+        "implied_h2_growth": 0.7503909190942262
+      }
+    ],
+    "tieramet_q2_volume_growth": 0.0707174231332357,
+    "tieramet_q2_realisation_growth": 0.6501210653753027,
+    "tieramet_q2_revenue_growth_rounded_deck": 0.7902751341062468,
+    "tieramet_debt_equity_rounded_deck": 1.4016993847055375
+  },
+  "company_input_sources": [
+    "https://www.sbisecurities.in/fileserver/research/reports/Pick%20of%20the%20Week_Quality%20Power%20Electrical%20Equipments%20Ltd%20-%2029.11.2026.pdf",
+    "https://www.centumelectronics.com/wp-content/uploads/2026/11/EPIntimation41126.pdf",
+    "https://stockanalysis.com/quote/nse/CENTUM/",
+    "https://www.datapatternsindia.com/investors/files/Earnings-Presentation-Q2-2026-27.pdf",
+    "https://www.datapatternsindia.com/investors/files/Press-Release-Q2-FY-2026-27.pdf",
+    "https://tieramet.com/i/wp-content/uploads/2026/11/Tieramet_Investor-Presentation_20.10.2026.pdf"
+  ],
+  "limits": [
+    "No company-specific discount rates or ten-year forecasts are asserted.",
+    "ROCE is not interchangeable with ROE or incremental after-tax ROIC.",
+    "Actual financing, capital retention, tax and dilution require reconciliation.",
+    "Broker targets do not establish intrinsic value."
+  ]
+}
