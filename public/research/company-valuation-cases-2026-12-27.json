@@ -1,0 +1,3357 @@
+{
+  "as_of": "2026-12-24",
+  "model_status": "conditional author scenarios, not company targets",
+  "scenario_inputs_are_not_guidance": true,
+  "company_cases": {
+    "GEV": {
+      "price": 813.74,
+      "inputs": {
+        "first_eps": 26.52,
+        "known_eps": [
+          26.52
+        ],
+        "growth": 0.2,
+        "high_roe": 0.3,
+        "mature_g": 0.03,
+        "years": 4,
+        "month": 12,
+        "day": 31
+      },
+      "variants": [
+        {
+          "first_forward_eps": 26.52,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.912318024242064
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.513596044353259
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.163297279219405
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 38.95257599999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 25.14957748808801
+            }
+          ],
+          "terminal_trailing_pe": 10.299999999999999,
+          "terminal_equity_price": 472.01356799999985,
+          "pv_cash": 50.73878883590274,
+          "pv_terminal": 304.75370367918407,
+          "added_equity_value": 0,
+          "equity_value_per_share": 355.49249251508684,
+          "fair_pe_on_first_forward_eps": 13.404694287899202,
+          "terminal_fraction": 0.8572718414475393,
+          "current_pe_same_forward_eps": 30.684012066365007
+        },
+        {
+          "first_forward_eps": 26.52,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.912318024242064
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.513596044353259
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.163297279219405
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 41.24390399999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 26.62896439915201
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 499.7790719999999,
+          "pv_cash": 52.218175746966736,
+          "pv_terminal": 322.6803921309008,
+          "added_equity_value": 0,
+          "equity_value_per_share": 374.89856787786755,
+          "fair_pe_on_first_forward_eps": 14.136446752559108,
+          "terminal_fraction": 0.8607138564370881,
+          "current_pe_same_forward_eps": 30.684012066365007
+        },
+        {
+          "first_forward_eps": 26.52,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.805359411937113
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.286797334060182
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.800874954246098
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 38.95257599999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 23.834451590471343
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 401.21153279999993,
+          "pv_cash": 48.72748329071474,
+          "pv_terminal": 245.4948513818548,
+          "added_equity_value": 0,
+          "equity_value_per_share": 294.22233467256956,
+          "fair_pe_on_first_forward_eps": 11.094356511032036,
+          "terminal_fraction": 0.8343855052848317,
+          "current_pe_same_forward_eps": 30.684012066365007
+        },
+        {
+          "first_forward_eps": 26.52,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.805359411937113
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.286797334060182
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.800874954246098
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 41.24390399999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 25.236478154616716
+            }
+          ],
+          "terminal_trailing_pe": 9.27,
+          "terminal_equity_price": 424.8122111999999,
+          "pv_cash": 50.12950985486011,
+          "pv_terminal": 259.93572499255214,
+          "added_equity_value": 0,
+          "equity_value_per_share": 310.0652348474122,
+          "fair_pe_on_first_forward_eps": 11.69175093693108,
+          "terminal_fraction": 0.8383259255765014,
+          "current_pe_same_forward_eps": 30.684012066365007
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 3.0198494182067077,
+          "pe": 12.85702650826041
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 5.018480492813142,
+          "pe": 15.513503871840264
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 8.019164955509925,
+          "pe": 20.302359134671022
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 10.020533880903491,
+          "pe": 24.13218644900531
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 19.89,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.1,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 19.89,
+              "time_years": 1.0184804928131417,
+              "distribution": 13.259999999999993,
+              "next_growth": 0.10000000000000009,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.708039117905658
+            },
+            {
+              "year": 2028,
+              "eps": 21.879,
+              "time_years": 2.020533880903491,
+              "distribution": 14.585999999999993,
+              "next_growth": 0.10000000000000009,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.39434633433274
+            },
+            {
+              "year": 2029,
+              "eps": 24.066900000000004,
+              "time_years": 3.0198494182067077,
+              "distribution": 16.044599999999992,
+              "next_growth": 0.10000000000000009,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.09276947358101
+            },
+            {
+              "year": 2030,
+              "eps": 26.473590000000005,
+              "time_years": 4.0191649555099245,
+              "distribution": 22.502551500000003,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 13.768947511682883
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 231.77628045000006,
+          "pv_cash": 47.96410243750229,
+          "pv_terminal": 141.82015937033373,
+          "added_equity_value": 0,
+          "equity_value_per_share": 189.784261807836,
+          "fair_pe_on_first_forward_eps": 9.541692398584011,
+          "terminal_fraction": 0.7472703901756205,
+          "annualised_terminal_price_return_excluding_distributions": -0.2683623918543041,
+          "owner_irr_full_distribution_assumption": -0.23231909112732013,
+          "present_value_gap": -0.7667753068451397
+        },
+        "base": {
+          "first_forward_eps": 26.52,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.25,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.912318024242064
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.513596044353259
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.163297279219405
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 40.32737279999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 26.03720963472641
+            }
+          ],
+          "terminal_trailing_pe": 10.663529411764705,
+          "terminal_equity_price": 488.67287039999985,
+          "pv_cash": 51.626420982541134,
+          "pv_terminal": 315.50971675021407,
+          "added_equity_value": 0,
+          "equity_value_per_share": 367.1361377327552,
+          "fair_pe_on_first_forward_eps": 13.843745766695143,
+          "terminal_fraction": 0.8593807155532021,
+          "annualised_terminal_price_return_excluding_distributions": -0.11915974896957648,
+          "owner_irr_full_distribution_assumption": -0.09040861250626192,
+          "present_value_gap": -0.5488286949974744
+        },
+        "upside": {
+          "first_forward_eps": 26.52,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 6,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 26.52,
+              "time_years": 1.0184804928131417,
+              "distribution": 8.840000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.912318024242064
+            },
+            {
+              "year": 2028,
+              "eps": 31.823999999999998,
+              "time_years": 2.020533880903491,
+              "distribution": 10.608000000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.513596044353259
+            },
+            {
+              "year": 2029,
+              "eps": 38.18879999999999,
+              "time_years": 3.0198494182067077,
+              "distribution": 12.729600000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.163297279219405
+            },
+            {
+              "year": 2030,
+              "eps": 45.82655999999999,
+              "time_years": 4.0191649555099245,
+              "distribution": 15.275520000000004,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.86257940709334
+            },
+            {
+              "year": 2031,
+              "eps": 54.991871999999994,
+              "time_years": 5.018480492813142,
+              "distribution": 18.330624000000007,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 10.615226113182246
+            },
+            {
+              "year": 2032,
+              "eps": 65.99024639999999,
+              "time_years": 6.020533880903491,
+              "distribution": 59.39122175999999,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 30.839144265887136
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 719.6818636799998,
+          "pv_cash": 76.90616113397745,
+          "pv_terminal": 373.69786581016166,
+          "added_equity_value": 0,
+          "equity_value_per_share": 450.6040269441391,
+          "fair_pe_on_first_forward_eps": 16.991102071800118,
+          "terminal_fraction": 0.8293265116702754,
+          "annualised_terminal_price_return_excluding_distributions": -0.02019540357730021,
+          "owner_irr_full_distribution_assumption": 0.0064767755043905195,
+          "present_value_gap": -0.4462555276327339
+        }
+      }
+    },
+    "VRT": {
+      "price": 185.55,
+      "inputs": {
+        "first_eps": 9.93,
+        "known_eps": [
+          9.93
+        ],
+        "growth": 0.25,
+        "high_roe": 0.4,
+        "mature_g": 0.03,
+        "years": 4,
+        "month": 12,
+        "day": 31
+      },
+      "variants": [
+        {
+          "first_forward_eps": 9.93,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.332974461851965
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.7356833604544253
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.188297875067418
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 16.4853515625,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 10.643702396972836
+            }
+          ],
+          "terminal_trailing_pe": 10.299999999999999,
+          "terminal_equity_price": 199.76367187499997,
+          "pv_cash": 21.900658094346646,
+          "pv_terminal": 128.97662904567082,
+          "added_equity_value": 0,
+          "equity_value_per_share": 150.87728714001747,
+          "fair_pe_on_first_forward_eps": 15.194087325278698,
+          "terminal_fraction": 0.854844566007988,
+          "current_pe_same_forward_eps": 18.68580060422961
+        },
+        {
+          "first_forward_eps": 9.93,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.332974461851965
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.7356833604544253
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.188297875067418
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 17.455078125,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.269802537971238
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 211.51447610294116,
+          "pv_cash": 22.526758235345046,
+          "pv_terminal": 136.5634895777691,
+          "added_equity_value": 0,
+          "equity_value_per_share": 159.09024781311416,
+          "fair_pe_on_first_forward_eps": 16.021172992257217,
+          "terminal_fraction": 0.8584026453852307,
+          "current_pe_same_forward_eps": 18.68580060422961
+        },
+        {
+          "first_forward_eps": 9.93,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.287919356357558
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.636166286376625
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.02264433275519
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 16.4853515625,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 10.087120137274296
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 169.79912109375,
+          "pv_cash": 21.03385011276367,
+          "pv_terminal": 103.89733741392523,
+          "added_equity_value": 0,
+          "equity_value_per_share": 124.9311875266889,
+          "fair_pe_on_first_forward_eps": 12.581187062103616,
+          "terminal_fraction": 0.8316365150353651,
+          "current_pe_same_forward_eps": 18.68580060422961
+        },
+        {
+          "first_forward_eps": 9.93,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.287919356357558
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.636166286376625
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.02264433275519
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 17.455078125,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 10.680480145349254
+            }
+          ],
+          "terminal_trailing_pe": 9.27,
+          "terminal_equity_price": 179.78730468749998,
+          "pv_cash": 21.627210120838626,
+          "pv_terminal": 110.0089454970973,
+          "added_equity_value": 0,
+          "equity_value_per_share": 131.6361556179359,
+          "fair_pe_on_first_forward_eps": 13.256410434837454,
+          "terminal_fraction": 0.8357046358630378,
+          "current_pe_same_forward_eps": 18.68580060422961
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 3.0198494182067077,
+          "pe": 13.99054680241272
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 5.018480492813142,
+          "pe": 18.29782937218857
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 8.019164955509925,
+          "pe": 26.9131799048317
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 10.020533880903491,
+          "pe": 34.5323850953931
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 7.4475,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.125,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 7.4475,
+              "time_years": 1.0184804928131417,
+              "distribution": 5.12015625,
+              "next_growth": 0.125,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.520889114991642
+            },
+            {
+              "year": 2028,
+              "eps": 8.3784375,
+              "time_years": 2.020533880903491,
+              "distribution": 5.76017578125,
+              "next_growth": 0.125,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.499755779391074
+            },
+            {
+              "year": 2029,
+              "eps": 9.425742187500001,
+              "time_years": 3.0198494182067077,
+              "distribution": 6.480197753906251,
+              "next_growth": 0.125,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.480220125606093
+            },
+            {
+              "year": 2030,
+              "eps": 10.603959960937502,
+              "time_years": 4.0191649555099245,
+              "distribution": 9.013365966796876,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 5.515132935054721
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 92.83766945800784,
+          "pv_cash": 19.01599795504353,
+          "pv_terminal": 56.80586923106364,
+          "added_equity_value": 0,
+          "equity_value_per_share": 75.82186718610717,
+          "fair_pe_on_first_forward_eps": 10.180848229084548,
+          "terminal_fraction": 0.7492016662110396,
+          "annualised_terminal_price_return_excluding_distributions": -0.15826705529456198,
+          "owner_irr_full_distribution_assumption": -0.11074140944052019,
+          "present_value_gap": -0.5913669243540438
+        },
+        "base": {
+          "first_forward_eps": 9.93,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.25,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.332974461851965
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.7356833604544253
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.188297875067418
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 17.0671875,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.019362481571877
+            }
+          ],
+          "terminal_trailing_pe": 10.663529411764705,
+          "terminal_equity_price": 206.81415441176466,
+          "pv_cash": 22.276318178945687,
+          "pv_terminal": 133.5287453649298,
+          "added_equity_value": 0,
+          "equity_value_per_share": 155.80506354387546,
+          "fair_pe_on_first_forward_eps": 15.690338725465807,
+          "terminal_fraction": 0.8570244273693162,
+          "annualised_terminal_price_return_excluding_distributions": 0.027362369357061933,
+          "owner_irr_full_distribution_assumption": 0.06598634914865487,
+          "present_value_gap": -0.16030685236391562
+        },
+        "upside": {
+          "first_forward_eps": 9.93,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.4,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 6,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.93,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.72375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.332974461851965
+            },
+            {
+              "year": 2028,
+              "eps": 12.4125,
+              "time_years": 2.020533880903491,
+              "distribution": 4.6546875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.7356833604544253
+            },
+            {
+              "year": 2029,
+              "eps": 15.515625,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.818359375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.188297875067418
+            },
+            {
+              "year": 2030,
+              "eps": 19.39453125,
+              "time_years": 4.0191649555099245,
+              "distribution": 7.27294921875,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.695751057488016
+            },
+            {
+              "year": 2031,
+              "eps": 24.2431640625,
+              "time_years": 5.018480492813142,
+              "distribution": 9.0911865234375,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 5.264687147769996
+            },
+            {
+              "year": 2032,
+              "eps": 30.303955078125,
+              "time_years": 6.020533880903491,
+              "distribution": 27.2735595703125,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 14.161911698533377
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 330.49136891084555,
+          "pv_cash": 35.3793056011652,
+          "pv_terminal": 171.6090476410515,
+          "added_equity_value": 0,
+          "equity_value_per_share": 206.9883532422167,
+          "fair_pe_on_first_forward_eps": 20.844748564170867,
+          "terminal_fraction": 0.8290758632213256,
+          "annualised_terminal_price_return_excluding_distributions": 0.10062832773691599,
+          "owner_irr_full_distribution_assumption": 0.1364905407752116,
+          "present_value_gap": 0.11553949470340452
+        }
+      }
+    },
+    "VST": {
+      "price": 148.74,
+      "inputs": {
+        "first_eps": 9.83,
+        "known_eps": [
+          9.83
+        ],
+        "growth": 0.12,
+        "high_roe": 0.2,
+        "mature_g": 0.03,
+        "years": 4,
+        "month": 12,
+        "day": 31
+      },
+      "variants": [
+        {
+          "first_forward_eps": 9.83,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.519370415307663
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.534362255275697
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.5504759380445283
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 11.738875904000004,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.57915905666155
+            }
+          ],
+          "terminal_trailing_pe": 10.299999999999999,
+          "terminal_equity_price": 142.247555072,
+          "pv_cash": 18.18336766528944,
+          "pv_terminal": 91.84157445131052,
+          "added_equity_value": 0,
+          "equity_value_per_share": 110.02494211659996,
+          "fair_pe_on_first_forward_eps": 11.1927713241709,
+          "terminal_fraction": 0.834734131048036,
+          "current_pe_same_forward_eps": 15.131230925737539
+        },
+        {
+          "first_forward_eps": 9.83,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.519370415307663
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.534362255275697
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.5504759380445283
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 12.429398016000004,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.024991942347523
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 150.61505831152945,
+          "pv_cash": 18.629200550975412,
+          "pv_terminal": 97.24402000726998,
+          "added_equity_value": 0,
+          "equity_value_per_share": 115.8732205582454,
+          "fair_pe_on_first_forward_eps": 11.787713179882543,
+          "terminal_fraction": 0.8392277312978353,
+          "current_pe_same_forward_eps": 15.131230925737539
+        },
+        {
+          "first_forward_eps": 9.83,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.471795611734918
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.440208292951313
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.410049222090869
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 11.738875904000004,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.182828408073413
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 120.91042181120004,
+          "pv_cash": 17.50488153485051,
+          "pv_terminal": 73.98313260315615,
+          "added_equity_value": 0,
+          "equity_value_per_share": 91.48801413800666,
+          "fair_pe_on_first_forward_eps": 9.307020766836894,
+          "terminal_fraction": 0.8086647557083819,
+          "current_pe_same_forward_eps": 15.131230925737539
+        },
+        {
+          "first_forward_eps": 9.83,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.471795611734918
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.440208292951313
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.410049222090869
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 12.429398016000004,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.605347726195379
+            }
+          ],
+          "terminal_trailing_pe": 9.27,
+          "terminal_equity_price": 128.02279956480004,
+          "pv_cash": 17.92740085297248,
+          "pv_terminal": 78.3350815798124,
+          "added_equity_value": 0,
+          "equity_value_per_share": 96.26248243278488,
+          "fair_pe_on_first_forward_eps": 9.792724560812298,
+          "terminal_fraction": 0.8137654421545771,
+          "current_pe_same_forward_eps": 15.131230925737539
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 3.0198494182067077,
+          "pe": 11.377923267989718
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 5.018480492813142,
+          "pe": 12.199371384883198
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 8.019164955509925,
+          "pe": 13.442172744029468
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 10.020533880903491,
+          "pe": 14.278989099362493
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 7.3725000000000005,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.06,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.2,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 7.3725000000000005,
+              "time_years": 1.0184804928131417,
+              "distribution": 5.160749999999998,
+              "next_growth": 0.06000000000000005,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.556731740402085
+            },
+            {
+              "year": 2028,
+              "eps": 7.814850000000001,
+              "time_years": 2.020533880903491,
+              "distribution": 5.470394999999998,
+              "next_growth": 0.06000000000000005,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.273383738900463
+            },
+            {
+              "year": 2029,
+              "eps": 8.283741000000001,
+              "time_years": 3.0198494182067077,
+              "distribution": 5.798618699999999,
+              "next_growth": 0.06000000000000005,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.0089962045981835
+            },
+            {
+              "year": 2030,
+              "eps": 8.780765460000001,
+              "time_years": 4.0191649555099245,
+              "distribution": 7.463650641000001,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.566887178170321
+            }
+          ],
+          "terminal_trailing_pe": 8.755,
+          "terminal_equity_price": 76.87560160230001,
+          "pv_cash": 17.40599886207105,
+          "pv_terminal": 47.0389379351543,
+          "added_equity_value": 0,
+          "equity_value_per_share": 64.44493679722535,
+          "fair_pe_on_first_forward_eps": 8.74125965374369,
+          "terminal_fraction": 0.729908977693024,
+          "annualised_terminal_price_return_excluding_distributions": -0.15144130161478775,
+          "owner_irr_full_distribution_assumption": -0.09911506421093547,
+          "present_value_gap": -0.5667275998572989
+        },
+        "base": {
+          "first_forward_eps": 9.83,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.25,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.519370415307663
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.534362255275697
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.5504759380445283
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 12.153189171200003,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.8466587880731336
+            }
+          ],
+          "terminal_trailing_pe": 10.663529411764705,
+          "terminal_equity_price": 147.2680570157177,
+          "pv_cash": 18.45086739670102,
+          "pv_terminal": 95.0830417848862,
+          "added_equity_value": 0,
+          "equity_value_per_share": 113.53390918158723,
+          "fair_pe_on_first_forward_eps": 11.549736437597888,
+          "terminal_fraction": 0.8374858442759111,
+          "annualised_terminal_price_return_excluding_distributions": -0.0024714281143397576,
+          "owner_irr_full_distribution_assumption": 0.039382081520119905,
+          "present_value_gap": -0.2366955144440821
+        },
+        "upside": {
+          "first_forward_eps": 9.83,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.12,
+          "high_phase_return_assumption": 0.2,
+          "mature_roe": 0.3,
+          "mature_growth": 0.03,
+          "years_of_financial_forecasts": 6,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 9.83,
+              "time_years": 1.0184804928131417,
+              "distribution": 3.9319999999999946,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.519370415307663
+            },
+            {
+              "year": 2028,
+              "eps": 11.0096,
+              "time_years": 2.020533880903491,
+              "distribution": 4.403839999999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.534362255275697
+            },
+            {
+              "year": 2029,
+              "eps": 12.330752000000002,
+              "time_years": 3.0198494182067077,
+              "distribution": 4.932300799999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.5504759380445283
+            },
+            {
+              "year": 2030,
+              "eps": 13.810442240000004,
+              "time_years": 4.0191649555099245,
+              "distribution": 5.524176895999994,
+              "next_growth": 0.1200000000000001,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.566663085487783
+            },
+            {
+              "year": 2031,
+              "eps": 15.467695308800005,
+              "time_years": 5.018480492813142,
+              "distribution": 6.187078123519977,
+              "next_growth": 0.12000000000000033,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 3.582924032541819
+            },
+            {
+              "year": 2032,
+              "eps": 17.32381874585601,
+              "time_years": 6.020533880903491,
+              "distribution": 15.591436871270409,
+              "next_growth": 0.03,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.095919847020506
+            }
+          ],
+          "terminal_trailing_pe": 10.905882352941177,
+          "terminal_equity_price": 188.9315291459826,
+          "pv_cash": 25.849715573677997,
+          "pv_terminal": 98.10349932271907,
+          "added_equity_value": 0,
+          "equity_value_per_share": 123.95321489639707,
+          "fair_pe_on_first_forward_eps": 12.609686154262164,
+          "terminal_fraction": 0.7914558682864032,
+          "annualised_terminal_price_return_excluding_distributions": 0.04052789958942915,
+          "owner_irr_full_distribution_assumption": 0.07937356303137,
+          "present_value_gap": -0.16664505246472328
+        }
+      }
+    },
+    "SHILCTECH": {
+      "price": 3122.7,
+      "inputs": {
+        "first_eps": 131,
+        "known_eps": [
+          131,
+          202
+        ],
+        "growth": 0.2,
+        "high_roe": 0.3,
+        "mature_g": 0.06,
+        "years": 3,
+        "month": 3,
+        "day": 31,
+        "cash_overrides": {
+          "1": 176.31578947368422
+        }
+      },
+      "variants": [
+        {
+          "first_forward_eps": 131,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 153.59051844573304
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 169.67999999999998,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 132.57491162385915
+            }
+          ],
+          "terminal_trailing_pe": 13.490909090909089,
+          "terminal_equity_price": 3270.196363636363,
+          "pv_cash": 286.16543006959216,
+          "pv_terminal": 2555.080114932558,
+          "added_equity_value": 0,
+          "equity_value_per_share": 2841.2455450021503,
+          "fair_pe_on_first_forward_eps": 21.68889729009275,
+          "terminal_fraction": 0.8992816968695412,
+          "current_pe_same_forward_eps": 23.837404580152672
+        },
+        {
+          "first_forward_eps": 131,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 153.59051844573304
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 193.92,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 151.51418471298192
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 3737.367272727273,
+          "pv_cash": 305.104703158715,
+          "pv_terminal": 2920.0915599229243,
+          "added_equity_value": 0,
+          "equity_value_per_share": 3225.1962630816392,
+          "fair_pe_on_first_forward_eps": 24.61981880214992,
+          "terminal_fraction": 0.9053996475652645,
+          "current_pe_same_forward_eps": 23.837404580152672
+        },
+        {
+          "first_forward_eps": 131,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 151.0106749617805
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 169.67999999999998,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 128.6189574118625
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 2569.4399999999996,
+          "pv_cash": 279.629632373643,
+          "pv_terminal": 1947.6584979510606,
+          "added_equity_value": 0,
+          "equity_value_per_share": 2227.2881303247036,
+          "fair_pe_on_first_forward_eps": 17.002199468127507,
+          "terminal_fraction": 0.8744528700321869,
+          "current_pe_same_forward_eps": 23.837404580152672
+        },
+        {
+          "first_forward_eps": 131,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 151.0106749617805
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 193.92,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 146.99309418498572
+            }
+          ],
+          "terminal_trailing_pe": 12.114285714285716,
+          "terminal_equity_price": 2936.5028571428575,
+          "pv_cash": 298.0037691467662,
+          "pv_terminal": 2225.8954262297843,
+          "added_equity_value": 0,
+          "equity_value_per_share": 2523.899195376551,
+          "fair_pe_on_first_forward_eps": 19.266406071576725,
+          "terminal_fraction": 0.8819272300206482,
+          "current_pe_same_forward_eps": 23.837404580152672
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 2.2669404517453797,
+          "pe": 24.61981880214992
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 4.265571526351814,
+          "pe": 29.335673396056546
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 7.266255989048597,
+          "pe": 37.83634615228472
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 9.267624914442163,
+          "pe": 44.63430641141156
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 98.25,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.1,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 98.25,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 151.5,
+              "time_years": 1.267624914442163,
+              "distribution": 132.23684210526318,
+              "next_growth": 0.10000000000000009,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 113.25800622133538
+            },
+            {
+              "year": 2029,
+              "eps": 166.65,
+              "time_years": 2.2669404517453797,
+              "distribution": 116.655,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 88.42553322065548
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 1766.4899999999998,
+          "pv_cash": 201.68353944199086,
+          "pv_terminal": 1339.0152173413542,
+          "added_equity_value": 0,
+          "equity_value_per_share": 1540.698756783345,
+          "fair_pe_on_first_forward_eps": 15.681412282782137,
+          "terminal_fraction": 0.8690960588148564,
+          "annualised_terminal_price_return_excluding_distributions": -0.22221832524118434,
+          "owner_irr_full_distribution_assumption": -0.17995784425085098,
+          "present_value_gap": -0.5066132651925113
+        },
+        "base": {
+          "first_forward_eps": 131,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.25,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 153.59051844573304
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 184.224,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 143.93847547733282
+            }
+          ],
+          "terminal_trailing_pe": 14.647272727272727,
+          "terminal_equity_price": 3550.498909090909,
+          "pv_cash": 297.52899392306585,
+          "pv_terminal": 2774.0869819267778,
+          "added_equity_value": 0,
+          "equity_value_per_share": 3071.6159758498434,
+          "fair_pe_on_first_forward_eps": 23.447450197327047,
+          "terminal_fraction": 0.9031360051965004,
+          "annualised_terminal_price_return_excluding_distributions": 0.058270380305433855,
+          "owner_irr_full_distribution_assumption": 0.10673586478641572,
+          "present_value_gap": -0.016358927898983744
+        },
+        "upside": {
+          "first_forward_eps": 131,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 5,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 131,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.5419847328244274,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 202,
+              "time_years": 1.267624914442163,
+              "distribution": 176.31578947368422,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 153.59051844573304
+            },
+            {
+              "year": 2029,
+              "eps": 242.39999999999998,
+              "time_years": 2.2669404517453797,
+              "distribution": 80.80000000000003,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 63.13091029707582
+            },
+            {
+              "year": 2030,
+              "eps": 290.87999999999994,
+              "time_years": 3.266255989048597,
+              "distribution": 96.96000000000002,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 67.94864303475235
+            },
+            {
+              "year": 2031,
+              "eps": 349.0559999999999,
+              "time_years": 4.265571526351814,
+              "distribution": 279.24479999999994,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 175.52167970477262
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 5381.8088727272725,
+          "pv_cash": 460.1917514823338,
+          "pv_terminal": 3382.7814634010733,
+          "added_equity_value": 0,
+          "equity_value_per_share": 3842.9732148834073,
+          "fair_pe_on_first_forward_eps": 29.335673396056546,
+          "terminal_fraction": 0.8802511165833624,
+          "annualised_terminal_price_return_excluding_distributions": 0.13610901968217237,
+          "owner_irr_full_distribution_assumption": 0.17312431495333114,
+          "present_value_gap": 0.2306571924563383
+        }
+      }
+    },
+    "QPOWER": {
+      "price": 1694.6,
+      "inputs": {
+        "first_eps": 27.3,
+        "known_eps": [
+          27.3,
+          46.3
+        ],
+        "growth": 0.25,
+        "high_roe": 0.3,
+        "mature_g": 0.06,
+        "years": 3,
+        "month": 3,
+        "day": 31
+      },
+      "variants": [
+        {
+          "first_forward_eps": 27.3,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.7220686107816565
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 40.512499999999996,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 31.653354002602512
+            }
+          ],
+          "terminal_trailing_pe": 13.490909090909089,
+          "terminal_equity_price": 780.7863636363635,
+          "pv_cash": 38.37542261338417,
+          "pv_terminal": 610.0464589592484,
+          "added_equity_value": 0,
+          "equity_value_per_share": 648.4218815726326,
+          "fair_pe_on_first_forward_eps": 23.751717273722807,
+          "terminal_fraction": 0.9408171998756251,
+          "current_pe_same_forward_eps": 62.073260073260066
+        },
+        {
+          "first_forward_eps": 27.3,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.7220686107816565
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 46.300000000000004,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 36.17526171726002
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 892.3272727272728,
+          "pv_cash": 42.897330328041676,
+          "pv_terminal": 697.195953096284,
+          "added_equity_value": 0,
+          "equity_value_per_share": 740.0932834243257,
+          "fair_pe_on_first_forward_eps": 27.109644081477132,
+          "terminal_fraction": 0.9420379413125319,
+          "current_pe_same_forward_eps": 62.073260073260066
+        },
+        {
+          "first_forward_eps": 27.3,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.6091587444715545
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 40.512499999999996,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 30.708837294602073
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 613.4749999999999,
+          "pv_cash": 37.31799603907363,
+          "pv_terminal": 465.0195361754028,
+          "added_equity_value": 0,
+          "equity_value_per_share": 502.3375322144764,
+          "fair_pe_on_first_forward_eps": 18.400642205658478,
+          "terminal_fraction": 0.9257113123230847,
+          "current_pe_same_forward_eps": 62.073260073260066
+        },
+        {
+          "first_forward_eps": 27.3,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.6091587444715545
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 46.300000000000004,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 35.09581405097381
+            }
+          ],
+          "terminal_trailing_pe": 12.114285714285716,
+          "terminal_equity_price": 701.1142857142858,
+          "pv_cash": 41.704972795445364,
+          "pv_terminal": 531.4508984861748,
+          "added_equity_value": 0,
+          "equity_value_per_share": 573.1558712816201,
+          "fair_pe_on_first_forward_eps": 20.994720559766304,
+          "terminal_fraction": 0.9272362460456178,
+          "current_pe_same_forward_eps": 62.073260073260066
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 2.2669404517453797,
+          "pe": 27.109644081477132
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 4.265571526351814,
+          "pe": 34.59909373370705
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 7.266255989048597,
+          "pe": 49.57777355034066
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 9.267624914442163,
+          "pe": 62.823449470640675
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 20.475,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.125,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 20.475,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706955,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 34.724999999999994,
+              "time_years": 1.267624914442163,
+              "distribution": 20.256249999999994,
+              "next_growth": 0.125,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 17.34904170423783
+            },
+            {
+              "year": 2029,
+              "eps": 39.065625,
+              "time_years": 2.2669404517453797,
+              "distribution": 27.345937499999998,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 20.7284651738564
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 414.0956249999999,
+          "pv_cash": 38.077506878094226,
+          "pv_terminal": 313.88818691839685,
+          "added_equity_value": 0,
+          "equity_value_per_share": 351.9656937964911,
+          "fair_pe_on_first_forward_eps": 17.1900216750423,
+          "terminal_fraction": 0.8918147207264157,
+          "annualised_terminal_price_return_excluding_distributions": -0.46290963703956256,
+          "owner_irr_full_distribution_assumption": -0.4413373803595867,
+          "present_value_gap": -0.7923016087592994
+        },
+        "base": {
+          "first_forward_eps": 27.3,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.25,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 3,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.7220686107816565
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 43.985,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 34.366498631397015
+            }
+          ],
+          "terminal_trailing_pe": 14.647272727272727,
+          "terminal_equity_price": 847.710909090909,
+          "pv_cash": 41.08856724217867,
+          "pv_terminal": 662.3361554414697,
+          "added_equity_value": 0,
+          "equity_value_per_share": 703.4247226836484,
+          "fair_pe_on_first_forward_eps": 25.766473358375396,
+          "terminal_fraction": 0.94158782607836,
+          "annualised_terminal_price_return_excluding_distributions": -0.26328150306703535,
+          "owner_irr_full_distribution_assumption": -0.24448806057377354,
+          "present_value_gap": -0.5849022054268569
+        },
+        "upside": {
+          "first_forward_eps": 27.3,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.25,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 5,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 27.3,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.6959706959706957,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 46.3,
+              "time_years": 1.267624914442163,
+              "distribution": 7.716666666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 6.7220686107816565
+            },
+            {
+              "year": 2029,
+              "eps": 57.875,
+              "time_years": 2.2669404517453797,
+              "distribution": 9.64583333333333,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 7.536512857762501
+            },
+            {
+              "year": 2030,
+              "eps": 72.34375,
+              "time_years": 3.266255989048597,
+              "distribution": 12.057291666666664,
+              "next_growth": 0.25,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.4496349775601
+            },
+            {
+              "year": 2031,
+              "eps": 90.4296875,
+              "time_years": 4.265571526351814,
+              "distribution": 72.34375,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 45.472275638229064
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 1394.2613636363635,
+          "pv_cash": 68.18049208433332,
+          "pv_terminal": 876.3747668458692,
+          "added_equity_value": 0,
+          "equity_value_per_share": 944.5552589302025,
+          "fair_pe_on_first_forward_eps": 34.59909373370705,
+          "terminal_fraction": 0.9278173601388296,
+          "annualised_terminal_price_return_excluding_distributions": -0.04470402780022087,
+          "owner_irr_full_distribution_assumption": -0.02903269650285395,
+          "present_value_gap": -0.44260872245355687
+        }
+      }
+    },
+    "AEROFLEX": {
+      "price": 531.1,
+      "inputs": {
+        "first_eps": 8.31393171118635,
+        "known_eps": [
+          8.31393171118635,
+          10.678848682036179,
+          14.50531371872177
+        ],
+        "growth": 0.2,
+        "high_roe": 0.3,
+        "mature_g": 0.06,
+        "years": 4,
+        "month": 3,
+        "day": 31,
+        "cash_overrides": {
+          "1": -4.223066019374692,
+          "2": 5.376146654230043
+        },
+        "extra_equity_value": 14.72785093678621
+      },
+      "variants": [
+        {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.678756742561201
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.200507823912389
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 12.184463523726286,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.53875580181145
+            }
+          ],
+          "terminal_trailing_pe": 13.490909090909089,
+          "terminal_equity_price": 249.55569339405642,
+          "pv_cash": 9.060506883162638,
+          "pv_terminal": 174.88624925456725,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 183.9467561377299,
+          "fair_pe_on_first_forward_eps": 22.12512232813153,
+          "terminal_fraction": 0.9507438615749298,
+          "current_pe_same_forward_eps": 63.880726766784456
+        },
+        {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.678756742561201
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.200507823912389
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 13.9251011699729,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.758578059213084
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 283.1025280308093,
+          "pv_cash": 10.280329140564273,
+          "pv_terminal": 198.39555094267152,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 208.6758800832358,
+          "fair_pe_on_first_forward_eps": 25.099542230117613,
+          "terminal_fraction": 0.9507354221462313,
+          "current_pe_same_forward_eps": 63.880726766784456
+        },
+        {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.6169650596670757
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.075167241633316
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 12.184463523726286,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 8.174075189012083
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 199.2354414389271,
+          "pv_cash": 8.632277370978322,
+          "pv_terminal": 133.65918618136678,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 142.2914635523451,
+          "fair_pe_on_first_forward_eps": 17.11482226404298,
+          "terminal_fraction": 0.9393338352458315,
+          "current_pe_same_forward_eps": 63.880726766784456
+        },
+        {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.6169650596670757
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.075167241633316
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 13.9251011699729,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.34180021601381
+            }
+          ],
+          "terminal_trailing_pe": 12.114285714285716,
+          "terminal_equity_price": 225.5936686535187,
+          "pv_cash": 9.80000239798005,
+          "pv_terminal": 151.34187944739293,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 161.14188184537298,
+          "fair_pe_on_first_forward_eps": 19.382151242420893,
+          "terminal_fraction": 0.9391840142007039,
+          "current_pe_same_forward_eps": 63.880726766784456
+        }
+      ],
+      "duration_sensitivities": [
+        {
+          "forecast_years": 3,
+          "remaining_years": 2.2669404517453797,
+          "pe": 22.464511922619955
+        },
+        {
+          "forecast_years": 5,
+          "remaining_years": 4.265571526351814,
+          "pe": 27.276557338298147
+        },
+        {
+          "forecast_years": 8,
+          "remaining_years": 7.266255989048597,
+          "pe": 34.981451719930355
+        },
+        {
+          "forecast_years": 10,
+          "remaining_years": 9.267624914442163,
+          "pe": 41.2339218609838
+        }
+      ],
+      "scenarios": {
+        "downside": {
+          "first_forward_eps": 6.235448783389764,
+          "required_return": 0.13,
+          "high_phase_growth_assumption": 0.1,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.2,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 6.235448783389764,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 8.009136511527135,
+              "time_years": 1.267624914442163,
+              "distribution": -5.278832524218365,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -4.5212063245838445
+            },
+            {
+              "year": 2029,
+              "eps": 10.878985289041328,
+              "time_years": 2.2669404517453797,
+              "distribution": 4.032109990672533,
+              "next_growth": 0.10000000000000009,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 3.0563754312249873
+            },
+            {
+              "year": 2030,
+              "eps": 11.966883817945462,
+              "time_years": 3.266255989048597,
+              "distribution": 8.376818672561823,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 5.619676692445808
+            }
+          ],
+          "terminal_trailing_pe": 10.599999999999998,
+          "terminal_equity_price": 141.5768194070081,
+          "pv_cash": 4.154845799086951,
+          "pv_terminal": 94.9782946619346,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 99.13314046102155,
+          "fair_pe_on_first_forward_eps": 15.898316850119329,
+          "terminal_fraction": 0.9580882257964922,
+          "annualised_terminal_price_return_excluding_distributions": -0.33287496038657904,
+          "owner_irr_full_distribution_assumption": -0.32061140881187045,
+          "present_value_gap": -0.8133437385407238
+        },
+        "base": {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.25,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 4,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.678756742561201
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.200507823912389
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 13.228846111474255,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 9.27064915625243
+            }
+          ],
+          "terminal_trailing_pe": 14.647272727272727,
+          "terminal_equity_price": 269.68379417610817,
+          "pv_cash": 9.79240023760362,
+          "pv_terminal": 188.9918302674298,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 198.78423050503343,
+          "fair_pe_on_first_forward_eps": 23.90977426932318,
+          "terminal_fraction": 0.9507385459464015,
+          "annualised_terminal_price_return_excluding_distributions": -0.1873748335381361,
+          "owner_irr_full_distribution_assumption": -0.17398404396990325,
+          "present_value_gap": -0.625712237798845
+        },
+        "upside": {
+          "first_forward_eps": 8.31393171118635,
+          "required_return": 0.115,
+          "high_phase_growth_assumption": 0.2,
+          "high_phase_return_assumption": 0.3,
+          "mature_roe": 0.3,
+          "mature_growth": 0.06,
+          "years_of_financial_forecasts": 6,
+          "rows": [
+            {
+              "year": 2027,
+              "eps": 8.31393171118635,
+              "time_years": 0.2655715263518138,
+              "distribution": 0,
+              "next_growth": 0.284452296819788,
+              "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+              "pv_distribution": 0.0
+            },
+            {
+              "year": 2028,
+              "eps": 10.678848682036179,
+              "time_years": 1.267624914442163,
+              "distribution": -4.223066019374692,
+              "next_growth": 0.358321870701513,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": -3.678756742561201
+            },
+            {
+              "year": 2029,
+              "eps": 14.50531371872177,
+              "time_years": 2.2669404517453797,
+              "distribution": 5.376146654230043,
+              "next_growth": 0.19999999999999996,
+              "basis": "explicit cash override; see assumptions",
+              "pv_distribution": 4.200507823912389
+            },
+            {
+              "year": 2030,
+              "eps": 17.406376462466124,
+              "time_years": 3.266255989048597,
+              "distribution": 5.802125487488711,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.066074191338787
+            },
+            {
+              "year": 2031,
+              "eps": 20.887651754959347,
+              "time_years": 4.265571526351814,
+              "distribution": 6.9625505849864515,
+              "next_growth": 0.19999999999999996,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 4.376370029831422
+            },
+            {
+              "year": 2032,
+              "eps": 25.065182105951216,
+              "time_years": 5.2676249144421625,
+              "distribution": 20.052145684760973,
+              "next_growth": 0.06,
+              "basis": "earnings less scenario reinvestment",
+              "pv_distribution": 11.301460773576936
+            }
+          ],
+          "terminal_trailing_pe": 15.418181818181818,
+          "terminal_equity_price": 401.1873859521795,
+          "pv_cash": 20.265656076098335,
+          "pv_terminal": 226.1106405504591,
+          "added_equity_value": 14.72785093678621,
+          "equity_value_per_share": 246.37629662655743,
+          "fair_pe_on_first_forward_eps": 29.634149664118535,
+          "terminal_fraction": 0.917745106353247,
+          "annualised_terminal_price_return_excluding_distributions": -0.05186077623194496,
+          "owner_irr_full_distribution_assumption": -0.03739963784387096,
+          "present_value_gap": -0.5361018704075364
+        }
+      }
+    }
+  },
+  "bank_price_requirements": {
+    "HDFC": {
+      "price": 859.8,
+      "vendor_pb": 2.18,
+      "vendor_pe": 16.57,
+      "implied_book_per_share": 394.40366972477057,
+      "steady_roe_required_at_13pct_return_6pct_growth": 0.2126
+    },
+    "ICICI": {
+      "price": 1630,
+      "vendor_pb": 3.0,
+      "vendor_pe": 20.02,
+      "implied_book_per_share": 543.3333333333334,
+      "steady_roe_required_at_13pct_return_6pct_growth": 0.27
+    },
+    "Axis": {
+      "price": 1393.3,
+      "vendor_pb": 1.88,
+      "vendor_pe": 14.55,
+      "implied_book_per_share": 741.1170212765958,
+      "steady_roe_required_at_13pct_return_6pct_growth": 0.1916
+    },
+    "SBI": {
+      "price": 1092,
+      "vendor_pb": 1.5,
+      "vendor_pe": 11.15,
+      "implied_book_per_share": 728.0,
+      "steady_roe_required_at_13pct_return_6pct_growth": 0.165
+    }
+  },
+  "icici_forecast_and_sensitivities": {
+    "eps": [
+      82.7,
+      99.9,
+      118.1
+    ],
+    "bvps": [
+      541.2,
+      639.9,
+      756.9
+    ],
+    "price": 1630,
+    "pe_by_year": [
+      19.70979443772672,
+      16.316316316316314,
+      13.801862828111771
+    ],
+    "pb_by_year": [
+      3.0118255728011825,
+      2.5472730114080324,
+      2.1535209406790856
+    ],
+    "eps_cagr_fy27_fy29": 0.19501180092628512,
+    "cd_ratio_q2": 0.8935183333219504,
+    "earning_asset_proxy_cr": 2424784.6889952156,
+    "nim_10bp_annual_nii_cr": 2424.7846889952157,
+    "extra_25bp_credit_cost_on_period_end_loans_cr": 4579.0,
+    "combined_pat_stress_cr": 5252.838516746412
+  },
+  "icici_clean_surplus_scenarios": {
+    "downside": {
+      "rows": [
+        {
+          "year": 1,
+          "opening_book": 544,
+          "earnings": 76.16000000000001,
+          "retained": 43.52,
+          "ending_book": 587.52,
+          "distribution": 32.64000000000001,
+          "time_years": 1,
+          "pv_distribution": 28.8849557522124
+        },
+        {
+          "year": 2,
+          "opening_book": 587.52,
+          "earnings": 82.25280000000001,
+          "retained": 47.001599999999996,
+          "ending_book": 634.5216,
+          "distribution": 35.25120000000001,
+          "time_years": 2,
+          "pv_distribution": 27.60686036494637
+        },
+        {
+          "year": 3,
+          "opening_book": 634.5216,
+          "earnings": 88.83302400000001,
+          "retained": 50.761728000000005,
+          "ending_book": 685.283328,
+          "distribution": 38.071296000000004,
+          "time_years": 3,
+          "pv_distribution": 26.38531787092219
+        },
+        {
+          "year": 4,
+          "opening_book": 685.283328,
+          "earnings": 95.93966592000001,
+          "retained": 54.82266624,
+          "ending_book": 740.10599424,
+          "distribution": 41.11699968000001,
+          "time_years": 4,
+          "pv_distribution": 25.21782592973095
+        },
+        {
+          "year": 5,
+          "opening_book": 740.10599424,
+          "earnings": 103.6148391936,
+          "retained": 59.2084795392,
+          "ending_book": 799.3144737792,
+          "distribution": 44.406359654400006,
+          "time_years": 5,
+          "pv_distribution": 24.10199292399064
+        }
+      ],
+      "terminal_equity_price": 913.5022557476572,
+      "equity_value_per_share": 628.0093787067528,
+      "opening_book": 544,
+      "roe": 0.14,
+      "book_growth": 0.08,
+      "terminal_roe": 0.14,
+      "mature_growth": 0.06,
+      "required_return": 0.13,
+      "mature_pb": 1.142857142857143,
+      "fair_pb": 1.1544290049756487,
+      "owner_irr_full_distribution_assumption": -0.07919051064141974
+    },
+    "base": {
+      "rows": [
+        {
+          "year": 1,
+          "opening_book": 544,
+          "earnings": 92.48,
+          "retained": 65.28,
+          "ending_book": 609.28,
+          "distribution": 27.200000000000003,
+          "time_years": 1,
+          "pv_distribution": 24.070796460176997
+        },
+        {
+          "year": 2,
+          "opening_book": 609.28,
+          "earnings": 103.5776,
+          "retained": 73.11359999999999,
+          "ending_book": 682.3936,
+          "distribution": 30.464000000000013,
+          "time_years": 2,
+          "pv_distribution": 23.857780562299336
+        },
+        {
+          "year": 3,
+          "opening_book": 682.3936,
+          "earnings": 116.00691200000001,
+          "retained": 81.887232,
+          "ending_book": 764.280832,
+          "distribution": 34.11968000000002,
+          "time_years": 3,
+          "pv_distribution": 23.64664976086306
+        },
+        {
+          "year": 4,
+          "opening_book": 764.280832,
+          "earnings": 129.92774144,
+          "retained": 91.71369984,
+          "ending_book": 855.99453184,
+          "distribution": 38.2140416,
+          "time_years": 4,
+          "pv_distribution": 23.437387373598774
+        },
+        {
+          "year": 5,
+          "opening_book": 855.99453184,
+          "earnings": 145.5190704128,
+          "retained": 102.7193438208,
+          "ending_book": 958.7138756608,
+          "distribution": 42.799726592,
+          "time_years": 5,
+          "pv_distribution": 23.229976865867815
+        }
+      ],
+      "terminal_equity_price": 1369.591250944,
+      "equity_value_per_share": 861.6018507305761,
+      "opening_book": 544,
+      "roe": 0.17,
+      "book_growth": 0.12,
+      "terminal_roe": 0.16,
+      "mature_growth": 0.06,
+      "required_return": 0.13,
+      "mature_pb": 1.4285714285714286,
+      "fair_pb": 1.5838269314900295,
+      "owner_irr_full_distribution_assumption": -0.011433949580483438
+    },
+    "upside": {
+      "rows": [
+        {
+          "year": 1,
+          "opening_book": 544,
+          "earnings": 108.80000000000001,
+          "retained": 76.16000000000001,
+          "ending_book": 620.16,
+          "distribution": 32.64,
+          "time_years": 1,
+          "pv_distribution": 28.88495575221239
+        },
+        {
+          "year": 2,
+          "opening_book": 620.16,
+          "earnings": 124.032,
+          "retained": 86.8224,
+          "ending_book": 706.9824,
+          "distribution": 37.209599999999995,
+          "time_years": 2,
+          "pv_distribution": 29.1405748296656
+        },
+        {
+          "year": 3,
+          "opening_book": 706.9824,
+          "earnings": 141.39648,
+          "retained": 98.977536,
+          "ending_book": 805.959936,
+          "distribution": 42.418943999999996,
+          "time_years": 3,
+          "pv_distribution": 29.39845602284848
+        },
+        {
+          "year": 4,
+          "opening_book": 805.959936,
+          "earnings": 161.1919872,
+          "retained": 112.83439104,
+          "ending_book": 918.79432704,
+          "distribution": 48.35759616,
+          "time_years": 4,
+          "pv_distribution": 29.658619350484315
+        },
+        {
+          "year": 5,
+          "opening_book": 918.79432704,
+          "earnings": 183.75886540800002,
+          "retained": 128.6312057856,
+          "ending_book": 1047.4255328256,
+          "distribution": 55.12765962240002,
+          "time_years": 5,
+          "pv_distribution": 29.921085008453215
+        }
+      ],
+      "terminal_equity_price": 2094.8510656512,
+      "equity_value_per_share": 1284.0049212848858,
+      "opening_book": 544,
+      "roe": 0.2,
+      "book_growth": 0.14,
+      "terminal_roe": 0.2,
+      "mature_growth": 0.06,
+      "required_return": 0.13,
+      "mature_pb": 2.0,
+      "fair_pb": 2.3603031641266283,
+      "owner_irr_full_distribution_assumption": 0.07506913777290747
+    }
+  },
+  "centum_conditional_scenarios": {
+    "downside": {
+      "first_forward_eps": 46.95,
+      "required_return": 0.13,
+      "high_phase_growth_assumption": 0.1,
+      "high_phase_return_assumption": 0.2,
+      "mature_roe": 0.16,
+      "mature_growth": 0.06,
+      "years_of_financial_forecasts": 5,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 46.95,
+          "time_years": 0.2655715263518138,
+          "distribution": 0,
+          "next_growth": 0.3961661341853038,
+          "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+          "pv_distribution": 0.0
+        },
+        {
+          "year": 2028,
+          "eps": 65.55000000000001,
+          "time_years": 1.267624914442163,
+          "distribution": 32.77499999999998,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 28.071081362858113
+        },
+        {
+          "year": 2029,
+          "eps": 72.10500000000002,
+          "time_years": 2.2669404517453797,
+          "distribution": 36.052499999999974,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 27.32811740977823
+        },
+        {
+          "year": 2030,
+          "eps": 79.31550000000003,
+          "time_years": 3.266255989048597,
+          "distribution": 39.65774999999998,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 26.604817659457083
+        },
+        {
+          "year": 2031,
+          "eps": 87.24705000000004,
+          "time_years": 4.265571526351814,
+          "distribution": 54.52940625000003,
+          "next_growth": 0.06,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 32.37582706848375
+        }
+      ],
+      "terminal_trailing_pe": 9.464285714285714,
+      "terminal_equity_price": 825.7310089285718,
+      "pv_cash": 114.37984350057718,
+      "pv_terminal": 490.26252417989673,
+      "added_equity_value": 0,
+      "equity_value_per_share": 604.6423676804739,
+      "fair_pe_on_first_forward_eps": 12.878431686485065,
+      "terminal_fraction": 0.8108305841362713,
+      "owner_irr_full_distribution_assumption": -0.33592549330400867
+    },
+    "base": {
+      "first_forward_eps": 62.6,
+      "required_return": 0.13,
+      "high_phase_growth_assumption": 0.2,
+      "high_phase_return_assumption": 0.25,
+      "mature_roe": 0.2,
+      "mature_growth": 0.06,
+      "years_of_financial_forecasts": 5,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 62.6,
+          "time_years": 0.2655715263518138,
+          "distribution": 0,
+          "next_growth": 0.39616613418530355,
+          "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+          "pv_distribution": 0.0
+        },
+        {
+          "year": 2028,
+          "eps": 87.4,
+          "time_years": 1.267624914442163,
+          "distribution": 17.480000000000018,
+          "next_growth": 0.19999999999999996,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 14.971243393524354
+        },
+        {
+          "year": 2029,
+          "eps": 104.88000000000001,
+          "time_years": 2.2669404517453797,
+          "distribution": 20.97600000000002,
+          "next_growth": 0.19999999999999996,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 15.899995583870997
+        },
+        {
+          "year": 2030,
+          "eps": 125.85600000000001,
+          "time_years": 3.266255989048597,
+          "distribution": 25.171200000000024,
+          "next_growth": 0.19999999999999996,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 16.88636360534138
+        },
+        {
+          "year": 2031,
+          "eps": 151.0272,
+          "time_years": 4.265571526351814,
+          "distribution": 105.71903999999999,
+          "next_growth": 0.06,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 62.768725945665594
+        }
+      ],
+      "terminal_trailing_pe": 10.599999999999998,
+      "terminal_equity_price": 1600.8883199999996,
+      "pv_cash": 110.52632852840233,
+      "pv_terminal": 950.4978500343644,
+      "added_equity_value": 0,
+      "equity_value_per_share": 1061.0241785627668,
+      "fair_pe_on_first_forward_eps": 16.949268028159214,
+      "terminal_fraction": 0.8958305279356421,
+      "owner_irr_full_distribution_assumption": -0.23062373166137012
+    },
+    "longer_growth": {
+      "first_forward_eps": 62.6,
+      "required_return": 0.115,
+      "high_phase_growth_assumption": 0.25,
+      "high_phase_return_assumption": 0.3,
+      "mature_roe": 0.25,
+      "mature_growth": 0.06,
+      "years_of_financial_forecasts": 8,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 62.6,
+          "time_years": 0.2655715263518138,
+          "distribution": 0,
+          "next_growth": 0.39616613418530355,
+          "basis": "remaining FY27 cash excluded; no full-year cash counted twice",
+          "pv_distribution": 0.0
+        },
+        {
+          "year": 2028,
+          "eps": 87.4,
+          "time_years": 1.267624914442163,
+          "distribution": 14.566666666666665,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 12.68917487218827
+        },
+        {
+          "year": 2029,
+          "eps": 109.25,
+          "time_years": 2.2669404517453797,
+          "distribution": 18.20833333333333,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 14.226592306013881
+        },
+        {
+          "year": 2030,
+          "eps": 136.5625,
+          "time_years": 3.266255989048597,
+          "distribution": 22.76041666666666,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 15.950282873407184
+        },
+        {
+          "year": 2031,
+          "eps": 170.703125,
+          "time_years": 4.265571526351814,
+          "distribution": 28.45052083333333,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 17.882815383284825
+        },
+        {
+          "year": 2032,
+          "eps": 213.37890625,
+          "time_years": 5.2676249144421625,
+          "distribution": 35.56315104166666,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 20.04351867379615
+        },
+        {
+          "year": 2033,
+          "eps": 266.7236328125,
+          "time_years": 6.26694045174538,
+          "distribution": 44.45393880208332,
+          "next_growth": 0.25,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 22.471986667553832
+        },
+        {
+          "year": 2034,
+          "eps": 333.404541015625,
+          "time_years": 7.266255989048597,
+          "distribution": 253.387451171875,
+          "next_growth": 0.06,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 114.88777395347917
+        }
+      ],
+      "terminal_trailing_pe": 14.647272727272727,
+      "terminal_equity_price": 4883.467240767045,
+      "pv_cash": 218.15214472972332,
+      "pv_terminal": 2214.200734376144,
+      "added_equity_value": 0,
+      "equity_value_per_share": 2432.352879105867,
+      "fair_pe_on_first_forward_eps": 38.855477302010655,
+      "terminal_fraction": 0.9103122961295337,
+      "owner_irr_full_distribution_assumption": -0.0011130375004840265
+    }
+  },
+  "tieramet_normalised_earnings_screens": {
+    "downside": {
+      "first_forward_eps": 11.2425,
+      "required_return": 0.13,
+      "high_phase_growth_assumption": 0.05,
+      "high_phase_return_assumption": 0.15,
+      "mature_roe": 0.12,
+      "mature_growth": 0.05,
+      "years_of_financial_forecasts": 5,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 11.2425,
+          "time_years": 0.999315537303217,
+          "distribution": 7.494999999999996,
+          "next_growth": 0.050000000000000044,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.633298237643316
+        },
+        {
+          "year": 2028,
+          "eps": 11.804625,
+          "time_years": 2.001368925393566,
+          "distribution": 7.869749999999995,
+          "next_growth": 0.050000000000000044,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.162137557586971
+        },
+        {
+          "year": 2029,
+          "eps": 12.39485625,
+          "time_years": 3.0006844626967832,
+          "distribution": 8.263237499999995,
+          "next_growth": 0.050000000000000044,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 5.7263590408139065
+        },
+        {
+          "year": 2030,
+          "eps": 13.0145990625,
+          "time_years": 4.0,
+          "distribution": 8.676399374999995,
+          "next_growth": 0.050000000000000044,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 5.3213982255131365
+        },
+        {
+          "year": 2031,
+          "eps": 13.665329015625002,
+          "time_years": 4.999315537303217,
+          "distribution": 7.97144192578125,
+          "next_growth": 0.05,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 4.326941257714231
+        }
+      ],
+      "terminal_trailing_pe": 7.656249999999999,
+      "terminal_equity_price": 104.6251752758789,
+      "pv_cash": 28.17013431927156,
+      "pv_terminal": 56.79110400749927,
+      "added_equity_value": 0,
+      "equity_value_per_share": 84.96123832677083,
+      "fair_pe_on_first_forward_eps": 7.557148172272255,
+      "terminal_fraction": 0.6684354551080584,
+      "owner_irr_full_distribution_assumption": -0.06203906964842815
+    },
+    "base": {
+      "first_forward_eps": 14.99,
+      "required_return": 0.13,
+      "high_phase_growth_assumption": 0.1,
+      "high_phase_return_assumption": 0.2,
+      "mature_roe": 0.16,
+      "mature_growth": 0.05,
+      "years_of_financial_forecasts": 5,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 14.99,
+          "time_years": 0.999315537303217,
+          "distribution": 7.494999999999994,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.633298237643314
+        },
+        {
+          "year": 2028,
+          "eps": 16.489,
+          "time_years": 2.001368925393566,
+          "distribution": 8.244499999999993,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.455572679376825
+        },
+        {
+          "year": 2029,
+          "eps": 18.137900000000002,
+          "time_years": 3.0006844626967832,
+          "distribution": 9.068949999999992,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.284711509646099
+        },
+        {
+          "year": 2030,
+          "eps": 19.951690000000003,
+          "time_years": 4.0,
+          "distribution": 9.975844999999993,
+          "next_growth": 0.10000000000000009,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.118372562926668
+        },
+        {
+          "year": 2031,
+          "eps": 21.946859000000003,
+          "time_years": 4.999315537303217,
+          "distribution": 15.088465562500001,
+          "next_growth": 0.05,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 8.190099704148958
+        }
+      ],
+      "terminal_trailing_pe": 9.0234375,
+      "terminal_equity_price": 198.03611050781254,
+      "pv_cash": 33.68205469374186,
+      "pv_terminal": 107.49505861695508,
+      "added_equity_value": 0,
+      "equity_value_per_share": 141.17711331069694,
+      "fair_pe_on_first_forward_eps": 9.41808627823195,
+      "terminal_fraction": 0.7614198654167426,
+      "owner_irr_full_distribution_assumption": 0.0551322082473501
+    },
+    "upside": {
+      "first_forward_eps": 18.7375,
+      "required_return": 0.13,
+      "high_phase_growth_assumption": 0.15,
+      "high_phase_return_assumption": 0.25,
+      "mature_roe": 0.2,
+      "mature_growth": 0.05,
+      "years_of_financial_forecasts": 5,
+      "rows": [
+        {
+          "year": 2027,
+          "eps": 18.7375,
+          "time_years": 0.999315537303217,
+          "distribution": 7.495000000000007,
+          "next_growth": 0.1499999999999999,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.633298237643325
+        },
+        {
+          "year": 2028,
+          "eps": 21.548125,
+          "time_years": 2.001368925393566,
+          "distribution": 8.619250000000008,
+          "next_growth": 0.1499999999999999,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.749007801166692
+        },
+        {
+          "year": 2029,
+          "eps": 24.780343749999997,
+          "time_years": 3.0006844626967832,
+          "distribution": 9.912137500000007,
+          "next_growth": 0.1499999999999999,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.86903386074957
+        },
+        {
+          "year": 2030,
+          "eps": 28.497395312499993,
+          "time_years": 4.0,
+          "distribution": 11.398958125000007,
+          "next_growth": 0.1499999999999999,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 6.991194494095498
+        },
+        {
+          "year": 2031,
+          "eps": 32.77200460937499,
+          "time_years": 4.999315537303217,
+          "distribution": 24.57900345703124,
+          "next_growth": 0.05,
+          "basis": "earnings less scenario reinvestment",
+          "pv_distribution": 13.341614368131529
+        }
+      ],
+      "terminal_trailing_pe": 9.84375,
+      "terminal_equity_price": 322.5994203735351,
+      "pv_cash": 40.584148761786615,
+      "pv_terminal": 175.10868858172634,
+      "added_equity_value": 0,
+      "equity_value_per_share": 215.69283734351296,
+      "fair_pe_on_first_forward_eps": 11.511292186444988,
+      "terminal_fraction": 0.8118428536541887,
+      "owner_irr_full_distribution_assumption": 0.15686315688132757
+    }
+  },
+  "operating_calculations": {
+    "shilchar_fy28_eps_growth": 0.5419847328244274,
+    "shilchar_fy28_margin_1pp_ebitda_cr": 10.84,
+    "shilchar_fy28_fcf_to_pat": 0.8701298701298701,
+    "qpower_fy28_eps_growth": 0.6959706959706957,
+    "qpower_share_dilution": 0.05045485711629416,
+    "aeroflex_h1_pat_before_and_after_depreciation_change_cr": [
+      55.35,
+      47.1152
+    ],
+    "aeroflex_diluted_shares_cr": 13.6157,
+    "aeroflex_fy29_eps_old_and_diluted": [
+      15.3,
+      14.50531371872177
+    ],
+    "aeroflex_fy28_cfo_less_capex_cr": -57.5,
+    "aero_skid_planned_revenue_per_unit_lakh": 2.25,
+    "aero_revenue_if_old_realisation_used_cr": 1356.0,
+    "vistra_2027_2030_fcf_per_share_growth_cagr": 0.19348319192733698,
+    "tieramet_q2_volume_growth": 0.0707174231332357,
+    "tieramet_q2_realisation_growth": 0.6501210653753027,
+    "tieramet_q2_ebitda_per_kg_bridge_cr": 52.6536,
+    "tieramet_receivables_10day_release_proxy_cr": 95.24073424657533,
+    "tieramet_borrowings_1pp_interest_cr": 4.784,
+    "kaynes_wc_46day_release_proxy_cr": 478.58324383561643,
+    "bel_h1_pat_margin": 0.20188708671241423,
+    "bel_prior_h1_pat_margin": 0.22151277013752455,
+    "tieramet_price_to_restated_fy26_eps": 12.891927951967979,
+    "price_growth_20pct_eps_three_years_30to20pe": 0.1519999999999999,
+    "tieramet_15pct_revenue_stress_cr": 879.4355850000001,
+    "tieramet_15pct_price_stress_ebitda_cr": [
+      39.574601325,
+      43.971779250000004
+    ]
+  },
+  "cautions": [
+    "EPS forecasts and extrapolated EPS are distinguished in article tables.",
+    "Capital-return assumptions are equity-model proxies, not pre-tax ROCE.",
+    "No general opening net-cash addition; EPS includes financing costs.",
+    "Aeroflex assumes proposed financing completes, gross proceeds retained initially, no issue costs.",
+    "Aeroflex cash overrides are broker OCF less capex, with classification/interest limitations.",
+    "Vistra uses earnings scenarios; FCFbG growth containing buybacks is not also distributed.",
+    "India first partial-year distributions excluded; future cash dated to fiscal year end.",
+    "No FX, tax or transaction-cost prediction; returns are local-currency preferences."
+  ]
+}

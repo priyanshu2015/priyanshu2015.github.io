@@ -158,7 +158,7 @@ A component reaching end-of-life can require redesign and requalification. Who p
 | Defence systems | Executable milestones and acceptance | Contract quality, delivery risk and customer concentration |
 | Turnaround/divestment | Retained earnings after restructuring | Comparable base, remaining costs, proceeds and debt |
 
-Use the same cash-flow mechanics as the [CDMO analysis](/blog/indian-cdmo-valuations/), with different inputs:
+Forecast electronics volumes, retained margins and capital needs explicitly:
 
 `FCFF = after-tax operating profit + depreciation − capex − increase in working capital`
 
@@ -174,9 +174,46 @@ This does not establish fair value. It establishes the starting earnings base th
 
 The [calculation file](/research/sector-theses-2026-12-27-calculations.json) reproduces the continuing-EPS bridge and the Data Patterns second-half requirement.
 
+### Convert the operating metrics into cash and earnings
+
+| Business | Dated metric | Derived calculation | What would improve the thesis |
+|---|---|---|---|
+| Kaynes | Working-capital days 169 versus 123 in the prior quarter; H1 revenue ₹1,898.7cr | The **46-day difference** on annualised H1 sales represents approximately **₹478.6cr** of working-capital exposure | Collections and inventory improve while deliveries continue; this is a scale estimate, not promised cash release |
+| BEL | H1 PAT ₹2,589cr / sales ₹12,824cr, versus ₹2,255cr / ₹10,180cr | PAT margin **20.19% versus 22.15%**, down about **196bp** | Revenue growth converts into recurring profit after mix and costs |
+| Data Patterns | H1 revenue ₹249.28cr; full-year growth target 20–25% | Requires **₹860.5–906.7cr H2 sales**, approximately **66–75% H2 growth** | Delivery, customer acceptance and collections close this unusually large second-half bridge |
+| Centum | ICICI Direct FY27/FY28 adjusted EPS ₹62.6 / ₹87.4 | At ₹5,343.40, **85.36× / 61.14× adjusted forward earnings** | Higher specification-led content improves recurring margins, with cash after working capital and development spending |
+
+Kaynes' sensitivity is `₹1,898.727cr × 2 / 365 × 46`; it assumes unchanged sales run rate and comparable working-capital definitions. Actual release depends on inventory, receivables, payables and growth. BEL's margin calculation is on reported PAT, not a reconstructed operating margin. Sources: [Kaynes release](https://nsearchives.nseindia.in/corporate/KAYNESTECH_15112026215848_PressReleaseQ2FY27.pdf), [BEL H1 release](https://bel-india.in/news-bel/bel-registers-a-growth-of-26-in-revenue-from-operations-during-1st-half-of-fy-2026-27/), [Centum broker model, November 6](https://mailcontent.icicidirect.com/mailcontent/idirect_centumelectronics_q2fy27.pdf). Data Patterns' bridge and its primary sources appear above.
+
+Centum's adjusted broker EPS is **not the same accounting basis** as the continuing reported EPS bridge above. Do not mix them to claim an earnings revision. ICICI Direct expects 27.7% sales CAGR over FY26–FY28; its EPS forecasts cover two years, not ten. Broader management ambitions and new customer ramps do not automatically extend that EPS rate.
+
+### A worked Centum valuation: growth duration versus price
+
+Use the same equity mechanism: earnings minus capital retained for subsequent growth, plus a discounted mature value. The following are **conditional author cases**, not a reconciled project-level DCF or broker targets. The base starts with the cited ₹62.6/₹87.4 FY27/FY28 EPS and extends EPS at 20% through FY31, using a 25% reinvestment-return proxy. Mature growth is 6%, mature ROE 20% and required return 13%. These capital-return proxies need validation against cash and new-investment economics.
+
+`Mature trailing P/E = (1 + growth) × (1 − growth/ROE) / (required return − growth)`
+
+For the base, this is `1.06 × (1 − 6%/20%) / (13% − 6%) = **10.60×**`. Its short detailed forecast period therefore cannot support an arbitrary 50× mature multiple.
+
+| Case | Operating and valuation assumptions | Conditional value | Fair multiple of each case's FY27 EPS | Conditional owner IRR from ₹5,343 |
+|---|---|---:|---:|---:|
+| Downside | Forecast EPS −25%; later growth 10%; reinvestment return 20%; mature ROE 16%; 13% hurdle; through FY31 | ₹605 | 12.9× | -33.6% |
+| Base | Cited EPS, later growth 20%; reinvestment return 25%; mature ROE 20%; 13% hurdle; through FY31 | ₹1,061 | 16.9× | -23.1% |
+| Longer growth | Cited EPS, later growth 25%; reinvestment return 30%; mature ROE 25%; 11.5% hurdle; through FY34 | ₹2,432 | 38.9× | -0.1% |
+
+These cases fail to justify the current price at the chosen return hurdles. That is a conditional valuation tension, **not proof that growth cannot be stronger or that the share will fall to these values**. It also exposes how strongly a high starting multiple depends on prolonged exceptional delivery. The model excludes any separately quantified windfall from the December JV; its attributable cash has not been established.
+
+Payments are dated to March year ends, and remaining FY27 distributions are excluded. Owner IRRs assume full distribution of calculated surplus, funding of any negative cash and sale at the mature value; actual policy differs. The [calculation file](/research/company-valuation-cases-2026-12-27.json) shows every year. Forecast coverage, cash reconciliation and terminal assumptions must improve before elevating this screen into a high-confidence company fair value.
+
+### When can the price reflect the growth?
+
+For Data Patterns, H2 FY27 delivery is the immediate test of the annual target. For Centum, FY28 estimates, customer qualification and cash collection are the nearer tests; the JV's revenue, ownership and cash contribution require separate disclosures. For Kaynes, orders need to convert without another disproportionate rise in working capital. Government procurement announcements can move sentiment immediately; accepted deliveries and collected cash establish economic value later.
+
+Share-price return can be decomposed as `EPS growth × change in P/E`. If EPS compounds at 20% for three years but P/E falls from 30× to 20×, price rises only **15.2% in total, or approximately 4.8% annually**, before dividends. A company can deliver strong growth while investors earn disappointing returns. There is no guaranteed repricing date after an order, result or Budget announcement.
+
 ### What must justify a ten-year growth period?
 
-The existing framework's ten-year case is conditional on sustained growth, attractive reinvestment returns and a defensible terminal value. For electronics, look for:
+A ten-year electronics growth case needs evidence of sustained competitive advantage and returns on expansion. Look for:
 
 - Multiple qualified customers or programmes, rather than one customer's expansion.
 - Repeat production after development, not only prototypes and announcements.

@@ -81,6 +81,43 @@ Check NIM denominators before comparing banks. Average versus period-end deposit
 
 Smaller PSU banks such as Bank of Maharashtra, Union Bank and Bank of Baroda need their own deposit, concentration, capital and provision analysis. A large-bank result is not a forecast for the whole group. Similarly, a private-bank turnaround such as YES Bank is not economically equivalent to an established high-return franchise.
 
+### Current valuation and a named forward estimate
+
+The following is a **December 24, 2026 NSE snapshot**, with vendor timestamps around 15:38 IST. These reported trailing ratios are context; they do not remove accounting gains, subsidiary differences or credit-cycle effects.
+
+| Bank | Price | Reported trailing P/E | Reported P/B | Sustainable ROE needed if this were a mature valuation at 13% return / 6% growth |
+|---|---:|---:|---:|---:|
+| HDFC Bank | ₹859.80 | 16.57× | 2.18× | **21.3%** |
+| ICICI Bank | ₹1,630.00 | 20.02× | 3.00× | **27.0%** |
+| Axis Bank | ₹1,393.30 | 14.55× | 1.88× | **19.2%** |
+| SBI | ₹1,092.00 | 11.15× | 1.50× | **16.5%** |
+
+Sources: [HDFC](https://stockanalysis.com/quote/nse/HDFCBANK/statistics/), [ICICI](https://stockanalysis.com/quote/nse/ICICIBANK/statistics/), [Axis](https://stockanalysis.com/quote/nse/AXISBANK/statistics/), [SBI](https://stockanalysis.com/quote/nse/SBIN/statistics/). The last column is **derived**, using `required ROE = growth + P/B × (required return − growth)`. It is a steady-state screen, not an assertion that these returns must be reached next year. Faster interim growth, surplus capital, subsidiaries or a lower required return change it.
+
+For a period-specific forward comparison, Arihant's **October 19** ICICI model gives the following. The prices below use the December snapshot, rather than the report's older price:
+
+| Fiscal year | Broker EPS | Current price / forecast EPS | Broker book/share | Current price / forecast book |
+|---|---:|---:|---:|---:|
+| FY27 | ₹82.7 | **19.71×** | ₹541.2 | **3.01×** |
+| FY28 | ₹99.9 | **16.32×** | ₹639.9 | **2.55×** |
+| FY29 | ₹118.1 | **13.80×** | ₹756.9 | **2.15×** |
+
+This individual forecast implies **19.5% EPS CAGR from FY27 to FY29**. It is not consensus or a ten-year forecast. Its ₹1,608 target uses **2.15× FY29 adjusted book**, a different denominator from unadjusted book. At ₹1,630 the stock is already above that dated target, despite forecast earnings growth. [Arihant model](https://arihantresearch.arihantcapital.com/Mumbai_Research/ICICI%20Bank_Q2FY27%20Result%20Update.pdf)
+
+### Which metrics actually predict the next profit change?
+
+| Metric | Current evidence | Why it matters / numerical sensitivity |
+|---|---|---|
+| NIM and funding cost | ICICI Q2 NIM 4.18%; deposit cost 4.50%, versus 4.41% in Q1 | A larger book can still earn less per rupee when deposits reprice faster |
+| Deposit-funded lending | ICICI period-end advances/deposits about 89.35% | Growth requires stable funding; this ratio alone does not measure liquidity or regulatory compliance |
+| Normal credit cost | ICICI's management commentary, as reported by Arihant, points to roughly 50bp normalised credit cost | Current low losses should not be capitalised indefinitely |
+| ROA, leverage and ROE | HDFC reported Q2 ROE 13.5%; bank returns differ substantially | Determine whether ROE improvement comes from better assets, lower costs or more leverage |
+| CET1, risk-weighted assets and ECL buffers | Bank-specific capital disclosures and April 2027 ECL transition | Earnings retained to support capital cannot also be assumed paid as dividends |
+
+**Worked ICICI sensitivity:** quarterly NII ₹25,339cr and NIM 4.18% imply an approximate annual earning-asset base of `4 × 25,339 / 0.0418 = ₹24,24,785cr`. A **10bp NIM reduction** on that unchanged base reduces annual NII by approximately **₹2,425cr**. An additional **25bp credit cost** on roughly ₹18,31,600cr period-end loans reduces annual pre-tax profit by approximately **₹4,579cr**.
+
+At an **assumed 25% tax rate**, the combined annual PAT sensitivity is approximately **₹5,253cr**, or **8.8% of Q2 PAT annualised**. This holds balances, fees and operating costs constant; the NIM denominator is an approximation and the loan base is period-end, not an average. It is a stress calculation, not a forecast of higher provisions. [Underlying issuer results](https://www.icici.bank.in/about-us/news-room/2026/performance-review-quarter-ended-september-30-2026), [funding and credit-cost detail](https://arihantresearch.arihantcapital.com/Mumbai_Research/ICICI%20Bank_Q2FY27%20Result%20Update.pdf)
+
 ## 5. The 2027 growth narrative—and the counter-case
 
 The constructive mechanism is expanding formal credit, customer acquisition, transaction fees, healthier existing loan books and improved use of operating capacity. A strong deposit franchise can finance growth at competitive cost. Successful underwriting can preserve more of the resulting spread.
@@ -155,7 +192,7 @@ At maturity, under stable clean-surplus assumptions:
 
 `Justified forward P/E = (1 − growth / sustainable ROE) ÷ (required return − growth)`
 
-Reuse the existing banking article's **13% required return and 6% perpetual growth**. These are illustrative assumptions, not estimated discount rates for every lender.
+Use an illustrative **13% required equity return and 6% perpetual growth**. These are illustrative assumptions, not estimated discount rates for every lender.
 
 | Sustainable ROE | Mature P/B | Mature forward P/E |
 |---|---:|---:|
@@ -184,6 +221,30 @@ Ending book is ₹133.82. A 2× mature P/B gives terminal value ₹267.65, worth
 The [calculation file](/research/sector-theses-2026-12-27-calculations.json) contains every year and a residual-income cross-check. The two valuation methods produce the same equity value under these assumptions.
 
 Reverse it: under the same assumptions, a price of 2× book requires a mature **20% ROE**. A bank earning 25% today but only 16% through the cycle is not automatically cheap at that price. Faster interim growth, a different required return or subsidiary value can change the answer.
+
+### A company-anchored scenario: what does ICICI's price require?
+
+Start with the vendor's **₹544 reported book/share**, not the broker's future book. This is a simplified clean-surplus illustration anchored to a named company, **not a reconciled regulatory-capital or subsidiary valuation**. Years 1–5 are annual intervals after the valuation cutoff, not forecasts of particular March year ends. No separate subsidiary value is added to the consolidated starting base.
+
+In each case, `earnings = opening book × ROE`; `retention = opening book × book growth`; the difference is assumed distributable. Discount at **13%**, then value ending book at `(terminal ROE − 6%) / (13% − 6%)`. The five-year operating assumptions below are **author scenarios**, distinct from Arihant's forecasts.
+
+| Scenario | Five-year ROE / book growth / mature ROE | Conditional fair P/B | Conditional value | Conditional owner IRR from ₹1,630 |
+|---|---|---:|---:|---:|
+| Downside | 14% / 8% / 14% | 1.15× | ₹628 | -7.9% |
+| Base | 17% / 12% / 16% | 1.58× | ₹862 | -1.1% |
+| Upside | 20% / 14% / 20% | 2.36× | ₹1,284 | +7.5% |
+
+For the base case, year-one earnings are `544 × 17% = ₹92.48`; retention is `544 × 12% = ₹65.28`; assumed distribution is **₹27.20**. Ending year-five book is **₹958.71**. Mature P/B is `(16% − 6%)/(13% − 6%) = 1.43×`, giving terminal equity value about **₹1,370**. Discounting it and the five distributions gives approximately **₹862** today.
+
+The gap against ₹1,630 is a statement about the **13% hurdle and assumed mature economics**, not a finding that a bank must trade at this value. At a perpetual 16.4% ROE and 6% growth, a 3× book price instead implies a required return of `6% + (16.4% − 6%)/3 = approximately 9.5%`. A market accepting a lower return can rationally pay more. Excess capital, subsidiaries, future ROE and the appropriate currency/risk discount rate need fuller work before treating this as an intrinsic target.
+
+Owner IRRs assume all calculated surplus is distributed and sale at the terminal valuation. Actual dividends, capital rules and balance-sheet changes will differ. The [complete annual calculations](/research/company-valuation-cases-2026-12-27.json) make the assumptions reviewable. The credible conclusion is **“a low headline sector P/E does not establish a high prospective return.”**
+
+### When could returns become visible?
+
+The next results test deposits, funding costs, core pre-provision profit and credit losses. FY28 reporting begins to show the ECL transition from April 2027; a full-year assessment needs the annual statements. The cited broker forecast covers FY27–FY29. A five- or ten-year premium requires evidence beyond it.
+
+Share prices can respond when forecasts change, before the forecast profit is earned. If the anticipated improvement is already reflected in the multiple, delivering it may produce little extra rerating. Observe same-year EPS/book revisions and sustainable ROE after each result; do not infer a guaranteed 2027 rally from the calendar, Budget or rate decision.
 
 ## 12. What would strengthen the thesis?
 

@@ -12,7 +12,7 @@ draft: false
 
 **Electrification creates demand for materials, but a rising copper price does not benefit every copper business.** A miner sells metal exposure. A processor earns a conversion spread and finances inventory. A transformer manufacturer buys conductors as an input. Their cash flows can move in opposite directions.
 
-This article maps metals and rare earths, then examines copper and Tieramet using the same industry-to-company approach as the [memory](/blog/ai-memory-sector/) and [CDMO](/blog/indian-cdmo-valuations/) articles. Research cutoff: **27 December 2026**. Material forecasts are attributed; calculations are conditional rather than price predictions.
+This article maps metals and rare earths, then examines copper and Tieramet through physical volumes, processing economics, cash requirements and valuation. Research cutoff: **27 December 2026**. Material forecasts are attributed; calculations are conditional rather than price predictions.
 
 ## 1. Start with the material and its function
 
@@ -131,6 +131,18 @@ Higher copper can increase the rupees needed to carry the same physical stock an
 
 A strong result would combine growing qualified volumes, stable conversion economics and better collections. A weaker result would show rising nominal sales financed by progressively more borrowing.
 
+### Turn tonnes, margins and working capital into a forward test
+
+| Metric | Current baseline | Actual calculation | Why it matters |
+|---|---|---|---|
+| Physical throughput | Q2 volume 7,313 tonnes | **+7.1%** versus 6,830 tonnes; annualising Q2 gives 29,252 tonnes, about **83.6%** of stated 35,000-tonne capacity | Volume growth and capacity scope, not metal inflation, determine the production runway; annualisation is not a forecast |
+| Retained spread | Deck Q2 EBITDA/kg approximately ₹72 | `7,313 × 1,000 × ₹72` = **₹52.65cr EBITDA** | A direct cross-check of operating economics; not profit after interest, depreciation and tax |
+| Receivable cycle | H1 sales ₹1,738.14cr | Ten days on annualised H1 sales = approximately **₹95.24cr** | Collection time can matter more to cash than a modest margin change |
+| Funding | Deck borrowings ₹478.4cr | A 1 percentage-point interest change = **₹4.78cr annual pre-tax expense**, if debt is unchanged and fully reprices | Copper inflation and slower collections can increase both debt and funding cost |
+| Lower copper price | Illustrative 15% realisation decline on Q2 sales ₹1,034.63cr, unchanged volume/mix | Revenue falls to **₹879.44cr**; at 4.5–5% EBITDA margin, EBITDA is **₹39.57–43.97cr** | Lower copper can reduce working-capital needs while nominal sales and earnings weaken |
+
+The last row is a scenario, **not management's quantified Q3 forecast**. It assumes full price pass-through, no hedging/inventory timing effects and the stated margin range. EBITDA/kg and EBITDA-margin approaches are alternative bridges; they cannot both be imposed without reconciling product mix. Ten days' receivables is a cash-scale sensitivity, not a forecast release. Underlying data: [operating deck](https://tieramet.com/i/wp-content/uploads/2026/11/Tieramet_Investor-Presentation_20.10.2026.pdf), [filed results](https://nsearchives.nseindia.com/corporate/TIERAMET_11122026150803_TierametSEIntimationFinancialResultsQ2H12026.pdf), [management call](https://nsearchives.nseindia.com/corporate/TIERAMET_11122026173707_SEIntimationInvestorMeetingTranscriptQ2FY27.pdf).
+
 ## 9. Competitors: compare the product, not just the metal
 
 | Comparator | Relevant overlap | Why the comparison is limited |
@@ -175,13 +187,35 @@ Discount FCFF using a suitable cost of capital, subtract net debt and other clai
 
 The filed restated FY26 EPS was **₹14.99**. That is a historical accounting denominator, not sustainable earnings established for all metal prices. Rolling current-share earnings can differ from formally reported diluted EPS after restructuring. Do not label an improvised reconstruction “normalised” without reconciling its scope. [Restated filing](https://nsearchives.nseindia.com/corporate/TIERAMET_11122026150803_TierametSEIntimationFinancialResultsQ2H12026.pdf)
 
-### Can a CDMO-style ten-year premium apply?
+### Current price, historical P/E and a conditional earnings screen
+
+The December 24 quote was **₹193.25**, timestamped 15:28 IST. Dividing by restated FY26 EPS ₹14.99 gives **12.89× historical earnings**. This is a calculation on a named past fiscal year, **not a verified rolling trailing P/E or forward P/E**. The vendor does not publish forward estimates for this company. A company-specific forward P/E remains unestablished until a supported earnings forecast is available. [Dated quote](https://stockanalysis.com/quote/nse/TIERAMET/)
+
+To make the valuation mechanism concrete without inventing consensus, consider three **author normalised-earnings screens**. Start the next annual earnings at 75%, 100% or 125% of FY26 EPS. These are assumptions, not an assertion that FY26 profit is sustainable. Project five annual intervals after the cutoff, then mature at **5% growth**. Required return is **13%**. Use earnings minus growth-funded retention as an equity-cash proxy; this is **not a reconciled tonne-by-tonne FCFF**.
+
+| Case | First-year EPS | Five-year earnings growth / reinvestment-return proxy / mature ROE | Mature trailing P/E | Conditional equity value | Conditional owner IRR from ₹193.25 |
+|---|---:|---|---:|---:|---:|
+| Downside | ₹11.24 | 5% / 15% / 12% | 7.66× | ₹85 | -6.2% |
+| Base | ₹14.99 | 10% / 20% / 16% | 9.02× | ₹141 | +5.5% |
+| Upside | ₹18.74 | 15% / 25% / 20% | 9.84× | ₹216 | +15.7% |
+
+In the base, mature trailing P/E is `1.05 × (1 − 5%/16%) / (13% − 5%) = **9.02×**`. Discounting the five annual cash amounts plus mature equity value gives approximately **₹141**, equivalent to **9.42× the assumed first-year EPS**. At the observed ₹193.25, the hypothetical full-distribution owner return is about **5.5% annually**, below the chosen hurdle. The stronger case clears the hurdle, but requires higher sustainable earnings and capital returns—not merely a higher copper price.
+
+Debt is already reflected in the EPS-based starting profit; do not subtract all debt again from this equity screen. A proper enterprise DCF instead removes financing from operating cash, forecasts working capital/capex, then subtracts net debt and other claims. H1's negative operating cash, restructuring history and rising borrowing make the equity-retention proxy particularly uncertain. These numbers **illustrate what must be verified; they do not establish an investment-grade fair-value range**. Full annual inputs and owner-return calculations are [downloadable](/research/company-valuation-cases-2026-12-27.json).
+
+### When might the economics and the price change?
+
+The next quarter can test management's lower-sales expectation, physical volume and retained processing spread. March-year-end cash statements can better test receivables, inventory and funding. Management placed expansion benefits around FY29; that is an operating ambition dependent on commissioning and customers, not a date on which the share must appreciate.
+
+A credible rerating mechanism would be **better cash conversion with durable volume/spread growth**, reducing the uncertainty around sustainable EPS and financing. The stock can anticipate that before results; it can also remain weak if improved profit consumes more cash. Neither a copper rally nor a copper correction fixes that timing.
+
+### What would justify a long growth premium?
 
 The framework applies, but the assumptions must be earned. High incremental returns, customer qualification and a large addressable market can support a growth period. In a processor, those advantages must survive metal-price changes, funding costs, new capacity and customer bargaining.
 
-Use the [AI infrastructure article's worked duration example](/blog/ai-power-grid-value-chain/#a-numerical-example-from-the-existing-framework) to understand the mathematics. Do not transfer its 22% growth, 30% return proxy or 34× terminal multiple to Tieramet. Its reported sales growth is not an established earnings-growth rate, and its cash cycle is materially different.
+A long growth case must be built from tonnes, retained processing spreads and capital turnover. Reported sales growth driven by metal inflation is not an established earnings-growth rate. Model the cash cycle and financing before assigning value to future expansion.
 
-Fair P/E is the resulting equity value divided by a clearly specified normalised earnings year. It is an output, not a miner's multiple or an AI-equipment premium selected beforehand. A company-specific numerical fair value remains unestablished until processing spreads, cash-cycle normalisation and post-expansion returns are supported.
+Fair P/E is the resulting equity value divided by a clearly specified normalised earnings year. It is an output, not a miner's multiple or an AI-equipment premium selected beforehand. The screens above remain conditional until processing spreads, cash-cycle normalisation and post-expansion returns are supported.
 
 ## 12. A copper dashboard: the equivalent of tracking memory prices
 

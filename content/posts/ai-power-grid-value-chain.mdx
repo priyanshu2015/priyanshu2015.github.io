@@ -12,7 +12,7 @@ draft: false
 
 **The opportunity is real, but the profit pools differ.** An AI model needs computing hardware, memory, networking, electricity and heat removal. A shortage in one layer can raise a supplier's prices while delaying its customer's project. Owning several companies in that chain does not necessarily diversify the underlying spending risk.
 
-This article maps the whole chain, then examines power, grid and cooling. It follows the approach in the [memory article](/blog/ai-memory-sector/), [CDMO article](/blog/indian-cdmo-valuations/) and [valuation framework](/blog/how-stock-valuations-work/): start with the industry, find the company's actual role, test the growth runway, and calculate what the cash can justify.
+This article maps the whole chain, then examines power, grid and cooling. The method is to identify the physical constraint, find who retains the profit, test the growth runway, and calculate the cash available after financing delivery and expansion.
 
 Research cutoff: **27 December 2026**. Indian FY27 ends March 2027; US calendar 2026 ends December 2026. Reported results, management aspirations, broker estimates and calculations are identified separately. Company-specific intrinsic values remain conditional where long-term inputs have not been established.
 
@@ -163,60 +163,184 @@ Vertiv's 800 VDC discussion retains upstream transformer requirements while chan
 
 Warmer liquid loops can also alter the need for traditional chilling, depending on climate and design. NVIDIA's DSX announcement discusses higher coolant temperatures and dry heat rejection. A supplier must remain relevant to the adopted architecture, not just to the word “cooling.” [Technical announcement](https://nvidianews.nvidia.com/news/european-ecosystem-builds-worlds-most-efficient-ai-factories-with-nvidia-dsx)
 
-## 7. Valuation: use the CDMO mechanism, not its assumptions
+## 7. Current valuation, growth duration and a worked valuation for each company
 
-The CDMO framework transfers. The growth rate, duration, capital efficiency and mature multiple do not transfer automatically.
+**Valuation snapshot: completed December 24, 2026 sessions.** US closes were at 13:00 EST; Indian vendor timestamps were around 15:29–15:30 IST. US prices are dollars and Indian prices rupees. Forecast years ending in December and March are identified separately. These are dated observations, not live quotes.
 
-For equipment manufacturers, build annual forecasts in this order:
+### Current P/E and forward P/E
 
-1. Units or executable orders, utilisation and price/mix.
-2. Operating margin after realistic input costs, warranties and overheads.
-3. After-tax operating profit, or NOPAT.
-4. Maintenance/expansion capex and changes in working capital.
-5. Cash, debt, acquisitions, minority claims and diluted shares.
+| Company | Price | Vendor reported trailing P/E | Explicit forward earnings and calculated P/E |
+|---|---:|---:|---|
+| GE Vernova | $813.74 | 21.27× | Adjusted EPS $15.53 in calendar 2026 / $26.52 in 2027 → **52.40× / 30.68×** |
+| Vertiv | $185.55 | 34.69× | Adjusted EPS $7.19 in calendar 2026 / $9.93 in 2027 → **25.81× / 18.69×** |
+| Vistra | $148.74 | 20.14× | Adjusted EPS $8.87 in calendar 2026 / $9.83 in 2027 → **16.77× / 15.13×** |
+| Shilchar | ₹3,122.70 | 28.68× | Broker EPS ₹131 FY27 / ₹202 FY28 → **23.84× / 15.46×** |
+| Quality Power | ₹1,694.60 | 86.68× | Broker EPS ₹27.3 FY27 / ₹46.3 FY28 → **62.07× / 36.60×** |
+| Aeroflex | ₹531.10 | 77.84× | Older broker EPS ₹8.8 FY27 / ₹11.2 FY28 / ₹15.3 FY29 → **60.35× / 47.42× / 34.71×**, before the financing reconciliation below |
 
-`FCFF = NOPAT + depreciation − capex − increase in operating working capital`
+Reported trailing-ratio sources: [GEV](https://stockanalysis.com/stocks/gev/statistics/), [VRT](https://stockanalysis.com/stocks/vrt/statistics/), [VST](https://stockanalysis.com/stocks/vst/statistics/), [Shilchar](https://stockanalysis.com/quote/nse/SHILCTECH/statistics/), [QPower](https://stockanalysis.com/quote/nse/QPOWER/statistics/), [Aeroflex](https://stockanalysis.com/quote/nse/AEROFLEX/statistics/).
 
-Discount FCFF at a compatible cost of capital. Add non-operating assets, subtract net debt and other claims, and divide by diluted shares. When value is allocated to minority-owned subsidiaries, avoid subtracting the same minority claim twice.
+US adjusted estimates are S&P Global data displayed by Stock Analysis, updated December 21 for GEV, December 15 for Vertiv and December 24 for Vistra. The visible current-year contributor counts are 34, 31 and 15 respectively; next-year counts were not available in the public table. [GEV forecasts](https://stockanalysis.com/stocks/gev/forecast/), [VRT forecasts](https://stockanalysis.com/stocks/vrt/forecast/), [VST forecasts](https://stockanalysis.com/stocks/vst/forecast/)
 
-For a simplified growth consistency check:
+Indian estimates are individual models, not consensus: Spark/Midas October 30 for Shilchar, SBI Securities November 29 for QPower, and ICICI Direct October 29 for Aeroflex. QPower's post-QIP denominator and Aeroflex's December changes need particular attention. [Shilchar model](https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf), [QPower model](https://www.sbisecurities.in/fileserver/research/reports/Pick%20of%20the%20Week_Quality%20Power%20Electrical%20Equipments%20Ltd%20-%2029.11.2026.pdf), [Aeroflex model](https://mailcontent.icicidirect.com/mailcontent/idirect_aeroflex_q2fy27.pdf)
 
-`Reinvestment ≈ increase in NOPAT ÷ incremental after-tax ROIC`
+The formula is **price ÷ the stated year's EPS**. The different denominators explain why GEV's reported 21× does not establish that its recurring earnings are cheaper than Vertiv's. Acquisition gains affect GEV; hedge accounting affects Vistra; Aeroflex's depreciation change affects profit comparability. An unnamed vendor “forward P/E” can also use a different forecast period from a named fiscal-year calculation.
 
-High returns on new capital leave more cash after funding a given growth rate. **That benefit belongs inside the cash flows; adding another unexplained “high-ROCE premium” would count it twice.** Historical pre-tax ROCE is evidence to investigate, not an interchangeable substitute for after-tax incremental ROIC.
+### Which operating metrics matter, and what are they now?
 
-### A numerical example from the existing framework
+| Company | Dated baseline | Why it matters for future earnings | Calculation or next test |
+|---|---|---|---|
+| GEV | Q3 Electrification organic sales +16%; EBITDA margin 19.1%; gas manufacturing plan targets 30 GW annually by 2030 | Volume, price and productivity decide how much backlog becomes operating profit | At unchanged segment sales of $3.862bn, one margin point is **$38.62m of quarterly EBITDA**, before other changes |
+| Vertiv | Q3 organic sales +55%; adjusted operating margin 25.2%; 2027 adjusted EPS estimate $9.93 | Demand is translating into earnings, but the next year's growth rate already matters to valuation | $9.93 ÷ $7.19 − 1 = **38.1%** estimated EPS growth; it is not automatically a ten-year rate |
+| Vistra | 2027 FCF before growth guidance $4.3–5.1bn; management presents about 70% FCF/share growth from 2027–2030 | Contracts, outages, hedges and capital allocation matter more than equipment order growth | 1.70^(1/3) − 1 = **19.3% annually**; the presentation includes buyback assumptions, so do not also distribute all that buyback cash in a model |
+| Shilchar | Q2 EBITDA margin 20.8%; broker FY28 sales ₹1,084cr, EPS ₹202 and post-interest FCF ₹201cr | The recovery needs better mix, margin and utilisation, not demand alone | FY28 EPS growth **54.2%**; one margin point on forecast sales = **₹10.84cr EBITDA**; forecast FCF/PAT = **87.0%** |
+| QPower | Broker EPS ₹27.3→₹46.3; November QIP increased shares 77.444m→81.352m | Organic profit, acquired profit, minority interests and dilution decide each share's benefit | Forecast EPS growth **69.6%**; QIP share increase **5.05%**. Do not haircut a forecast twice if it already includes the issue |
+| Aeroflex | Broker FY29 PAT ₹197.5cr; December proposed shares/warrants total 3.827m | Revenue growth must survive capital spending, customer qualification and a larger share count | With unchanged PAT and 136.157m fully diluted shares, FY29 EPS becomes **₹14.51**, versus the older ₹15.3 forecast |
 
-Reuse the CDMO article's illustration: 22% annual earnings growth, 30% equity-return proxy, 11.5% required equity return and a 34× trailing P/E at the end. Earnings start at ₹1; cash available each year is earnings × (1 − 22%/30%). Assume that cash is distributed. These are framework assumptions, **not forecasts for any company in this article**.
+Sources for the additional calculations: [GEV results](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000162/gevpressrelease3q26.htm), [GEV December capacity discussion](https://www.gevernova.com/sites/default/files/goldman-sachs-industrials-and-materials-conference-2026-ge-vernova-transcript.pdf), [Vistra presentation](https://filecache.investorroom.com/mr5ir_vistracorp_ir/349/Q3_2026_Results_Presentation_vFINAL.pdf), [QPower QIP filing](https://nsearchives.nseindia.in/corporate/QPOWER1234_30112026233124_Intimation-Press_Release-QIP28112026Sign.pdf), [Aeroflex financing](https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026125645_outcomeofbm23122026signed.pdf). The source-defined results and broker estimates above remain separate from the sensitivity arithmetic.
 
-| Fast-growth duration | Justified P/E on starting earnings |
-|---|---:|
-| 5 years | 55.1× |
-| 8 years | 73.1× |
-| 10 years | 88.1× |
+### How many fast-growth years are supported?
 
-The calculation discounts every annual distribution and the final equity value. It reproduces the article's rounded 55×, 73× and 88×. Using ROCE as the equity-return proxy is only a simplifying illustration; a real company model must reconcile tax and leverage. [Original assumptions](/blog/indian-cdmo-valuations/)
+The strongest comparable industry evidence is currently concentrated around **2030–2032**, rather than a blanket ten-year EPS forecast. Goldman Sachs Research forecasts global data-centre power demand increasing **170% from 2025 to 2030**—about **22.0% annual growth**, calculated as 2.7^(1/5) − 1. This is electricity demand, not supplier EPS. [Goldman research discussion](https://www.goldmansachs.com/insights/goldman-sachs-exchanges/the-outlook-for-data-center-power-demand-as-ai-token-use-grows)
 
-The year-by-year figures are available in the [calculation file](/research/sector-theses-2026-12-27-calculations.json), with the [reproducible Python model](https://github.com/priyanshu2015/priyanshu2015.github.io/blob/main/scripts/research/sector-valuation.py).
+| Company | Evidence and horizon | Working forecast phase | What remains an assumption |
+|---|---|---|---|
+| GEV | January financial outlook through 2028; December gas-output plan through 2030 | Calendar 2027–2030: approximately **4 years remaining** | Continued 20% EPS growth after the first sourced estimate; a full group EPS forecast to 2040 was not disclosed |
+| Vertiv | Investor-conference target: **20–22% organic sales CAGR over 2025–2030**, about 27%+ adjusted operating margin in 2030 | Calendar 2027–2030: approximately **4 years remaining** | 25% EPS growth and a particular reinvestment return; sales guidance is not EPS guidance |
+| Vistra | Management FCF/share potential to 2030 and longer contracts on particular assets | Calendar 2027–2030: approximately **4 years remaining** | 12% EPS growth after 2027; a 20-year PPA supports cash visibility, not 20 years of fast growth |
+| Shilchar | Management FY29 revenue ambition ₹1,250–1,500cr and full expanded-capacity utilisation | FY27–FY29 forecasts: approximately **2.3 years remaining** | 20% FY29 EPS growth after the FY28 broker forecast; margins and further expansion remain uncertain |
+| QPower | Sourced forecasts through FY28, with recently commissioned factories ramping | FY27–FY29 forecasts: approximately **2.3 years remaining** | The FY29 extension at 25% EPS growth is a working assumption beyond that broker's coverage |
+| Aeroflex | Older broker forecasts through FY29; management FY30 revenue ambition around ₹1,500cr | FY27–FY30 forecasts: approximately **3.3 years remaining** | Financing completion, updated margins/cash and 20% EPS growth in FY30 |
 
-The 34× endpoint is itself a strong assumption. For an equity model:
+Evidence: [GEV 2028 framework](https://www.gevernova.com/sites/default/files/gev_webcast_presentation_01282026.pdf), [Vertiv investor conference](https://s205.q4cdn.com/554782763/files/doc_presentations/2026/05/22/Vertiv-2026-Investor-Conference_May-19-2026.pdf), [Shilchar call](https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf), [Aeroflex call](https://www.aeroflexindia.com/uploads/topics/bfce073f-8cf6-4b59-97ad-352446c6e5db.pdf).
 
-`Mature forward P/E = (1 − perpetual growth / sustainable ROE) ÷ (required return − perpetual growth)`
+**My base research horizon is the detailed period above. Five, eight and ten forecast-year cases are extension tests, not independent analyst promises.** Long-lived infrastructure and service demand can support longer growth, but supply expansion, substitution and customer bargaining determine how much of it a particular business retains.
 
-Trailing terminal P/E multiplies that forward multiple by one plus perpetual growth. In an enterprise model use mature ROIC and WACC to derive terminal operating cash instead. Never mix enterprise returns with equity discount rates without the financing bridge.
+### Derive the mature P/E before calculating today's fair P/E
 
-### What must justify ten years for these companies?
+Use sustainable **equity returns** in an equity model:
 
-| Company | Evidence that could support a longer advantage period | Evidence that would shorten it |
+`Mature forward P/E = (1 − mature growth / sustainable ROE) ÷ (required return − mature growth)`
+
+`Mature trailing P/E = mature forward P/E × (1 + mature growth)`
+
+For the following **author scenarios**, the required local-currency return is 11.5%; mature growth is 3% for US cases and 6% for Indian cases; mature ROE ranges from 20% to 30%. The lower US growth assumption recognises that indefinite company growth must remain consistent with a mature economy. These are preferences and scenarios, not measured company discount rates or promised returns.
+
+| Mature growth | ROE 20% | ROE 30% |
+|---|---:|---:|
+| 3%, US scenario | **10.30× trailing** | **10.91× trailing** |
+| 6%, Indian scenario | **13.49× trailing** | **15.42× trailing** |
+
+For example, (1 − 6%/30%) ÷ (11.5% − 6%) × 1.06 = **15.42×**. A high capital return increases cash available after funding growth; it does not automatically produce a 30× terminal multiple. A lower required return or a longer period before maturity can produce materially higher values. These terminal scenarios are deliberately demanding for shares currently valued as growth companies.
+
+### A discounted equity case for each business
+
+The full operating model should use `FCFF = NOPAT + depreciation − capex − change in working capital`, followed by net-debt and minority-claim adjustments. For the comparable numerical cases here, use a simplified **earnings-and-reinvestment equity DCF**. Earnings include financing costs. Each year's distributable cash is earnings less capital retained for subsequent growth. Broker cash forecasts override that proxy where identified.
+
+`Equity value = sum of discounted distributable cash + discounted mature equity value`
+
+Every assumption is in the [year-by-year calculation file](/research/company-valuation-cases-2026-12-27.json) and [Python model](https://github.com/priyanshu2015/priyanshu2015.github.io/blob/main/scripts/research/company-valuation-cases.py). It dates payments to actual fiscal year ends. Remaining FY27 Indian distributions are excluded rather than counting a full year's cash that partly precedes the valuation date.
+
+Beyond sourced EPS, the high-phase equity-return proxies are 30% for GEV, Shilchar, QPower and Aeroflex; 40% for Vertiv; and 20% for Vistra. These are **assumed reinvestment economics**, not reported pre-tax ROCE. The forecasts above distinguish the known EPS values from the growth extrapolations. This is a conditional valuation exercise; a calibrated project-level DCF could differ substantially.
+
+| Company | Current P/E on the model's first forward EPS | Conditional fair P/E, mature ROE 20–30% | Corresponding conditional equity value |
+|---|---:|---:|---:|
+| GE Vernova | 30.68× | **13.4–14.1×** | $355–375 |
+| Vertiv | 18.69× | **15.2–16.0×** | $151–159 |
+| Vistra | 15.13× | **11.2–11.8×** | $110–116 |
+| Shilchar | 23.84× | **21.7–24.6×** | ₹2,841–3,225 |
+| Quality Power | 62.07× | **23.8–27.1×** | ₹648–740 |
+| Aeroflex | 63.88× | **22.1–25.1×** | ₹184–209 |
+
+The P/E denominator is calendar-2027 adjusted EPS for US companies and FY27 broker EPS for Shilchar/QPower. Aeroflex uses **₹8.31 FY27 EPS after the stated fully diluted financing scenario**, rather than ₹8.8. The proposed issue is not completed; the case assumes completion, includes gross proceeds as cash carried to the terminal date and ignores issue costs. Its older operating-cash/capex forecasts also need an updated reconciliation. **Aeroflex's numerical range has particularly low confidence and is not an updated post-December earnings target.**
+
+Shilchar uses the broker's FY28 ₹201cr post-interest FCF, divided by 1.14cr forecast shares. Other forecasts require fuller reconciliation of capital returns, acquisitions, future debt, stock compensation and working capital. Vistra's earnings-based case is a cross-check; an asset-level cash model is more appropriate. Its FCF-before-growth presentation is not all distributable equity cash.
+
+The result is useful precisely because it can reject an attractive story at a particular required return. Under these assumptions, the short forecast phase gives Shilchar a closer valuation match than QPower or Aeroflex. GEV needs stronger or longer growth, a lower required return, or different mature economics to justify its current price. That conclusion is conditional on the visible assumptions, not proof that the market is wrong.
+
+### What is the DCF actually discounting?
+
+Shilchar's base case shows the mechanism per share. FY28 cash uses the broker's ₹201cr post-interest FCF divided by 1.14cr shares; FY29 cash uses the author reinvestment assumption. Payment dates matter because FY27 is already largely elapsed at this cutoff.
+
+| Payment date | Model EPS | Assumed distributable cash/share | Present value at 11.5% |
+|---|---:|---:|---:|
+| March 2027 | ₹131.00 | ₹0.00 under the partial-period convention | ₹0.00 |
+| March 2028 | ₹202.00 | ₹176.32, broker cash override | ₹153.59 |
+| March 2029 | ₹242.40 | ₹184.22, scenario cash proxy | ₹143.94 |
+| March 2029 mature equity value | — | ₹3,550.50 | ₹2,774.09 |
+| **Total today** | — | — | **₹3,071.62** |
+
+The mature value is `₹242.40 × 1.06 × (1 − 6%/25%) / (11.5% − 6%)`. About **90.3%** of today's base value comes from it. Across the six base cases, the terminal contribution is approximately **84–95%**. That is a major uncertainty, not a decimal-precision price target.
+
+The first-partial-year convention assumes the starting balance sheet has already financed the transition to the forecast path. It excludes both positive and negative FY27 distributions. A fully reconciled model must establish any remaining funding requirement rather than assume it away. Margin recovery also need not require the same reinvestment as physical volume growth; the return proxy cannot fully distinguish them. Those limitations lower confidence in the comparative screen.
+
+A higher return hurdle changes the answer even with unchanged operating forecasts:
+
+| Company | Conditional value at 11.5% required return | At 13% required return |
+|---|---:|---:|
+| GEV | $355–$375 | $294–$310 |
+| VRT | $151–$159 | $125–$132 |
+| VST | $110–$116 | $91–$96 |
+| SHILCTECH | ₹2,841–₹3,225 | ₹2,227–₹2,524 |
+| QPOWER | ₹648–₹740 | ₹502–₹573 |
+| AEROFLEX | ₹184–₹209 | ₹142–₹161 |
+
+Each range varies mature ROE from 20% to 30%; all other inputs stay fixed. These required returns are author preferences, not measured company costs of equity. US and Indian cases also use different perpetual-growth assumptions and currencies, so the results are not a currency-adjusted ranking.
+
+### How much does a longer runway change the multiple?
+
+Keep the 11.5% required return and 30% mature ROE, and extend the same post-forecast growth assumption. The columns count financial forecast years; for Indian March year ends, the first year has only about a quarter left at this cutoff.
+
+| Company | 3 forecast years | 5 | 8 | 10 |
+|---|---:|---:|---:|---:|
+| GE Vernova | 12.9× | 15.5× | 20.3× | 24.1× |
+| Vertiv | 14.0× | 18.3× | 26.9× | 34.5× |
+| Vistra | 11.4× | 12.2× | 13.4× | 14.3× |
+| Shilchar | 24.6× | 29.3× | 37.8× | 44.6× |
+| Quality Power | 27.1× | 34.6× | 49.6× | 62.8× |
+| Aeroflex | 22.5× | 27.3× | 35.0× | 41.2× |
+
+These are fair multiples on the **same first-forward-year earnings base**, not rolling P/Es. For QPower, roughly ten forecast years at the stated growth/return assumptions are needed to approach today's 62× FY27 multiple. For Aeroflex, even ten years at the model's extrapolated growth does not reproduce today's fully diluted forward multiple. A much stronger updated earnings path could change that result; simply declaring a ten-year industry runway does not.
+
+### Downside, base, upside and the return from today's price
+
+The base case uses the stated operating path and 25% mature ROE. The downside is an explicit stress: sourced EPS reduced 25%, extrapolated growth halved, 20% mature ROE and 13% required return. Positive broker cash flows fall 25%, while negative ones increase 25%. The upside preserves the sourced EPS and growth but adds two fast-growth forecast years and uses 30% mature ROE. These are **unweighted scenarios**, not probabilities or an exhaustive worst/best case.
+
+| Company | Downside DCF | Base DCF | Longer-growth upside DCF | Conditional owner return: downside / base / upside |
+|---|---:|---:|---:|---|
+| GE Vernova | $190 | $367 | $451 | -23.2% / -9.0% / +0.6% annually |
+| Vertiv | $76 | $156 | $207 | -11.1% / +6.6% / +13.6% annually |
+| Vistra | $64 | $114 | $124 | -9.9% / +3.9% / +7.9% annually |
+| Shilchar | ₹1,541 | ₹3,072 | ₹3,843 | -18.0% / +10.7% / +17.3% annually |
+| Quality Power | ₹352 | ₹703 | ₹945 | -44.1% / -24.4% / -2.9% annually |
+| Aeroflex | ₹99 | ₹199 | ₹246 | -32.1% / -17.4% / -3.7% annually |
+
+The owner-return column is an IRR assuming modelled distributable cash is actually paid, any negative cash is funded, and the shares are sold at the calculated mature value. **It is not a forecast of the actual dividend policy or an expected return weighted by probabilities.** The downloadable file also shows annualised terminal-price returns excluding distributions. Do not add a buyback-driven EPS benefit and the same buyback cash as a dividend.
+
+For Shilchar, the base case gives approximately ₹3,072 against ₹3,123 today and about 10.7% conditional owner return. That leaves little cushion against a 54% FY28 EPS recovery missing. For several other names, even the defined longer-growth upside case remains below today's price. This means those cases do not meet the return hurdle; it does not mean there is no more optimistic possible outcome.
+
+**Risk is worth taking only if a believable cash path clears the desired return with room for error.** If the base case needs ten exceptional years, the thesis must defend those years with qualifications, customer economics and funded expansion. Sector importance and a previous price decline do not supply that evidence.
+
+### What return can arrive without a rerating?
+
+`Future price / current price = (future EPS / current EPS) × (future P/E / current P/E)`
+
+For example, **20% annual EPS growth for three years**, with P/E compressing from **30× to 20×**, produces `1.20^3 × 20/30 = 1.152`: only **15.2% total price appreciation**, approximately **4.8% a year**, before dividends. The business can grow fast while its valuation absorbs most of the benefit.
+
+If the multiple is unchanged, price growth broadly follows per-share earnings growth; if it expands, returns can arrive earlier, and if it contracts, earnings can take years to catch up with the initial price. None of those paths has a guaranteed date. Model owner returns include distributions separately; do not confuse them with a price target.
+
+### When could the operating improvement become visible?
+
+| Company | Observable operating milestones | What could cause earlier or later repricing |
 |---|---|---|
-| GEV | Profitable firm-order conversion and continuing service demand | Reservation weakness, lower new-order margins, execution or wind losses |
-| Vertiv | Repeated system wins, services and relevant content per deployment | Customer funding problems, price pressure or architecture displacement |
-| Shilchar | Repeat customers and attractive new-factory returns after supply expands | Margin normalisation outweighs unit growth; weak export mix or collections |
-| Quality Power | New qualifications becoming profitable organic growth | Acquired revenue masks weak organic returns; dilution outpaces earnings |
-| Aeroflex | Broader customer base, repeated qualified orders and cash returns | Buyer concentration, second sourcing, lower realisations or idle capacity |
-| Vistra | Durable contracted economics and disciplined investment | Contract/fuel mismatch, outages, price caps or expensive replacement capacity |
+| GEV | 2027 guidance, firm-order conversion, manufacturing ramp and delivery margins through 2030 | Revised EPS and backlog margins can move the price before delivery; financing or order quality can delay confidence |
+| Vertiv | 2027 order/revenue conversion, cooling mix, margin and cash versus the 2030 framework | Customer-funded projects and earnings revisions matter more than another capacity announcement |
+| Vistra | 2027 contract/hedge economics; Beaver Valley agreement ramps fully by January 2029 | Contract economics can be priced before cash starts; outages, policy and undisclosed prices affect confidence |
+| Shilchar | Additional plant planned April 2027, approvals and utilisation toward FY29 | Stock can anticipate recovery; delivery, export mix and collections must validate it |
+| QPower | Audits, utilisation and cash at newly commissioned facilities in FY27–FY29 | Orders without attractive attributable earnings may not support rerating |
+| Aeroflex | January 18, 2027 approval meeting, financing completion, qualified orders and capacity ramp toward FY30 | A financing or customer announcement can move the share before revenue; repeat cash-producing orders establish durability |
 
-Run a shorter-growth case, a ten-year case and a gradual-fade case. The ten-year case is a sensitivity until company evidence earns its place as a base case. Use the same fiscal year's normalised EPS when comparing valuation scenarios. Quote broker multiples as opinions, not as intrinsic-value outputs.
+The [Aeroflex meeting date](https://nsearchives.nseindia.in/corporate/AEROFLEXINDIA_23122026125645_outcomeofbm23122026signed.pdf) and [Vistra contract ramp](https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_8k.htm) come from filings; the operating targets remain conditional. There is **no exact date when these returns must appear in the share price**. Prices can anticipate the outcome, wait for evidence, or never reach the model value if the assumptions fail. Recheck same-year EPS revisions and the multiple paid for them after each result.
 
 ## 8. Government policy: support must reach a paying customer
 
