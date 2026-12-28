@@ -1,0 +1,562 @@
+{
+  "as_of": "2026-12-24 closing prices",
+  "method": "Two-stage justified P/E (equity cash flow DCF) for the power / grid article.",
+  "required_return": 0.115,
+  "fast_years": 5,
+  "end_pe": 20.0,
+  "growth_cap": 0.25,
+  "rows": [
+    {
+      "name": "GE Vernova",
+      "country": "US",
+      "price": 813.74,
+      "base_eps": 26.52,
+      "base_year": "CY2027",
+      "actual_pe_on_base": 30.7,
+      "sourced_growth": 0.26,
+      "growth_source": "Management 2028 targets vs 2026 guide (EBITDA CAGR, arithmetic)",
+      "growth_used": 0.25,
+      "roe_used": 0.2,
+      "roe_source": "author assumption",
+      "years_to_base": 1.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 28.2,
+          "fair_price": 670.2,
+          "vs_price_pct": -17.6
+        },
+        "5_years": {
+          "fair_pe_on_base": 35.4,
+          "fair_price": 842.4,
+          "vs_price_pct": 3.5
+        },
+        "7_years": {
+          "fair_pe_on_base": 44.5,
+          "fair_price": 1058.7,
+          "vs_price_pct": 30.1
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 631.8,
+          "vs_price_pct": -22.4
+        },
+        "end_pe_25": {
+          "fair_price": 1053.0,
+          "vs_price_pct": 29.4
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 777.5,
+        "vs_price_pct": -4.5
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 4.7
+    },
+    {
+      "name": "Vertiv",
+      "country": "US",
+      "price": 185.55,
+      "base_eps": 9.93,
+      "base_year": "CY2027",
+      "actual_pe_on_base": 18.7,
+      "sourced_growth": 0.38,
+      "growth_source": "Consensus 2027 vs 2026 EPS",
+      "growth_used": 0.25,
+      "roe_used": 0.2,
+      "roe_source": "author assumption",
+      "years_to_base": 1.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 28.2,
+          "fair_price": 251.0,
+          "vs_price_pct": 35.3
+        },
+        "5_years": {
+          "fair_pe_on_base": 35.4,
+          "fair_price": 315.4,
+          "vs_price_pct": 70.0
+        },
+        "7_years": {
+          "fair_pe_on_base": 44.5,
+          "fair_price": 396.4,
+          "vs_price_pct": 113.6
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 236.6,
+          "vs_price_pct": 27.5
+        },
+        "end_pe_25": {
+          "fair_price": 394.3,
+          "vs_price_pct": 112.5
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 291.1,
+        "vs_price_pct": 56.9
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 0.4
+    },
+    {
+      "name": "Eaton",
+      "country": "US",
+      "price": 335.28,
+      "base_eps": 16.36,
+      "base_year": "CY2027",
+      "actual_pe_on_base": 20.5,
+      "sourced_growth": 0.19,
+      "growth_source": "Consensus 2027 vs 2026 EPS",
+      "growth_used": 0.19,
+      "roe_used": 0.2,
+      "roe_source": "author assumption",
+      "years_to_base": 1.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 24.5,
+          "fair_price": 359.3,
+          "vs_price_pct": 7.2
+        },
+        "5_years": {
+          "fair_pe_on_base": 28.0,
+          "fair_price": 410.8,
+          "vs_price_pct": 22.5
+        },
+        "7_years": {
+          "fair_pe_on_base": 32.0,
+          "fair_price": 469.6,
+          "vs_price_pct": 40.1
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 309.2,
+          "vs_price_pct": -7.8
+        },
+        "end_pe_25": {
+          "fair_price": 512.4,
+          "vs_price_pct": 52.8
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 379.3,
+        "vs_price_pct": 13.1
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 2.0
+    },
+    {
+      "name": "Quanta Services",
+      "country": "US",
+      "price": 667.85,
+      "base_eps": 21.73,
+      "base_year": "CY2027",
+      "actual_pe_on_base": 30.7,
+      "sourced_growth": 0.195,
+      "growth_source": "Consensus 2027 vs 2026 EPS",
+      "growth_used": 0.195,
+      "roe_used": 0.2,
+      "roe_source": "author assumption",
+      "years_to_base": 1.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 24.7,
+          "fair_price": 481.5,
+          "vs_price_pct": -27.9
+        },
+        "5_years": {
+          "fair_pe_on_base": 28.4,
+          "fair_price": 554.2,
+          "vs_price_pct": -17.0
+        },
+        "7_years": {
+          "fair_pe_on_base": 32.7,
+          "fair_price": 637.6,
+          "vs_price_pct": -4.5
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 416.4,
+          "vs_price_pct": -37.7
+        },
+        "end_pe_25": {
+          "fair_price": 692.0,
+          "vs_price_pct": 3.6
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 511.5,
+        "vs_price_pct": -23.4
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 7.7
+    },
+    {
+      "name": "Hubbell",
+      "country": "US",
+      "price": 444.82,
+      "base_eps": 23.06,
+      "base_year": "CY2027",
+      "actual_pe_on_base": 19.3,
+      "sourced_growth": 0.12,
+      "growth_source": "Consensus 2027 vs 2026 EPS",
+      "growth_used": 0.12,
+      "roe_used": 0.2,
+      "roe_source": "author assumption",
+      "years_to_base": 1.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 21.5,
+          "fair_price": 444.3,
+          "vs_price_pct": -0.1
+        },
+        "5_years": {
+          "fair_pe_on_base": 22.5,
+          "fair_price": 464.9,
+          "vs_price_pct": 4.5
+        },
+        "7_years": {
+          "fair_pe_on_base": 23.5,
+          "fair_price": 485.7,
+          "vs_price_pct": 9.2
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 359.2,
+          "vs_price_pct": -19.3
+        },
+        "end_pe_25": {
+          "fair_price": 570.7,
+          "vs_price_pct": 28.3
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 430.1,
+        "vs_price_pct": -3.3
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 3.1
+    },
+    {
+      "name": "Hitachi Energy India",
+      "country": "India",
+      "price": 30700,
+      "base_eps": 597,
+      "base_year": "Dec 2028",
+      "actual_pe_on_base": 51.4,
+      "sourced_growth": 0.46,
+      "growth_source": "Trailing EPS to MOSL-implied Dec 2028 EPS (arithmetic)",
+      "growth_used": 0.25,
+      "roe_used": 0.29,
+      "roe_source": "screener ROCE",
+      "years_to_base": 2.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 28.7,
+          "fair_price": 13782.8,
+          "vs_price_pct": -55.1
+        },
+        "5_years": {
+          "fair_pe_on_base": 36.4,
+          "fair_price": 17479.8,
+          "vs_price_pct": -43.1
+        },
+        "7_years": {
+          "fair_pe_on_base": 46.1,
+          "fair_price": 22126.4,
+          "vs_price_pct": -27.9
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 13228.1,
+          "vs_price_pct": -56.9
+        },
+        "end_pe_25": {
+          "fair_price": 21731.6,
+          "vs_price_pct": -29.2
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 15929.3,
+        "vs_price_pct": -48.1
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 9.8
+    },
+    {
+      "name": "GE Vernova T&D India",
+      "country": "India",
+      "price": 4048,
+      "base_eps": 88,
+      "base_year": "Dec 2028",
+      "actual_pe_on_base": 46.0,
+      "sourced_growth": 0.23,
+      "growth_source": "Trailing EPS to MOSL-implied Dec 2028 EPS (arithmetic)",
+      "growth_used": 0.23,
+      "roe_used": 0.25,
+      "roe_source": "author assumption (ROCE not found)",
+      "years_to_base": 2.0,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 27.1,
+          "fair_price": 1921.2,
+          "vs_price_pct": -52.5
+        },
+        "5_years": {
+          "fair_pe_on_base": 33.2,
+          "fair_price": 2351.0,
+          "vs_price_pct": -41.9
+        },
+        "7_years": {
+          "fair_pe_on_base": 40.6,
+          "fair_price": 2874.2,
+          "vs_price_pct": -29.0
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 1772.9,
+          "vs_price_pct": -56.2
+        },
+        "end_pe_25": {
+          "fair_price": 2929.2,
+          "vs_price_pct": -27.6
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 2142.0,
+        "vs_price_pct": -47.1
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 10.4
+    },
+    {
+      "name": "Siemens Energy India",
+      "country": "India",
+      "price": 3320.2,
+      "base_eps": 65.7,
+      "base_year": "FY28",
+      "actual_pe_on_base": 50.5,
+      "sourced_growth": 0.22,
+      "growth_source": "Trailing EPS to PL-implied FY28 EPS (arithmetic)",
+      "growth_used": 0.22,
+      "roe_used": 0.3,
+      "roe_source": "screener ROCE 46%, capped at 30%",
+      "years_to_base": 1.25,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 27.2,
+          "fair_price": 1557.4,
+          "vs_price_pct": -53.1
+        },
+        "5_years": {
+          "fair_pe_on_base": 33.1,
+          "fair_price": 1899.5,
+          "vs_price_pct": -42.8
+        },
+        "7_years": {
+          "fair_pe_on_base": 40.3,
+          "fair_price": 2309.2,
+          "vs_price_pct": -30.5
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 1449.9,
+          "vs_price_pct": -56.3
+        },
+        "end_pe_25": {
+          "fair_price": 2349.2,
+          "vs_price_pct": -29.2
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 1749.6,
+        "vs_price_pct": -47.3
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 10.8
+    },
+    {
+      "name": "Voltamp",
+      "country": "India",
+      "price": 9601,
+      "base_eps": 456,
+      "base_year": "Sep 2028",
+      "actual_pe_on_base": 21.1,
+      "sourced_growth": 0.19,
+      "growth_source": "Trailing EPS to PL-implied Sep 2028 EPS (arithmetic)",
+      "growth_used": 0.19,
+      "roe_used": 0.24,
+      "roe_source": "screener ROCE",
+      "years_to_base": 1.75,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 25.0,
+          "fair_price": 9432.6,
+          "vs_price_pct": -1.8
+        },
+        "5_years": {
+          "fair_pe_on_base": 29.0,
+          "fair_price": 10917.5,
+          "vs_price_pct": 13.7
+        },
+        "7_years": {
+          "fair_pe_on_base": 33.5,
+          "fair_price": 12608.8,
+          "vs_price_pct": 31.3
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 8307.9,
+          "vs_price_pct": -13.5
+        },
+        "end_pe_25": {
+          "fair_price": 13527.0,
+          "vs_price_pct": 40.9
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 9987.0,
+        "vs_price_pct": 4.0
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 3.2
+    },
+    {
+      "name": "Shilchar",
+      "country": "India",
+      "price": 3122.7,
+      "base_eps": 202,
+      "base_year": "FY28",
+      "actual_pe_on_base": 15.5,
+      "sourced_growth": 0.21,
+      "growth_source": "FY26 EPS 138 to Spark FY28 EPS 202 (arithmetic)",
+      "growth_used": 0.21,
+      "roe_used": 0.3,
+      "roe_source": "screener ROCE 51%, capped at 30%",
+      "years_to_base": 1.25,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 26.6,
+          "fair_price": 4693.6,
+          "vs_price_pct": 50.3
+        },
+        "5_years": {
+          "fair_pe_on_base": 32.0,
+          "fair_price": 5647.1,
+          "vs_price_pct": 80.8
+        },
+        "7_years": {
+          "fair_pe_on_base": 38.4,
+          "fair_price": 6770.1,
+          "vs_price_pct": 116.8
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 4320.4,
+          "vs_price_pct": 38.4
+        },
+        "end_pe_25": {
+          "fair_price": 6973.9,
+          "vs_price_pct": 123.3
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 5202.5,
+        "vs_price_pct": 66.6
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 0.0
+    },
+    {
+      "name": "Quality Power",
+      "country": "India",
+      "price": 1694.6,
+      "base_eps": 46.3,
+      "base_year": "FY28",
+      "actual_pe_on_base": 36.6,
+      "sourced_growth": 0.7,
+      "growth_source": "SBICAP FY27 to FY28 EPS; capped",
+      "growth_used": 0.25,
+      "roe_used": 0.3,
+      "roe_source": "screener ROCE 32%, capped at 30%",
+      "years_to_base": 1.25,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 28.8,
+          "fair_price": 1164.2,
+          "vs_price_pct": -31.3
+        },
+        "5_years": {
+          "fair_pe_on_base": 36.6,
+          "fair_price": 1479.2,
+          "vs_price_pct": -12.7
+        },
+        "7_years": {
+          "fair_pe_on_base": 46.4,
+          "fair_price": 1875.1,
+          "vs_price_pct": 10.7
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 1121.5,
+          "vs_price_pct": -33.8
+        },
+        "end_pe_25": {
+          "fair_price": 1837.0,
+          "vs_price_pct": 8.4
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 1361.8,
+        "vs_price_pct": -19.6
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 6.1
+    },
+    {
+      "name": "Aeroflex",
+      "country": "India",
+      "price": 531.1,
+      "base_eps": 15.3,
+      "base_year": "FY29",
+      "actual_pe_on_base": 34.7,
+      "sourced_growth": 0.32,
+      "growth_source": "ICICI Direct FY27 to FY29 EPS CAGR (arithmetic)",
+      "growth_used": 0.25,
+      "roe_used": 0.19,
+      "roe_source": "screener ROCE",
+      "years_to_base": 2.25,
+      "cases": {
+        "3_years": {
+          "fair_pe_on_base": 28.2,
+          "fair_price": 337.5,
+          "vs_price_pct": -36.5
+        },
+        "5_years": {
+          "fair_pe_on_base": 35.4,
+          "fair_price": 424.2,
+          "vs_price_pct": -20.1
+        },
+        "7_years": {
+          "fair_pe_on_base": 44.5,
+          "fair_price": 533.1,
+          "vs_price_pct": 0.4
+        }
+      },
+      "sensitivity_end_pe": {
+        "end_pe_15": {
+          "fair_price": 318.1,
+          "vs_price_pct": -40.1
+        },
+        "end_pe_25": {
+          "fair_price": 530.2,
+          "vs_price_pct": -0.2
+        }
+      },
+      "base_at_13pct_required_return": {
+        "fair_price": 385.0,
+        "vs_price_pct": -27.5
+      },
+      "years_of_growth_the_price_needs_at_base_growth": 7.0
+    }
+  ]
+}
