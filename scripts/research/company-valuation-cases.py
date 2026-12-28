@@ -5,6 +5,7 @@ author scenarios. They are not company guidance or calibrated price targets.
 Run: python3 scripts/research/company-valuation-cases.py
 """
 import json
+import math
 from datetime import date
 from pathlib import Path
 
@@ -113,18 +114,18 @@ def calculate():
     aero_eps=[pat/diluted_aero_shares_cr for pat in [113.2,145.4,197.5]]
     cases={
         'GEV':dict(first_eps=26.52,known_eps=[26.52],growth=.20,high_roe=.30,
-                   mature_g=.03,years=4,month=12,day=31),
+                   mature_g=.03,years=5,month=12,day=31),
         'VRT':dict(first_eps=9.93,known_eps=[9.93],growth=.25,high_roe=.40,
-                   mature_g=.03,years=4,month=12,day=31),
+                   mature_g=.03,years=5,month=12,day=31),
         'VST':dict(first_eps=9.83,known_eps=[9.83],growth=.12,high_roe=.20,
                    mature_g=.03,years=4,month=12,day=31),
         'SHILCTECH':dict(first_eps=131,known_eps=[131,202],growth=.20,high_roe=.30,
-                   mature_g=.06,years=3,month=3,day=31,
+                   mature_g=.06,years=6,month=3,day=31,
                    cash_overrides={1:201/1.14}),
         'QPOWER':dict(first_eps=27.3,known_eps=[27.3,46.3],growth=.25,high_roe=.30,
-                   mature_g=.06,years=3,month=3,day=31),
+                   mature_g=.06,years=6,month=3,day=31),
         'AEROFLEX':dict(first_eps=aero_eps[0],known_eps=aero_eps,growth=.20,high_roe=.30,
-                   mature_g=.06,years=4,month=3,day=31,
+                   mature_g=.06,years=6,month=3,day=31,
                    cash_overrides={1:-57.5/diluted_aero_shares_cr,
                                    2:73.2/diluted_aero_shares_cr},
                    extra_equity_value=200.53/diluted_aero_shares_cr),
@@ -139,11 +140,12 @@ def calculate():
                 v['current_pe_same_forward_eps']=prices[symbol]/p['first_eps']
                 variants.append(v)
         extensions=[]
-        for n in [3,5,8,10]:
+        for remaining_full_years in [3,5,7,10]:
+            n=remaining_full_years+(1 if p['month']==3 else 0)
             if n<len(p['known_eps']):continue
             q={**p,'years':n}
-            v=equity_case(**q,mature_roe=.30,required_return=.115)
-            extensions.append(dict(forecast_years=n,
+            v=equity_case(**q,mature_roe=.25,required_return=.115)
+            extensions.append(dict(forecast_years=n,full_future_years=remaining_full_years,
                                    remaining_years=v['rows'][-1]['time_years'],
                                    pe=v['fair_pe_on_first_forward_eps']))
         result[symbol]=dict(price=prices[symbol],inputs=p,variants=variants,
@@ -156,6 +158,7 @@ def calculate():
                 q['first_eps']=p['first_eps']*(1-haircut)
                 q['known_eps']=[e*(1-haircut) for e in p['known_eps']]
                 q['growth']=p['growth']*.5
+                q['years']=max(len(p['known_eps']),p['years']-2)
                 q['cash_overrides']={i:v*(.75 if v>=0 else 1.25)
                                      for i,v in p.get('cash_overrides',{}).items()}
                 terminal_roe,r=.20,.13
@@ -171,6 +174,31 @@ def calculate():
             v['present_value_gap']=v['equity_value_per_share']/prices[symbol]-1
             scenario_cases[scenario]=v
         result[symbol]['scenarios']=scenario_cases
+        result[symbol]['base_hurdle_sensitivities']=[
+            equity_case(**p,mature_roe=.25,required_return=k)
+            for k in [.115,.13]]
+        base=scenario_cases['base']
+        # Ex-distribution continuation value; this is a model path, not a quote forecast.
+        path=[dict(time_years=0,model_price=base['equity_value_per_share'],
+                   eps=p['first_eps'],pe=base['fair_pe_on_first_forward_eps'])]
+        for row in base['rows']:
+            t=row['time_years']; k=base['required_return']
+            future_cash=sum(x['distribution']/(1+k)**(x['time_years']-t)
+                            for x in base['rows'] if x['time_years']>t)
+            value_at_t=future_cash+base['terminal_equity_price']/(1+k)**(base['rows'][-1]['time_years']-t)
+            path.append(dict(time_years=t,year=row['year'],eps=row['eps'],
+                             distribution=row['distribution'],model_price=value_at_t,
+                             pe=value_at_t/row['eps']))
+        result[symbol]['base_case_continuation_path']=path
+        # Solve the minimum integer horizon needed to justify the observed price.
+        implied=None
+        for n in range(max(2,len(p['known_eps'])),61):
+            candidate=equity_case(**{**p,'years':n},mature_roe=.25,required_return=.115)
+            if candidate['equity_value_per_share']>=prices[symbol]:
+                implied=dict(forecast_years=n,remaining_years=candidate['rows'][-1]['time_years'],
+                             equity_value_per_share=candidate['equity_value_per_share'])
+                break
+        result[symbol]['market_implied_duration_integer_test']=implied
     banks={}
     for name,p,pb,pe in [('HDFC',859.8,2.18,16.57),('ICICI',1630,3.00,20.02),
                          ('Axis',1393.3,1.88,14.55),('SBI',1092,1.50,11.15)]:
@@ -195,8 +223,8 @@ def calculate():
     # Separate sector illustrations; the EPS baseline is explicitly identified.
     electronics={}
     for name,eps,growth,r_high,r_terminal,k,n in [
-        ('downside',[62.6*.75,87.4*.75],.10,.20,.16,.13,5),
-        ('base',[62.6,87.4],.20,.25,.20,.13,5),
+        ('downside',[62.6*.75,87.4*.75],.10,.20,.16,.13,4),
+        ('base',[62.6,87.4],.20,.25,.20,.13,6),
         ('longer_growth',[62.6,87.4],.25,.30,.25,.115,8)]:
         v=equity_case(eps[0],eps,growth,r_high,r_terminal,.06,k,n,3,31)
         v['owner_irr_full_distribution_assumption']=owner_irr(v,5343.4)
@@ -216,6 +244,9 @@ def calculate():
         shilchar_fy28_fcf_to_pat=201/231,
         qpower_fy28_eps_growth=46.3/27.3-1,
         qpower_share_dilution=81351531/77444100-1,
+        shilchar_capacity_equivalent_years_at_20pct_volume_growth=math.log(14000/7500)/math.log(1.2),
+        shilchar_fy32_sales_if_eps_growth_is_all_volume_and_margin_constant_cr=1084*1.2**4,
+        aero_skid_capacity_equivalent_years_at_20pct_volume_growth=math.log(40000/15000)/math.log(1.2),
         aeroflex_h1_pat_before_and_after_depreciation_change_cr=[55.35,55.35-8.2348],
         aeroflex_diluted_shares_cr=diluted_aero_shares_cr,
         aeroflex_fy29_eps_old_and_diluted=[15.3,aero_eps[2]],
@@ -237,6 +268,9 @@ def calculate():
         tieramet_15pct_price_stress_ebitda_cr=[1034.6301*.85*m for m in [.045,.05]],
     )
     return dict(as_of=str(AS_OF),model_status='conditional author scenarios, not company targets',
+                model_revision='2026-12-28; longer provisional growth base; forecast coverage is not maturity',
+                valuation_method='two-stage equity DCF: discounted distributable cash plus discounted justified mature equity value',
+                horizon_policy='Forecast visibility is distinct from economic maturity. India power names use FY27-FY32, about 5.3 years remaining; longer durations are scenarios.',
                 scenario_inputs_are_not_guidance=True,company_cases=result,
                 bank_price_requirements=banks,icici_forecast_and_sensitivities=icici,
                 icici_clean_surplus_scenarios=bank_scenarios,
