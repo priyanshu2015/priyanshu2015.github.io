@@ -267,10 +267,10 @@ def calculate():
         tieramet_15pct_revenue_stress_cr=1034.6301*.85,
         tieramet_15pct_price_stress_ebitda_cr=[1034.6301*.85*m for m in [.045,.05]],
     )
-    return dict(as_of=str(AS_OF),model_status='conditional author scenarios, not company targets',
+    return dict(as_of=str(AS_OF),model_status='Power/grid EPS cases superseded as company valuation conclusions; retained as illustrative audit trail',
                 model_revision='2026-12-28; longer provisional growth base; forecast coverage is not maturity',
                 valuation_method='two-stage equity DCF: discounted distributable cash plus discounted justified mature equity value',
-                horizon_policy='Forecast visibility is distinct from economic maturity. India power names use FY27-FY32, about 5.3 years remaining; longer durations are scenarios.',
+                horizon_policy='Earlier fixed-horizon power/grid screens are superseded. Use the article evidence judgement and Shilchar operating DCF; do not infer a validated group fair P/E from these illustrations.',
                 scenario_inputs_are_not_guidance=True,company_cases=result,
                 bank_price_requirements=banks,icici_forecast_and_sensitivities=icici,
                 icici_clean_surplus_scenarios=bank_scenarios,

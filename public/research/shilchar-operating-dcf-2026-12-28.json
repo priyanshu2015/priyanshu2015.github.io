@@ -1,0 +1,457 @@
+{
+  "model_status": "working operating DCF; conditional, not a company target",
+  "valuation_date": "2026-12-24",
+  "revision": "2026-12-28",
+  "method": "FCFF",
+  "high_growth_phase": "announced capacity ramp through FY29; no unannounced second factory cycle",
+  "discount_rate_preference": 0.115,
+  "tax_assumption": 0.25,
+  "operating_margin_assumption": 0.235,
+  "terminal_growth_assumption": 0.06,
+  "terminal_after_tax_roic_assumption": 0.25,
+  "rows": [
+    {
+      "year": 2028,
+      "revenue_cr": 1000,
+      "ebitda_margin": 0.235,
+      "ebitda_cr": 235.0,
+      "depreciation_cr": 9,
+      "ebit_cr": 226.0,
+      "nopat_cr": 169.5,
+      "ending_nwc_cr": 214.0221402214022,
+      "change_in_nwc_cr": -3.9778597785978036,
+      "capex_cr": 25,
+      "fcff_cr": 157.4778597785978,
+      "time_years": 1.267624914442163,
+      "pv_fcff_cr": 137.1806019150049
+    },
+    {
+      "year": 2029,
+      "revenue_cr": 1375,
+      "ebitda_margin": 0.235,
+      "ebitda_cr": 323.125,
+      "depreciation_cr": 9,
+      "ebit_cr": 314.125,
+      "nopat_cr": 235.59375,
+      "ending_nwc_cr": 294.28044280442805,
+      "change_in_nwc_cr": 80.25830258302585,
+      "capex_cr": 25,
+      "fcff_cr": 139.33544741697415,
+      "time_years": 2.2669404517453797,
+      "pv_fcff_cr": 108.86601029806828
+    }
+  ],
+  "next_year_terminal_nopat_cr": 249.729375,
+  "next_year_terminal_fcff_cr": 189.79432500000001,
+  "terminal_value_cr": 3450.8059090909087,
+  "pv_terminal_cr": 2696.194533408877,
+  "operating_value_cr": 2942.24114562195,
+  "forward_liquid_assets_cr": 231,
+  "forward_liquid_asset_date": "2027-03-31",
+  "pv_liquid_assets_cr": 224.41770729714634,
+  "equity_value_cr": 3166.6588529190967,
+  "rounded_shares_cr": 1.14,
+  "conditional_equity_value_per_share": 2777.7709236132428,
+  "fair_pe_on_separately_sourced_fy27_eps_131": 21.204358195520935,
+  "current_price": 3122.7,
+  "current_pe_same_fy27_eps": 23.837404580152672,
+  "terminal_fraction_of_operating_value": 0.9163744234291638,
+  "fy28_margin_only_eps_sensitivity": [
+    {
+      "ebitda_margin": 0.23,
+      "eps_on_1084cr_sales": 179.15789473684217,
+      "market_pe_on_that_eps": 17.429876615746174
+    },
+    {
+      "ebitda_margin": 0.235,
+      "eps_on_1084cr_sales": 182.72368421052633,
+      "market_pe_on_that_eps": 17.089738604450204
+    },
+    {
+      "ebitda_margin": 0.24,
+      "eps_on_1084cr_sales": 186.28947368421052,
+      "market_pe_on_that_eps": 16.76262183924283
+    }
+  ],
+  "limitations": [
+    "FY28 sales 1000cr and FY29 midpoint 1375cr are ambitions, not binding orders.",
+    "23.5% is midpoint of tentative commentary, not an established through-cycle margin.",
+    "FY29 D&A and capex held at broker FY28 levels are author continuation assumptions.",
+    "Working-capital ratio assumes unchanged definitions and mix; LC financing can affect cash timing.",
+    "Cash bridge uses a March 2027 broker forecast, not observed valuation-date cash.",
+    "Other income excluded from operating NOPAT; liquid investments added separately.",
+    "Operating customer-finance income inside other income has not been separately valued.",
+    "Rounded shares; post-expansion ROIC and capital requirements remain unverified.",
+    "No automatic additional revenue or margin from announced trade agreements."
+  ],
+  "sources": [
+    "https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf",
+    "https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf"
+  ],
+  "sensitivities": [
+    {
+      "model_status": "working operating DCF; conditional, not a company target",
+      "valuation_date": "2026-12-24",
+      "revision": "2026-12-28",
+      "method": "FCFF",
+      "high_growth_phase": "announced capacity ramp through FY29; no unannounced second factory cycle",
+      "discount_rate_preference": 0.115,
+      "tax_assumption": 0.25,
+      "operating_margin_assumption": 0.235,
+      "terminal_growth_assumption": 0.06,
+      "terminal_after_tax_roic_assumption": 0.2,
+      "rows": [
+        {
+          "year": 2028,
+          "revenue_cr": 1000,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 235.0,
+          "depreciation_cr": 9,
+          "ebit_cr": 226.0,
+          "nopat_cr": 169.5,
+          "ending_nwc_cr": 214.0221402214022,
+          "change_in_nwc_cr": -3.9778597785978036,
+          "capex_cr": 25,
+          "fcff_cr": 157.4778597785978,
+          "time_years": 1.267624914442163,
+          "pv_fcff_cr": 137.1806019150049
+        },
+        {
+          "year": 2029,
+          "revenue_cr": 1375,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 323.125,
+          "depreciation_cr": 9,
+          "ebit_cr": 314.125,
+          "nopat_cr": 235.59375,
+          "ending_nwc_cr": 294.28044280442805,
+          "change_in_nwc_cr": 80.25830258302585,
+          "capex_cr": 25,
+          "fcff_cr": 139.33544741697415,
+          "time_years": 2.2669404517453797,
+          "pv_fcff_cr": 108.86601029806828
+        }
+      ],
+      "next_year_terminal_nopat_cr": 249.729375,
+      "next_year_terminal_fcff_cr": 174.8105625,
+      "terminal_value_cr": 3178.3738636363632,
+      "pv_terminal_cr": 2483.3370702450184,
+      "operating_value_cr": 2729.3836824580917,
+      "forward_liquid_assets_cr": 231,
+      "forward_liquid_asset_date": "2027-03-31",
+      "pv_liquid_assets_cr": 224.41770729714634,
+      "equity_value_cr": 2953.8013897552382,
+      "rounded_shares_cr": 1.14,
+      "conditional_equity_value_per_share": 2591.05385066249,
+      "fair_pe_on_separately_sourced_fy27_eps_131": 19.779037027957937,
+      "current_price": 3122.7,
+      "current_pe_same_fy27_eps": 23.837404580152672,
+      "terminal_fraction_of_operating_value": 0.9098526844010869,
+      "fy28_margin_only_eps_sensitivity": [
+        {
+          "ebitda_margin": 0.23,
+          "eps_on_1084cr_sales": 179.15789473684217,
+          "market_pe_on_that_eps": 17.429876615746174
+        },
+        {
+          "ebitda_margin": 0.235,
+          "eps_on_1084cr_sales": 182.72368421052633,
+          "market_pe_on_that_eps": 17.089738604450204
+        },
+        {
+          "ebitda_margin": 0.24,
+          "eps_on_1084cr_sales": 186.28947368421052,
+          "market_pe_on_that_eps": 16.76262183924283
+        }
+      ],
+      "limitations": [
+        "FY28 sales 1000cr and FY29 midpoint 1375cr are ambitions, not binding orders.",
+        "23.5% is midpoint of tentative commentary, not an established through-cycle margin.",
+        "FY29 D&A and capex held at broker FY28 levels are author continuation assumptions.",
+        "Working-capital ratio assumes unchanged definitions and mix; LC financing can affect cash timing.",
+        "Cash bridge uses a March 2027 broker forecast, not observed valuation-date cash.",
+        "Other income excluded from operating NOPAT; liquid investments added separately.",
+        "Operating customer-finance income inside other income has not been separately valued.",
+        "Rounded shares; post-expansion ROIC and capital requirements remain unverified.",
+        "No automatic additional revenue or margin from announced trade agreements."
+      ],
+      "sources": [
+        "https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf",
+        "https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf"
+      ]
+    },
+    {
+      "model_status": "working operating DCF; conditional, not a company target",
+      "valuation_date": "2026-12-24",
+      "revision": "2026-12-28",
+      "method": "FCFF",
+      "high_growth_phase": "announced capacity ramp through FY29; no unannounced second factory cycle",
+      "discount_rate_preference": 0.115,
+      "tax_assumption": 0.25,
+      "operating_margin_assumption": 0.235,
+      "terminal_growth_assumption": 0.06,
+      "terminal_after_tax_roic_assumption": 0.3,
+      "rows": [
+        {
+          "year": 2028,
+          "revenue_cr": 1000,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 235.0,
+          "depreciation_cr": 9,
+          "ebit_cr": 226.0,
+          "nopat_cr": 169.5,
+          "ending_nwc_cr": 214.0221402214022,
+          "change_in_nwc_cr": -3.9778597785978036,
+          "capex_cr": 25,
+          "fcff_cr": 157.4778597785978,
+          "time_years": 1.267624914442163,
+          "pv_fcff_cr": 137.1806019150049
+        },
+        {
+          "year": 2029,
+          "revenue_cr": 1375,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 323.125,
+          "depreciation_cr": 9,
+          "ebit_cr": 314.125,
+          "nopat_cr": 235.59375,
+          "ending_nwc_cr": 294.28044280442805,
+          "change_in_nwc_cr": 80.25830258302585,
+          "capex_cr": 25,
+          "fcff_cr": 139.33544741697415,
+          "time_years": 2.2669404517453797,
+          "pv_fcff_cr": 108.86601029806828
+        }
+      ],
+      "next_year_terminal_nopat_cr": 249.729375,
+      "next_year_terminal_fcff_cr": 199.7835,
+      "terminal_value_cr": 3632.4272727272723,
+      "pv_terminal_cr": 2838.0995088514496,
+      "operating_value_cr": 3084.146121064523,
+      "forward_liquid_assets_cr": 231,
+      "forward_liquid_asset_date": "2027-03-31",
+      "pv_liquid_assets_cr": 224.41770729714634,
+      "equity_value_cr": 3308.5638283616695,
+      "rounded_shares_cr": 1.14,
+      "conditional_equity_value_per_share": 2902.2489722470787,
+      "fair_pe_on_separately_sourced_fy27_eps_131": 22.154572307229607,
+      "current_price": 3122.7,
+      "current_pe_same_fy27_eps": 23.837404580152672,
+      "terminal_fraction_of_operating_value": 0.9202221287335932,
+      "fy28_margin_only_eps_sensitivity": [
+        {
+          "ebitda_margin": 0.23,
+          "eps_on_1084cr_sales": 179.15789473684217,
+          "market_pe_on_that_eps": 17.429876615746174
+        },
+        {
+          "ebitda_margin": 0.235,
+          "eps_on_1084cr_sales": 182.72368421052633,
+          "market_pe_on_that_eps": 17.089738604450204
+        },
+        {
+          "ebitda_margin": 0.24,
+          "eps_on_1084cr_sales": 186.28947368421052,
+          "market_pe_on_that_eps": 16.76262183924283
+        }
+      ],
+      "limitations": [
+        "FY28 sales 1000cr and FY29 midpoint 1375cr are ambitions, not binding orders.",
+        "23.5% is midpoint of tentative commentary, not an established through-cycle margin.",
+        "FY29 D&A and capex held at broker FY28 levels are author continuation assumptions.",
+        "Working-capital ratio assumes unchanged definitions and mix; LC financing can affect cash timing.",
+        "Cash bridge uses a March 2027 broker forecast, not observed valuation-date cash.",
+        "Other income excluded from operating NOPAT; liquid investments added separately.",
+        "Operating customer-finance income inside other income has not been separately valued.",
+        "Rounded shares; post-expansion ROIC and capital requirements remain unverified.",
+        "No automatic additional revenue or margin from announced trade agreements."
+      ],
+      "sources": [
+        "https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf",
+        "https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf"
+      ]
+    },
+    {
+      "model_status": "working operating DCF; conditional, not a company target",
+      "valuation_date": "2026-12-24",
+      "revision": "2026-12-28",
+      "method": "FCFF",
+      "high_growth_phase": "announced capacity ramp through FY29; no unannounced second factory cycle",
+      "discount_rate_preference": 0.13,
+      "tax_assumption": 0.25,
+      "operating_margin_assumption": 0.235,
+      "terminal_growth_assumption": 0.06,
+      "terminal_after_tax_roic_assumption": 0.25,
+      "rows": [
+        {
+          "year": 2028,
+          "revenue_cr": 1000,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 235.0,
+          "depreciation_cr": 9,
+          "ebit_cr": 226.0,
+          "nopat_cr": 169.5,
+          "ending_nwc_cr": 214.0221402214022,
+          "change_in_nwc_cr": -3.9778597785978036,
+          "capex_cr": 25,
+          "fcff_cr": 157.4778597785978,
+          "time_years": 1.267624914442163,
+          "pv_fcff_cr": 134.87639404100025
+        },
+        {
+          "year": 2029,
+          "revenue_cr": 1375,
+          "ebitda_margin": 0.235,
+          "ebitda_cr": 323.125,
+          "depreciation_cr": 9,
+          "ebit_cr": 314.125,
+          "nopat_cr": 235.59375,
+          "ending_nwc_cr": 294.28044280442805,
+          "change_in_nwc_cr": 80.25830258302585,
+          "capex_cr": 25,
+          "fcff_cr": 139.33544741697415,
+          "time_years": 2.2669404517453797,
+          "pv_fcff_cr": 105.6175151891007
+        }
+      ],
+      "next_year_terminal_nopat_cr": 249.729375,
+      "next_year_terminal_fcff_cr": 189.79432500000001,
+      "terminal_value_cr": 2711.3475,
+      "pv_terminal_cr": 2055.22565199941,
+      "operating_value_cr": 2295.719561229511,
+      "forward_liquid_assets_cr": 231,
+      "forward_liquid_asset_date": "2027-03-31",
+      "pv_liquid_assets_cr": 223.62268446975713,
+      "equity_value_cr": 2519.342245699268,
+      "rounded_shares_cr": 1.14,
+      "conditional_equity_value_per_share": 2209.9493383326912,
+      "fair_pe_on_separately_sourced_fy27_eps_131": 16.869842277348788,
+      "current_price": 3122.7,
+      "current_pe_same_fy27_eps": 23.837404580152672,
+      "terminal_fraction_of_operating_value": 0.8952424706869246,
+      "fy28_margin_only_eps_sensitivity": [
+        {
+          "ebitda_margin": 0.23,
+          "eps_on_1084cr_sales": 179.15789473684217,
+          "market_pe_on_that_eps": 17.429876615746174
+        },
+        {
+          "ebitda_margin": 0.235,
+          "eps_on_1084cr_sales": 182.72368421052633,
+          "market_pe_on_that_eps": 17.089738604450204
+        },
+        {
+          "ebitda_margin": 0.24,
+          "eps_on_1084cr_sales": 186.28947368421052,
+          "market_pe_on_that_eps": 16.76262183924283
+        }
+      ],
+      "limitations": [
+        "FY28 sales 1000cr and FY29 midpoint 1375cr are ambitions, not binding orders.",
+        "23.5% is midpoint of tentative commentary, not an established through-cycle margin.",
+        "FY29 D&A and capex held at broker FY28 levels are author continuation assumptions.",
+        "Working-capital ratio assumes unchanged definitions and mix; LC financing can affect cash timing.",
+        "Cash bridge uses a March 2027 broker forecast, not observed valuation-date cash.",
+        "Other income excluded from operating NOPAT; liquid investments added separately.",
+        "Operating customer-finance income inside other income has not been separately valued.",
+        "Rounded shares; post-expansion ROIC and capital requirements remain unverified.",
+        "No automatic additional revenue or margin from announced trade agreements."
+      ],
+      "sources": [
+        "https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf",
+        "https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf"
+      ]
+    }
+  ],
+  "weaker_margin_stress": {
+    "model_status": "working operating DCF; conditional, not a company target",
+    "valuation_date": "2026-12-24",
+    "revision": "2026-12-28",
+    "method": "FCFF",
+    "high_growth_phase": "announced capacity ramp through FY29; no unannounced second factory cycle",
+    "discount_rate_preference": 0.115,
+    "tax_assumption": 0.25,
+    "operating_margin_assumption": 0.208,
+    "terminal_growth_assumption": 0.06,
+    "terminal_after_tax_roic_assumption": 0.25,
+    "rows": [
+      {
+        "year": 2028,
+        "revenue_cr": 1000,
+        "ebitda_margin": 0.208,
+        "ebitda_cr": 208.0,
+        "depreciation_cr": 9,
+        "ebit_cr": 199.0,
+        "nopat_cr": 149.25,
+        "ending_nwc_cr": 214.0221402214022,
+        "change_in_nwc_cr": -3.9778597785978036,
+        "capex_cr": 25,
+        "fcff_cr": 137.2278597785978,
+        "time_years": 1.267624914442163,
+        "pv_fcff_cr": 119.54061625172257
+      },
+      {
+        "year": 2029,
+        "revenue_cr": 1375,
+        "ebitda_margin": 0.208,
+        "ebitda_cr": 286.0,
+        "depreciation_cr": 9,
+        "ebit_cr": 277.0,
+        "nopat_cr": 207.75,
+        "ending_nwc_cr": 294.28044280442805,
+        "change_in_nwc_cr": 80.25830258302585,
+        "capex_cr": 25,
+        "fcff_cr": 111.49169741697415,
+        "time_years": 2.2669404517453797,
+        "pv_fcff_cr": 87.11104391707565
+      }
+    ],
+    "next_year_terminal_nopat_cr": 220.215,
+    "next_year_terminal_fcff_cr": 167.3634,
+    "terminal_value_cr": 3042.970909090909,
+    "pv_terminal_cr": 2377.543607653829,
+    "operating_value_cr": 2584.195267822627,
+    "forward_liquid_assets_cr": 231,
+    "forward_liquid_asset_date": "2027-03-31",
+    "pv_liquid_assets_cr": 224.41770729714634,
+    "equity_value_cr": 2808.6129751197736,
+    "rounded_shares_cr": 1.14,
+    "conditional_equity_value_per_share": 2463.695592210328,
+    "fair_pe_on_separately_sourced_fy27_eps_131": 18.80683658175823,
+    "current_price": 3122.7,
+    "current_pe_same_fy27_eps": 23.837404580152672,
+    "terminal_fraction_of_operating_value": 0.920032490291294,
+    "fy28_margin_only_eps_sensitivity": [
+      {
+        "ebitda_margin": 0.23,
+        "eps_on_1084cr_sales": 179.15789473684217,
+        "market_pe_on_that_eps": 17.429876615746174
+      },
+      {
+        "ebitda_margin": 0.235,
+        "eps_on_1084cr_sales": 182.72368421052633,
+        "market_pe_on_that_eps": 17.089738604450204
+      },
+      {
+        "ebitda_margin": 0.24,
+        "eps_on_1084cr_sales": 186.28947368421052,
+        "market_pe_on_that_eps": 16.76262183924283
+      }
+    ],
+    "limitations": [
+      "FY28 sales 1000cr and FY29 midpoint 1375cr are ambitions, not binding orders.",
+      "23.5% is midpoint of tentative commentary, not an established through-cycle margin.",
+      "FY29 D&A and capex held at broker FY28 levels are author continuation assumptions.",
+      "Working-capital ratio assumes unchanged definitions and mix; LC financing can affect cash timing.",
+      "Cash bridge uses a March 2027 broker forecast, not observed valuation-date cash.",
+      "Other income excluded from operating NOPAT; liquid investments added separately.",
+      "Operating customer-finance income inside other income has not been separately valued.",
+      "Rounded shares; post-expansion ROIC and capital requirements remain unverified.",
+      "No automatic additional revenue or margin from announced trade agreements."
+    ],
+    "sources": [
+      "https://shilchar.com/upload/power_investor_relations/sparkie-shilchartech-oct29-2026.pdf",
+      "https://www.sparkcapital.in/uploads/shilchar-technologies-ltd-q2fy27-result-update.pdf"
+    ]
+  }
+}

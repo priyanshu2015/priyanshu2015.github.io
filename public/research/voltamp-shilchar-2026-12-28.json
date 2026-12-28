@@ -1,0 +1,76 @@
+{
+  "start_date": "2025-12-31",
+  "end_date": "2026-12-24",
+  "exchange": "NSE",
+  "return_basis": "price only, excludes dividends",
+  "companies": {
+    "VOLTAMP": {
+      "start_price": 7852,
+      "end_price": 9601,
+      "price_return": 0.22274579724910848,
+      "vendor_trailing_pe_start": 24.17,
+      "vendor_trailing_pe_end": 30.05,
+      "multiple_change": 0.2432767894083574,
+      "algebraically_implied_eps_change": -0.016513613327422516,
+      "q2": {
+        "revenue_cr": 684.1919,
+        "prior_revenue_cr": 482.5625,
+        "revenue_growth": 0.4178306436990027,
+        "pat_cr": 85.0828,
+        "prior_pat_cr": 78.8502,
+        "pat_growth": 0.07904355347228043,
+        "ebitda_ex_other_income_cr": 105.78630000000001,
+        "prior_ebitda_ex_other_income_cr": 93.56280000000001,
+        "ebitda_growth": 0.13064487167977012,
+        "ebitda_margin": 0.15461495524866636,
+        "prior_ebitda_margin": 0.19388742390882013
+      },
+      "h1": {
+        "revenue_growth": 0.355174569205261,
+        "pat_growth": 0.11304743085499291
+      }
+    },
+    "SHILCTECH": {
+      "start_price": 3827,
+      "end_price": 3122.7,
+      "price_return": -0.18403449176900977,
+      "vendor_trailing_pe_start": 24.66,
+      "vendor_trailing_pe_end": 28.68,
+      "multiple_change": 0.16301703163017023,
+      "algebraically_implied_eps_change": -0.2984062261863243,
+      "q2": {
+        "revenue_cr": 192.61,
+        "prior_revenue_cr": 171.28,
+        "revenue_growth": 0.1245329285380663,
+        "pat_cr": 32.98,
+        "prior_pat_cr": 45.94,
+        "pat_growth": -0.282107096212451,
+        "ebitda_ex_other_income_cr": 40.06,
+        "prior_ebitda_ex_other_income_cr": 53.6,
+        "ebitda_growth": -0.2526119402985074,
+        "ebitda_margin": 0.20798504750532162,
+        "prior_ebitda_margin": 0.31293787949556284
+      },
+      "h1": {
+        "revenue_growth": -0.008514377480834945,
+        "pat_growth": -0.3841930687407069
+      }
+    }
+  },
+  "notes": [
+    "EPS change is algebra implied by dated prices and vendor historical P/Es, not a separately verified reported EPS series.",
+    "Vendor per-share fields and definitions require reconciliation; use approximate decomposition, not spurious exact attribution.",
+    "A December order cannot explain the entire calendar-year return.",
+    "Operating divergence and rerating are evidence, not proof of the cause of every price change."
+  ],
+  "sources": [
+    "https://www.equitypandit.com/historical-data/voltamp",
+    "https://www.equitypandit.com/historical-data/531201",
+    "https://www.marketscreener.com/quote/stock/VOLTAMP-TRANSFORMERS-LIMI-9059651/quotes/",
+    "https://finance.yahoo.com/quote/VOLTAMP.NS/key-statistics/",
+    "https://finance.yahoo.com/quote/SHILCTECH.NS/key-statistics/",
+    "https://nsearchives.nseindia.com/corporate/VOLTAMP_29102026162453_BM_30092026.pdf",
+    "https://files.tijorifinance.com/insight/india/3582/Investor%20Presentation/IP-Oct26.pdf",
+    "https://economictimes.indiatimes.com/shilchar-technologies-ltd/halfyearly/companyid-7137.cms"
+  ]
+}
