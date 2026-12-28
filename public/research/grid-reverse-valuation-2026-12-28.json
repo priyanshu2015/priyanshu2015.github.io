@@ -1,0 +1,203 @@
+{
+  "as_of": "2026-12-24 closing prices",
+  "required_return": 0.115,
+  "years": 5,
+  "note": "Arithmetic on dated estimates. Indian base years sit later than the US 2027 base, which flatters the Indian P/E on base.",
+  "rows": [
+    {
+      "name": "GE Vernova",
+      "country": "US",
+      "price": 813.74,
+      "base_eps": 26.52,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 30.7,
+      "needed_growth_pct": {
+        "end_pe_15x": 28.7,
+        "end_pe_20x": 21.5,
+        "end_pe_25x": 16.2
+      },
+      "needed_growth_pct_r13_end20": 23.1
+    },
+    {
+      "name": "Vertiv",
+      "country": "US",
+      "price": 185.55,
+      "base_eps": 9.93,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 18.7,
+      "needed_growth_pct": {
+        "end_pe_15x": 16.5,
+        "end_pe_20x": 10.0,
+        "end_pe_25x": 5.2
+      },
+      "needed_growth_pct_r13_end20": 11.5
+    },
+    {
+      "name": "Eaton",
+      "country": "US",
+      "price": 335.28,
+      "base_eps": 16.36,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 20.5,
+      "needed_growth_pct": {
+        "end_pe_15x": 18.7,
+        "end_pe_20x": 12.0,
+        "end_pe_25x": 7.2
+      },
+      "needed_growth_pct_r13_end20": 13.6
+    },
+    {
+      "name": "Quanta Services",
+      "country": "US",
+      "price": 667.85,
+      "base_eps": 21.73,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 30.7,
+      "needed_growth_pct": {
+        "end_pe_15x": 28.7,
+        "end_pe_20x": 21.5,
+        "end_pe_25x": 16.2
+      },
+      "needed_growth_pct_r13_end20": 23.1
+    },
+    {
+      "name": "Hubbell",
+      "country": "US",
+      "price": 444.82,
+      "base_eps": 23.06,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 19.3,
+      "needed_growth_pct": {
+        "end_pe_15x": 17.3,
+        "end_pe_20x": 10.7,
+        "end_pe_25x": 5.9
+      },
+      "needed_growth_pct_r13_end20": 12.2
+    },
+    {
+      "name": "Vistra",
+      "country": "US",
+      "price": 148.74,
+      "base_eps": 9.83,
+      "base_year": "CY2027",
+      "eps_source": "S&P consensus on stockanalysis.com",
+      "pe_on_base": 15.1,
+      "needed_growth_pct": {
+        "end_pe_15x": 11.7,
+        "end_pe_20x": 5.4,
+        "end_pe_25x": 0.8
+      },
+      "needed_growth_pct_r13_end20": 6.9
+    },
+    {
+      "name": "Hitachi Energy India",
+      "country": "India",
+      "price": 30700,
+      "base_eps": 597,
+      "base_year": "Dec 2028",
+      "eps_source": "Motilal Oswal target 35,800 / 60x (implied)",
+      "pe_on_base": 51.4,
+      "needed_growth_pct": {
+        "end_pe_15x": 42.7,
+        "end_pe_20x": 34.7,
+        "end_pe_25x": 28.8
+      },
+      "needed_growth_pct_r13_end20": 36.5
+    },
+    {
+      "name": "GE Vernova T&D India",
+      "country": "India",
+      "price": 4048,
+      "base_eps": 88,
+      "base_year": "Dec 2028",
+      "eps_source": "Motilal Oswal target 5,100 mixed DCF and 58x (implied, rough)",
+      "pe_on_base": 46.0,
+      "needed_growth_pct": {
+        "end_pe_15x": 39.5,
+        "end_pe_20x": 31.7,
+        "end_pe_25x": 26.0
+      },
+      "needed_growth_pct_r13_end20": 33.5
+    },
+    {
+      "name": "Siemens Energy India",
+      "country": "India",
+      "price": 3320.2,
+      "base_eps": 65.7,
+      "base_year": "FY28",
+      "eps_source": "PL Capital target 4,600 / 70x (implied)",
+      "pe_on_base": 50.5,
+      "needed_growth_pct": {
+        "end_pe_15x": 42.2,
+        "end_pe_20x": 34.2,
+        "end_pe_25x": 28.4
+      },
+      "needed_growth_pct_r13_end20": 36.0
+    },
+    {
+      "name": "Voltamp",
+      "country": "India",
+      "price": 9601,
+      "base_eps": 456,
+      "base_year": "Sep 2028",
+      "eps_source": "PL Capital target 11,858 / 26x (implied)",
+      "pe_on_base": 21.1,
+      "needed_growth_pct": {
+        "end_pe_15x": 19.3,
+        "end_pe_20x": 12.7,
+        "end_pe_25x": 7.7
+      },
+      "needed_growth_pct_r13_end20": 14.2
+    },
+    {
+      "name": "Shilchar",
+      "country": "India",
+      "price": 3122.7,
+      "base_eps": 202,
+      "base_year": "FY28",
+      "eps_source": "Spark Capital estimate",
+      "pe_on_base": 15.5,
+      "needed_growth_pct": {
+        "end_pe_15x": 12.2,
+        "end_pe_20x": 5.9,
+        "end_pe_25x": 1.3
+      },
+      "needed_growth_pct_r13_end20": 7.3
+    },
+    {
+      "name": "Quality Power",
+      "country": "India",
+      "price": 1694.6,
+      "base_eps": 46.3,
+      "base_year": "FY28",
+      "eps_source": "SBI Securities estimate",
+      "pe_on_base": 36.6,
+      "needed_growth_pct": {
+        "end_pe_15x": 33.3,
+        "end_pe_20x": 25.8,
+        "end_pe_25x": 20.3
+      },
+      "needed_growth_pct_r13_end20": 27.5
+    },
+    {
+      "name": "Aeroflex",
+      "country": "India",
+      "price": 531.1,
+      "base_eps": 11.2,
+      "base_year": "FY28",
+      "eps_source": "ICICI Direct estimate (older, pre-financing)",
+      "pe_on_base": 47.4,
+      "needed_growth_pct": {
+        "end_pe_15x": 40.4,
+        "end_pe_20x": 32.5,
+        "end_pe_25x": 26.7
+      },
+      "needed_growth_pct_r13_end20": 34.3
+    }
+  ]
+}
