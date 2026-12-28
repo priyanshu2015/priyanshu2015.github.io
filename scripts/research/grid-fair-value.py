@@ -49,7 +49,7 @@ def needed_later_growth(price, e0, segments, roe, exit_pe):
 
 # name, country, price, starting EPS (label), visible segments [(years, growth, source)], later growth (source), ROE, ROE source, ceiling note
 S = [
- ("Vertiv","US",185.55,7.15,"2026 guide midpoint $7.10-7.20",[(1,9.93/7.15-1,"2027 consensus $9.93")],0.08,"floor: utility capex growth implied by EEI (no sourced data-centre rate beyond 2027)",0.20,"assumption",
+ ("Vertiv","US",185.55,7.15,"2026 guide midpoint $7.10-7.20",[(1,9.93/7.15-1,"2027 consensus $9.93")],0.13,"management long-term organic revenue CAGR of 12-14% (investor event, reaffirmed; midpoint)",0.20,"assumption",
   "Backlog $15bn at end-2025 (about 1 year of sales), orders more than doubled in Q3, 800 VDC revenue in 2027"),
  ("Eaton","US",335.28,13.75,"2026 guide $13.70-13.80",[(1,16.36/13.75-1,"2027 consensus $16.36")],0.08,"utility capex growth implied by EEI ($238.8bn in 2026, $1.4tn over 2026-30)",0.20,"assumption",
   "Utility capex plans run to 2030"),
