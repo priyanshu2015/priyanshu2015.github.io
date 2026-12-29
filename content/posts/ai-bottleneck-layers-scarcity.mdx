@@ -22,7 +22,7 @@ Valuation is tested only for the power and grid stocks, in [the power and grid a
 - **The layers are shared, and the grid is where several of them meet.** A data centre needs a grid connection, which needs transformers and switchgear, which need electrical steel and copper.
 - **The grid is not the deepest bottleneck.** It is a wide layer with many makers, and capacity is being added in India, Korea and the US. The deepest layers are EUV lithography, HBM memory and grain-oriented electrical steel. Each has very few suppliers and no proven substitute.
 - **Scarcity is visible in prices now for five layers:** HBM and DRAM, electrical steel and transformers, HVDC cable, gas turbines (near a peak at the margin) and liquid cooling.
-- **Copper and heavy rare earths are different.** Mines and separation plants take many years, but near-term balances are contested and driven by policy. Their price effect is later and less certain. Data centres use only about 1% to 3% of copper directly. They add indirect demand through the grid, generation and transformers built to serve them, but that is a minority of grid demand, so copper is mainly a grid and electrification story with AI as one contributor.
+- **Copper and heavy rare earths are a different kind of shortage.** New mines and separation plants take many years to build, so supply is slow to grow. But unlike memory or electrical steel, prices have not clearly jumped yet. Forecasters disagree on whether copper is in surplus or deficit next year, and rare earth prices depend mostly on China's export rules. Data centres use only about 1% to 3% of copper directly. Most copper demand comes from buildings, appliances, the grid and vehicles, so AI is one smaller driver.
 - **India's sourced exposure is narrow.** It sits in grid equipment, conductors and cables, and one electrical steel producer. No sourced Indian presence was found in large gas turbines, subsea HVDC cable, HBM, EUV or advanced packaging.
 
 ## The conclusion
@@ -102,6 +102,20 @@ Copper therefore matters indirectly. It sits inside transformers, cables, switch
 
 Electrical steel works the other way. Data centres use almost none directly, and copper is needed in far greater volume. But copper has many producers, while only a handful of mills make high-grade grain-oriented steel, and each takes years to expand. Copper is the larger input by quantity. Electrical steel is the harder one to get, which is why it is scored deeper in the table above.
 
+## What each material is needed for
+
+| Material | Main uses | Link to AI |
+|---|---|---|
+| Copper | Buildings, appliances, grid cables, transformer windings, vehicles, motors | Direct data-centre use is about 1% to 3% of demand. The larger link is the grid built for data centres |
+| Grain-oriented electrical steel | Transformer cores, almost nothing else | Indirect but tight. Every grid connection needs a transformer |
+| Heavy rare earths | Magnets in motors, generators, wind turbines, EVs and defence systems | Small direct link. Cooling fans and some drives use magnets. Supply is set by China's export rules |
+| Cobalt | EV and storage batteries (about three quarters of demand), superalloys for gas turbines and aerospace | Small. Data-centre backup batteries use well under 1,000 tonnes a year ([Cobalt Institute](https://www.cobaltinstitute.org/wp-content/uploads/2025/05/Cobalt-Market-Report-2024.pdf)). Turbines are the stronger link |
+| Nickel | EV batteries, stainless steel, superalloys | Weak. Sources tie nickel growth to EVs, not data centres |
+| HBM memory | AI accelerator chips | Direct. The chip cannot work without it |
+| EUV tools (ASML) | Making the most advanced chips | Direct, one step upstream |
+
+The pattern: the materials closest to the chip (EUV, HBM) are direct AI inputs, while copper, steel, cobalt and nickel serve many industries and reach AI only through the grid and turbines.
+
 ## The layers, one by one
 
 ### EUV lithography: the root of the chip chain
@@ -147,6 +161,19 @@ China mined about 69% of world rare earths in 2025 (a secondary summary of USGS)
 Sourced listed names are MP Materials and Lynas. Years and capex to build heavy separation were not found. India has a ₹7,280 crore scheme for 6,000 tonnes a year of sintered magnets, with about 25 firms at pre-bid and no award yet.
 
 ### Copper
+
+**Where copper is used.** AI is a small slice. The split below is approximate, because sources group the uses differently.
+
+| Use | Share of demand |
+|---|---|
+| Building and construction | About 25% to 26% |
+| Consumer goods, cooling and electronics | About 23% |
+| Infrastructure and grid | About 17% |
+| Transport (vehicles and EVs) | About 13% |
+| Industrial equipment | About 12% |
+| Data centres, direct use | About 1% to 3% |
+
+The shares come from the [International Copper Association](https://internationalcopper.org/wp-content/uploads/2026/10/ICA-LCA-Global-Summary-2026.pdf) and the ICSG World Copper Factbook (read through a secondary blog, so treat them as rough). The ICA summary puts all electrical uses together at about 65%. Data centres also add indirect demand through the grid and transformers built to serve them, but that is a minority of grid demand.
 
 Mines take 14 to 17 years from discovery to output and about $22,000 per tonne of annual capacity (S&P Global). USGS projects capacity growth of 9% over 2026 to 2030. Balance forecasts for 2027 differ: Fastmarkets sees a deficit of about 200,000 tonnes, ING a deficit of about 12,000 tonnes, and ICSG data lean towards a surplus. The LME high was about $14,850 on 17 August, and one unverified source puts December near $12,400. A proposed US refined-copper duty of 15% from 1 January 2027 had not been decided as of September.
 
