@@ -1,0 +1,409 @@
+{
+  "as_of": "2026-12-29",
+  "method": "Justified P/E for electronics and defence electronics stocks. Same two-stage method as the auto components article.\n\nStage 1: broker profit per share to FY28 or FY29, then one growth rate, usually from management guidance.\nCash to shareholders each year = profit x (1 - growth / return on equity). Zero if growth is higher in the broker's years;\nnegative (new money needed) in the years after them.\nStage 2: end P/E from mature peers. Factory services (EMS): world peers. Defence: halfway between world defence and HAL.\nJustified P/E = present value at 11.5% of the yearly cash and end value, divided by FY27 profit. A multiple, not a price.\nRun from the repo root: python3 scripts/research/electronics-valuation.py",
+  "required_return": 0.115,
+  "world_ems": {
+    "Flex": 30.6,
+    "Jabil": 24.2,
+    "Sanmina": 25.0,
+    "Plexus": 25.4
+  },
+  "world_defence": {
+    "L3Harris": 25.5,
+    "Lockheed Martin": 22.0,
+    "General Dynamics": 22.1,
+    "Northrop Grumman": 18.3
+  },
+  "hal_pe": 38.0,
+  "inputs": {
+    "Dixon": {
+      "price": 12120,
+      "eps": [
+        150.4,
+        255.7,
+        377.2
+      ],
+      "growth": 0.25,
+      "years": 5,
+      "fund": true,
+      "roe": 0.252,
+      "end": 25.2
+    },
+    "Kaynes": {
+      "price": 2585,
+      "eps": [
+        45.9,
+        86.8
+      ],
+      "growth": 0.3,
+      "years": 5,
+      "fund": true,
+      "roe": 0.091,
+      "end": 25.2
+    },
+    "Syrma SGS": {
+      "price": 1622,
+      "eps": [
+        23.9,
+        32.2,
+        44.7
+      ],
+      "growth": 0.3,
+      "years": 5,
+      "fund": true,
+      "roe": 0.14,
+      "end": 25.2
+    },
+    "BEL": {
+      "price": 400,
+      "eps": [
+        9.7,
+        11.3,
+        13.2
+      ],
+      "growth": 0.15,
+      "years": 5,
+      "fund": true,
+      "roe": 0.275,
+      "end": 30.025
+    },
+    "Data Patterns": {
+      "price": 5074,
+      "eps": [
+        59.9,
+        80.0
+      ],
+      "growth": 0.225,
+      "years": 5,
+      "fund": true,
+      "roe": 0.159,
+      "end": 30.025
+    },
+    "Centum": {
+      "price": 5145,
+      "eps": [
+        62.6,
+        87.4
+      ],
+      "growth": 0.25,
+      "years": 5,
+      "fund": true,
+      "roe": 0.255,
+      "end": 27.612499999999997
+    }
+  },
+  "rows": [
+    {
+      "name": "Dixon",
+      "price": 12120,
+      "growth_after_estimates": 0.25,
+      "years": 5,
+      "roe": 0.252,
+      "end_pe": 25.2,
+      "pe_fy27": 80.6,
+      "pe_fy28": 47.4,
+      "pe_fy29": 32.1,
+      "justified_pe": 71.7,
+      "years_needed": 7,
+      "growth_needed": 0.311,
+      "justified_pe_growth_plus_5": 79.0,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 255.7,
+          "growth": 0.7,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 377.2,
+          "growth": 0.475,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 471.5,
+          "growth": 0.25,
+          "cash": 3.74,
+          "today": 2.7
+        },
+        {
+          "year": "FY31",
+          "eps": 589.4,
+          "growth": 0.25,
+          "cash": 4.68,
+          "today": 3.03
+        },
+        {
+          "year": "FY32",
+          "eps": 736.7,
+          "growth": 0.25,
+          "cash": 5.85,
+          "today": 3.39
+        }
+      ]
+    },
+    {
+      "name": "Kaynes",
+      "price": 2585,
+      "growth_after_estimates": 0.3,
+      "years": 5,
+      "roe": 0.091,
+      "end_pe": 25.2,
+      "pe_fy27": 56.3,
+      "pe_fy28": 29.8,
+      "pe_fy29": null,
+      "justified_pe": 55.8,
+      "years_needed": 6,
+      "growth_needed": 0.307,
+      "justified_pe_growth_plus_5": 60.0,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 86.8,
+          "growth": 0.891,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 112.8,
+          "growth": 0.3,
+          "cash": -259.16,
+          "today": -208.46
+        },
+        {
+          "year": "FY30",
+          "eps": 146.7,
+          "growth": 0.3,
+          "cash": -336.91,
+          "today": -243.05
+        },
+        {
+          "year": "FY31",
+          "eps": 190.7,
+          "growth": 0.3,
+          "cash": -437.98,
+          "today": -283.37
+        },
+        {
+          "year": "FY32",
+          "eps": 247.9,
+          "growth": 0.3,
+          "cash": -569.37,
+          "today": -330.39
+        }
+      ]
+    },
+    {
+      "name": "Syrma SGS",
+      "price": 1622,
+      "growth_after_estimates": 0.3,
+      "years": 5,
+      "roe": 0.14,
+      "end_pe": 25.2,
+      "pe_fy27": 67.9,
+      "pe_fy28": 50.4,
+      "pe_fy29": 36.3,
+      "justified_pe": 53.0,
+      "years_needed": 8,
+      "growth_needed": 0.47,
+      "justified_pe_growth_plus_5": 57.2,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 32.2,
+          "growth": 0.347,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 44.7,
+          "growth": 0.388,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 58.1,
+          "growth": 0.3,
+          "cash": -66.41,
+          "today": -47.91
+        },
+        {
+          "year": "FY31",
+          "eps": 75.5,
+          "growth": 0.3,
+          "cash": -86.33,
+          "today": -55.86
+        },
+        {
+          "year": "FY32",
+          "eps": 98.2,
+          "growth": 0.3,
+          "cash": -112.24,
+          "today": -65.13
+        }
+      ]
+    },
+    {
+      "name": "BEL",
+      "price": 400,
+      "growth_after_estimates": 0.15,
+      "years": 5,
+      "roe": 0.275,
+      "end_pe": 30.0,
+      "pe_fy27": 41.2,
+      "pe_fy28": 35.4,
+      "pe_fy29": 30.3,
+      "justified_pe": 38.5,
+      "years_needed": 7,
+      "growth_needed": 0.182,
+      "justified_pe_growth_plus_5": 42.9,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 11.3,
+          "growth": 0.165,
+          "cash": 4.52,
+          "today": 4.06
+        },
+        {
+          "year": "FY29",
+          "eps": 13.2,
+          "growth": 0.168,
+          "cash": 5.13,
+          "today": 4.13
+        },
+        {
+          "year": "FY30",
+          "eps": 15.2,
+          "growth": 0.15,
+          "cash": 6.9,
+          "today": 4.98
+        },
+        {
+          "year": "FY31",
+          "eps": 17.5,
+          "growth": 0.15,
+          "cash": 7.94,
+          "today": 5.13
+        },
+        {
+          "year": "FY32",
+          "eps": 20.1,
+          "growth": 0.15,
+          "cash": 9.13,
+          "today": 5.3
+        }
+      ]
+    },
+    {
+      "name": "Data Patterns",
+      "price": 5074,
+      "growth_after_estimates": 0.225,
+      "years": 5,
+      "roe": 0.159,
+      "end_pe": 30.0,
+      "pe_fy27": 84.7,
+      "pe_fy28": 63.4,
+      "pe_fy29": null,
+      "justified_pe": 49.9,
+      "years_needed": 12,
+      "growth_needed": 0.447,
+      "justified_pe_growth_plus_5": 56.5,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 80.0,
+          "growth": 0.336,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 98.0,
+          "growth": 0.225,
+          "cash": -40.68,
+          "today": -32.72
+        },
+        {
+          "year": "FY30",
+          "eps": 120.1,
+          "growth": 0.225,
+          "cash": -49.83,
+          "today": -35.95
+        },
+        {
+          "year": "FY31",
+          "eps": 147.1,
+          "growth": 0.225,
+          "cash": -61.04,
+          "today": -39.5
+        },
+        {
+          "year": "FY32",
+          "eps": 180.2,
+          "growth": 0.225,
+          "cash": -74.78,
+          "today": -43.39
+        }
+      ]
+    },
+    {
+      "name": "Centum",
+      "price": 5145,
+      "growth_after_estimates": 0.25,
+      "years": 5,
+      "roe": 0.255,
+      "end_pe": 27.6,
+      "pe_fy27": 82.2,
+      "pe_fy28": 58.9,
+      "pe_fy29": null,
+      "justified_pe": 54.7,
+      "years_needed": 9,
+      "growth_needed": 0.407,
+      "justified_pe_growth_plus_5": 62.6,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 87.4,
+          "growth": 0.396,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 109.2,
+          "growth": 0.25,
+          "cash": 2.14,
+          "today": 1.72
+        },
+        {
+          "year": "FY30",
+          "eps": 136.6,
+          "growth": 0.25,
+          "cash": 2.68,
+          "today": 1.93
+        },
+        {
+          "year": "FY31",
+          "eps": 170.7,
+          "growth": 0.25,
+          "cash": 3.35,
+          "today": 2.17
+        },
+        {
+          "year": "FY32",
+          "eps": 213.4,
+          "growth": 0.25,
+          "cash": 4.18,
+          "today": 2.43
+        }
+      ]
+    }
+  ]
+}
