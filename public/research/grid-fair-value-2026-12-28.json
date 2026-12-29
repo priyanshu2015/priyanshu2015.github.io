@@ -1,8 +1,7 @@
 {
   "as_of": "2026-12-24 closing prices",
-  "method": "Evidence-based fair value for power and grid stocks.",
+  "method": "Evidence-based fair value for power and grid stocks, fade model.",
   "required_return": 0.115,
-  "horizon_years": 5,
   "exit_pe": {
     "US": 20.0,
     "India": 24.0
@@ -22,21 +21,32 @@
           "source": "2027 consensus $9.93"
         }
       ],
-      "later_growth": 0.13,
-      "later_growth_source": "management long-term organic revenue CAGR of 12-14% (investor event, reaffirmed; midpoint)",
+      "fade_start_rate_cap": 0.13,
+      "niche_growth_at_end_of_runway": 0.13,
+      "niche_growth_source": "management long-term organic revenue CAGR of 12-14% (investor event, reaffirmed; midpoint)",
       "exit_pe": 20.0,
       "roe": 0.2,
       "roe_source": "assumption",
-      "fair_value": 200.8,
-      "fair_pe_on_start_eps": 28.1,
-      "price_vs_fair_pct": -7.6,
-      "growth_price_needs_after_visible_years": 0.099,
+      "judged_runway_years": 4,
+      "runway_basis": "Dell'Oro: about $120bn data-centre power and cooling market by 2030 vs about $14.6bn 2026 sales; management 12-14% long-term organic growth",
+      "fair_value": 195.0,
+      "fair_pe_on_start_eps": 27.3,
+      "price_vs_fair_pct": -4.8,
+      "fair_value_by_runway_years": {
+        "4": 195.0,
+        "5": 200.8,
+        "6": 206.6,
+        "8": 218.6,
+        "10": 230.9
+      },
+      "breakeven_runway_years": 3,
+      "eps_cagr_over_runway": 0.19,
+      "eps_end_of_runway": 14.33,
       "capacity_or_visibility_note": "Backlog $15bn at end-2025 (about 1 year of sales), orders more than doubled in Q3, 800 VDC revenue in 2027",
       "last_low_price": 166.24,
       "last_low_when": "20 Nov",
-      "low_vs_fair_pct": -17.2,
-      "price_vs_low_pct": 11.6,
-      "eps_year5": 16.19
+      "low_vs_fair_pct": -14.8,
+      "price_vs_low_pct": 11.6
     },
     {
       "name": "Eaton",
@@ -52,21 +62,32 @@
           "source": "2027 consensus $16.36"
         }
       ],
-      "later_growth": 0.08,
-      "later_growth_source": "utility capex growth implied by EEI ($238.8bn in 2026, $1.4tn over 2026-30)",
+      "fade_start_rate_cap": 0.2,
+      "niche_growth_at_end_of_runway": 0.08,
+      "niche_growth_source": "utility capex growth implied by EEI ($238.8bn in 2026, $1.4tn over 2026-30)",
       "exit_pe": 20.0,
       "roe": 0.2,
       "roe_source": "assumption",
-      "fair_value": 291.6,
-      "fair_pe_on_start_eps": 21.2,
-      "price_vs_fair_pct": 15.0,
-      "growth_price_needs_after_visible_years": 0.134,
+      "judged_runway_years": 4,
+      "runway_basis": "management 2030 targets (6-9% organic growth, EPS growth of 12% or more, Electrical Americas margin 32%); EEI utility capex plans run to 2030",
+      "fair_value": 313.9,
+      "fair_pe_on_start_eps": 22.8,
+      "price_vs_fair_pct": 6.8,
+      "fair_value_by_runway_years": {
+        "4": 313.9,
+        "5": 324.4,
+        "6": 335.2,
+        "8": 357.7,
+        "10": 381.5
+      },
+      "breakeven_runway_years": 7,
+      "eps_cagr_over_runway": 0.134,
+      "eps_end_of_runway": 22.75,
       "capacity_or_visibility_note": "Utility capex plans run to 2030",
       "last_low_price": 306.34,
       "last_low_when": "15 Dec",
-      "low_vs_fair_pct": 5.1,
-      "price_vs_low_pct": 9.4,
-      "eps_year5": 22.26
+      "low_vs_fair_pct": -2.4,
+      "price_vs_low_pct": 9.4
     },
     {
       "name": "Hubbell",
@@ -82,21 +103,32 @@
           "source": "2027 consensus $23.06"
         }
       ],
-      "later_growth": 0.08,
-      "later_growth_source": "utility capex growth implied by EEI",
+      "fade_start_rate_cap": 0.2,
+      "niche_growth_at_end_of_runway": 0.08,
+      "niche_growth_source": "utility capex growth implied by EEI",
       "exit_pe": 20.0,
       "roe": 0.2,
       "roe_source": "assumption",
-      "fair_value": 417.7,
-      "fair_pe_on_start_eps": 20.4,
-      "price_vs_fair_pct": 6.5,
-      "growth_price_needs_after_visible_years": 0.105,
+      "judged_runway_years": 4,
+      "runway_basis": "EEI utility capex plans run to 2030; no long-term management target found",
+      "fair_value": 431.1,
+      "fair_pe_on_start_eps": 21.0,
+      "price_vs_fair_pct": 3.2,
+      "fair_value_by_runway_years": {
+        "4": 431.1,
+        "5": 436.4,
+        "6": 441.6,
+        "8": 452.2,
+        "10": 462.8
+      },
+      "breakeven_runway_years": 7,
+      "eps_cagr_over_runway": 0.102,
+      "eps_end_of_runway": 30.27,
       "capacity_or_visibility_note": "Utility organic growth guided 6-7% for 2026",
       "last_low_price": 403.66,
       "last_low_when": "20 Nov",
-      "low_vs_fair_pct": -3.4,
-      "price_vs_low_pct": 10.2,
-      "eps_year5": 31.37
+      "low_vs_fair_pct": -6.4,
+      "price_vs_low_pct": 10.2
     },
     {
       "name": "Quanta Services",
@@ -112,21 +144,32 @@
           "source": "2027 consensus $21.73"
         }
       ],
-      "later_growth": 0.08,
-      "later_growth_source": "utility capex growth implied by EEI",
+      "fade_start_rate_cap": 0.2,
+      "niche_growth_at_end_of_runway": 0.08,
+      "niche_growth_source": "utility capex growth implied by EEI",
       "exit_pe": 20.0,
       "roe": 0.2,
       "roe_source": "assumption",
-      "fair_value": 386.8,
-      "fair_pe_on_start_eps": 21.3,
-      "price_vs_fair_pct": 72.7,
-      "growth_price_needs_after_visible_years": 0.275,
+      "judged_runway_years": 4,
+      "runway_basis": "Investor Day (31 March 2026): 7-10% revenue and 15-20% EPS CAGR to 2030; backlog $63.7bn",
+      "fair_value": 417.8,
+      "fair_pe_on_start_eps": 23.0,
+      "price_vs_fair_pct": 59.9,
+      "fair_value_by_runway_years": {
+        "4": 417.8,
+        "5": 432.6,
+        "6": 447.8,
+        "8": 479.5,
+        "10": 513.2
+      },
+      "breakeven_runway_years": 18,
+      "eps_cagr_over_runway": 0.137,
+      "eps_end_of_runway": 30.36,
       "capacity_or_visibility_note": "Utility capex plans run to 2030",
       "last_low_price": 540.9,
       "last_low_when": "6 Nov",
-      "low_vs_fair_pct": 39.9,
-      "price_vs_low_pct": 23.5,
-      "eps_year5": 29.56
+      "low_vs_fair_pct": 29.5,
+      "price_vs_low_pct": 23.5
     },
     {
       "name": "GE Vernova",
@@ -147,21 +190,32 @@
           "source": "management 2028 EBITDA target, 26% a year from 2026"
         }
       ],
-      "later_growth": 0.107,
-      "later_growth_source": "gas capacity growth, 20 GW to 30 GW by 2030 (management)",
+      "fade_start_rate_cap": 0.2,
+      "niche_growth_at_end_of_runway": 0.107,
+      "niche_growth_source": "gas capacity growth, 20 GW to 30 GW by 2030 (management)",
       "exit_pe": 20.0,
       "roe": 0.2,
       "roe_source": "assumption",
-      "fair_value": 563.0,
-      "fair_pe_on_start_eps": 36.3,
-      "price_vs_fair_pct": 44.5,
-      "growth_price_needs_after_visible_years": 0.28,
+      "judged_runway_years": 4,
+      "runway_basis": "2028 targets: revenue about $52bn (12-13% CAGR), 20% EBITDA margin, backlog about $200bn; gas capacity 20 GW to 30 GW by 2030",
+      "fair_value": 571.4,
+      "fair_pe_on_start_eps": 36.8,
+      "price_vs_fair_pct": 42.4,
+      "fair_value_by_runway_years": {
+        "4": 571.4,
+        "5": 597.7,
+        "6": 624.9,
+        "8": 682.7,
+        "10": 745.3
+      },
+      "breakeven_runway_years": 13,
+      "eps_cagr_over_runway": 0.287,
+      "eps_end_of_runway": 42.67,
       "capacity_or_visibility_note": "122 GW contracted, 58 GW of it slot reservations; gas capacity 20 GW to 30 GW by 2030",
       "last_low_price": 684.93,
       "last_low_when": "11 Dec",
-      "low_vs_fair_pct": 21.7,
-      "price_vs_low_pct": 18.8,
-      "eps_year5": 45.33
+      "low_vs_fair_pct": 19.9,
+      "price_vs_low_pct": 18.8
     },
     {
       "name": "Hitachi Energy India",
@@ -177,21 +231,32 @@
           "source": "Motilal Oswal implied Dec 2028 EPS of about Rs 597"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
       "exit_pe": 24.0,
       "roe": 0.29,
       "roe_source": "screener ROCE",
-      "fair_value": 12256.7,
-      "fair_pe_on_start_eps": 43.9,
-      "price_vs_fair_pct": 150.5,
-      "growth_price_needs_after_visible_years": 0.546,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032: Rs 9.15 lakh crore transmission, 1,270 GVA transformation, 33 GW HVDC (about 14.5 GW awarded); order book about Rs 29,400 crore",
+      "fair_value": 14568.1,
+      "fair_pe_on_start_eps": 52.2,
+      "price_vs_fair_pct": 110.7,
+      "fair_value_by_runway_years": {
+        "4": 12648.8,
+        "5": 13579.1,
+        "6": 14568.1,
+        "8": 16740.2,
+        "10": 19200.0
+      },
+      "breakeven_runway_years": 18,
+      "eps_cagr_over_runway": 0.254,
+      "eps_end_of_runway": 1087.83,
       "capacity_or_visibility_note": "Backlog Rs 33,335 crore, about 2.8 years of annualised Q2 revenue; Karjan plant done FY28",
       "last_low_price": 26300,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 114.6,
-      "price_vs_low_pct": 16.7,
-      "eps_year5": 816.48
+      "low_vs_fair_pct": 80.5,
+      "price_vs_low_pct": 16.7
     },
     {
       "name": "GE Vernova T&D India",
@@ -207,21 +272,32 @@
           "source": "Motilal Oswal implied Dec 2028 EPS of about Rs 88"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
       "exit_pe": 24.0,
       "roe": 0.25,
       "roe_source": "assumption (ROCE not found)",
-      "fair_value": 1802.8,
-      "fair_pe_on_start_eps": 31.2,
-      "price_vs_fair_pct": 124.5,
-      "growth_price_needs_after_visible_years": 0.488,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032; HVDC billing from large wins starts FY28-29; Q4 FY26 inflow Rs 8,610 crore",
+      "fair_value": 2091.6,
+      "fair_pe_on_start_eps": 36.2,
+      "price_vs_fair_pct": 93.5,
+      "fair_value_by_runway_years": {
+        "4": 1850.9,
+        "5": 1968.0,
+        "6": 2091.6,
+        "8": 2360.1,
+        "10": 2659.8
+      },
+      "breakeven_runway_years": 18,
+      "eps_cagr_over_runway": 0.181,
+      "eps_end_of_runway": 157.06,
       "capacity_or_visibility_note": "Backlog Rs 21,440 crore; utilisation above 75%; capacity expansion mainly for exports",
       "last_low_price": 3700,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 105.2,
-      "price_vs_low_pct": 9.4,
-      "eps_year5": 120.35
+      "low_vs_fair_pct": 76.9,
+      "price_vs_low_pct": 9.4
     },
     {
       "name": "Siemens Energy India",
@@ -237,21 +313,32 @@
           "source": "PL Capital implied FY28 EPS of about Rs 65.7"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
       "exit_pe": 24.0,
       "roe": 0.3,
       "roe_source": "screener ROCE 46%, capped at 30%",
-      "fair_value": 1504.4,
-      "fair_pe_on_start_eps": 29.7,
-      "price_vs_fair_pct": 120.7,
-      "growth_price_needs_after_visible_years": 0.409,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032; competes in voltage-source HVDC only; 30,000 MVA expansion operational 2030-32",
+      "fair_value": 1867.1,
+      "fair_pe_on_start_eps": 36.8,
+      "price_vs_fair_pct": 77.8,
+      "fair_value_by_runway_years": {
+        "4": 1644.5,
+        "5": 1752.8,
+        "6": 1867.1,
+        "8": 2114.9,
+        "10": 2391.0
+      },
+      "breakeven_runway_years": 16,
+      "eps_cagr_over_runway": 0.179,
+      "eps_end_of_runway": 136.48,
       "capacity_or_visibility_note": "Backlog in rupees not found; 30,000 MVA expansion operational 2030-32",
       "last_low_price": 2653.3,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 76.4,
-      "price_vs_low_pct": 25.1,
-      "eps_year5": 97.17
+      "low_vs_fair_pct": 42.1,
+      "price_vs_low_pct": 25.1
     },
     {
       "name": "Voltamp",
@@ -267,21 +354,32 @@
           "source": "PL Capital implied Sep 2028 EPS of about Rs 456"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
       "exit_pe": 24.0,
       "roe": 0.24,
       "roe_source": "screener ROCE",
-      "fair_value": 9612.1,
-      "fair_pe_on_start_eps": 30.1,
-      "price_vs_fair_pct": -0.1,
-      "growth_price_needs_after_visible_years": 0.11,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032; CRISIL: utilisation above 80%, order books about 15 months; capacity 6,000 MVA to 20,000 MVA",
+      "fair_value": 11260.1,
+      "fair_pe_on_start_eps": 35.2,
+      "price_vs_fair_pct": -14.7,
+      "fair_value_by_runway_years": {
+        "4": 10040.6,
+        "5": 10635.0,
+        "6": 11260.1,
+        "8": 12610.5,
+        "10": 14106.8
+      },
+      "breakeven_runway_years": 4,
+      "eps_cagr_over_runway": 0.177,
+      "eps_end_of_runway": 847.41,
       "capacity_or_visibility_note": "Opening FY27 backlog Rs 1,200 crore, order book about Rs 1,900 crore (PL Capital); Jarod EHV plant running from October 2026",
       "last_low_price": 9615,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 0.0,
-      "price_vs_low_pct": -0.1,
-      "eps_year5": 640.12
+      "low_vs_fair_pct": -14.6,
+      "price_vs_low_pct": -0.1
     },
     {
       "name": "Shilchar",
@@ -302,21 +400,32 @@
           "source": "management FY29 revenue Rs 1,250-1,500 crore vs Rs 1,000 crore in FY28, low end, margin flat"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12% (installed capacity is full at about Rs 1,500 crore revenue)",
+      "fade_start_rate_cap": 0.11,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12% (installed capacity is full at about Rs 1,500 crore revenue)",
       "exit_pe": 24.0,
       "roe": 0.3,
       "roe_source": "screener ROCE 51%, capped at 30%",
-      "fair_value": 3972.6,
-      "fair_pe_on_start_eps": 30.3,
-      "price_vs_fair_pct": -21.4,
-      "growth_price_needs_after_visible_years": 0.005,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032; capacity 7,500 MVA to 14,000 MVA by April 2027, full at about Rs 1,500 crore revenue",
+      "fair_value": 4051.0,
+      "fair_pe_on_start_eps": 30.9,
+      "price_vs_fair_pct": -22.9,
+      "fair_value_by_runway_years": {
+        "4": 3894.0,
+        "5": 3972.6,
+        "6": 4051.0,
+        "8": 4206.6,
+        "10": 4360.8
+      },
+      "breakeven_runway_years": 2,
+      "eps_cagr_over_runway": 0.139,
+      "eps_end_of_runway": 286.54,
       "capacity_or_visibility_note": "Capacity 7,500 MVA to 14,000 MVA by April 2027; 100% utilisation is about Rs 1,500 crore revenue",
       "last_low_price": 3126.4,
       "last_low_when": "week of 23 Nov",
-      "low_vs_fair_pct": -21.3,
-      "price_vs_low_pct": -0.1,
-      "eps_year5": 258.14
+      "low_vs_fair_pct": -22.8,
+      "price_vs_low_pct": -0.1
     },
     {
       "name": "Quality Power",
@@ -332,21 +441,32 @@
           "source": "SBI Securities FY28 EPS Rs 46.3"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
       "exit_pe": 24.0,
       "roe": 0.3,
       "roe_source": "screener ROCE 32%, capped at 30%",
-      "fair_value": 1082.9,
-      "fair_pe_on_start_eps": 39.7,
-      "price_vs_fair_pct": 56.5,
-      "growth_price_needs_after_visible_years": 0.269,
+      "judged_runway_years": 6,
+      "runway_basis": "National Electricity Plan to 2032; order book above Rs 2,000 crore",
+      "fair_value": 1355.4,
+      "fair_pe_on_start_eps": 49.6,
+      "price_vs_fair_pct": 25.0,
+      "fair_value_by_runway_years": {
+        "4": 1176.7,
+        "5": 1263.3,
+        "6": 1355.4,
+        "8": 1557.9,
+        "10": 1787.1
+      },
+      "breakeven_runway_years": 10,
+      "eps_cagr_over_runway": 0.241,
+      "eps_end_of_runway": 99.5,
       "capacity_or_visibility_note": "Order book above Rs 2,000 crore; new coil and power-electronics plants from October 2026; FY26 free cash flow negative",
       "last_low_price": 1305.4,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 20.6,
-      "price_vs_low_pct": 29.8,
-      "eps_year5": 70.29
+      "low_vs_fair_pct": -3.7,
+      "price_vs_low_pct": 29.8
     },
     {
       "name": "Aeroflex",
@@ -372,21 +492,32 @@
           "source": "management FY30 revenue Rs 1,500 crore vs ICICI FY29 Rs 1,228 crore, margin flat"
         }
       ],
-      "later_growth": 0.11,
-      "later_growth_source": "CRISIL FY28 industry growth 10-12% (cooling-specific rate not sourced)",
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end_of_runway": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry growth 10-12% (cooling-specific rate not sourced)",
       "exit_pe": 24.0,
       "roe": 0.19,
       "roe_source": "screener ROCE",
-      "fair_value": 326.3,
-      "fair_pe_on_start_eps": 37.7,
-      "price_vs_fair_pct": 62.8,
-      "growth_price_needs_after_visible_years": 0.441,
+      "judged_runway_years": 5,
+      "runway_basis": "India data-centre cooling forecasts conflict (IT load 3-7 GW by 2030); skids 15,000 to 40,000 a year by March 2028",
+      "fair_value": 338.6,
+      "fair_pe_on_start_eps": 39.1,
+      "price_vs_fair_pct": 56.9,
+      "fair_value_by_runway_years": {
+        "4": 322.2,
+        "5": 338.6,
+        "6": 355.8,
+        "8": 393.3,
+        "10": 434.5
+      },
+      "breakeven_runway_years": 15,
+      "eps_cagr_over_runway": 0.224,
+      "eps_end_of_runway": 23.77,
       "capacity_or_visibility_note": "Skids 15,000 to 40,000 a year by March 2028; first-phase capex adds Rs 500-550 crore peak revenue",
       "last_low_price": 451.3,
       "last_low_when": "week of 19 Oct",
-      "low_vs_fair_pct": 38.3,
-      "price_vs_low_pct": 17.7,
-      "eps_year5": 22.63
+      "low_vs_fair_pct": 33.3,
+      "price_vs_low_pct": 17.7
     }
   ]
 }

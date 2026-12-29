@@ -1,11 +1,13 @@
-"""Evidence-based fair value for power and grid stocks.
+"""Evidence-based fair value for power and grid stocks, fade model.
 
 One growth path per company, built only from sourced numbers:
   1. Visible years: growth implied by the latest broker / consensus / management figures.
-  2. Later years: the growth rate of the company's own niche (a sourced industry or capacity figure).
-  3. Exit: the P/E that mature peers trade at today, applied at the end of year 5.
+  2. After the visible years, growth fades in a straight line from the last visible rate to the growth of the
+     company's own niche (a sourced industry or capacity figure) by the end of the judged runway.
+  3. The runway is the length of the sourced plan or target period for that niche (see RUNWAY), not a guess.
+  4. Exit: the P/E that mature peers trade at today, applied at the end of the runway.
 Required return 11.5% a year. Each year's payout = EPS x (1 - g / ROE), the cash left after funding growth.
-Output: fair P/E on the starting EPS, fair price, and the growth the price needs in the later years.
+Output: fair value at the judged runway, and the break-even runway: how many years of fading growth the price needs.
 Nothing here is a forecast. Run from the repo root: python3 scripts/research/grid-fair-value.py
 """
 import json, math
@@ -76,18 +78,75 @@ S = [
 ]
 
 LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct')}
+
+import math
+RUNWAY = {  # years from the starting EPS, with the sourced reason
+ "Vertiv": (4, "Dell'Oro: about $120bn data-centre power and cooling market by 2030 vs about $14.6bn 2026 sales; management 12-14% long-term organic growth"),
+ "Eaton": (4, "management 2030 targets (6-9% organic growth, EPS growth of 12% or more, Electrical Americas margin 32%); EEI utility capex plans run to 2030"),
+ "Hubbell": (4, "EEI utility capex plans run to 2030; no long-term management target found"),
+ "Quanta Services": (4, "Investor Day (31 March 2026): 7-10% revenue and 15-20% EPS CAGR to 2030; backlog $63.7bn"),
+ "GE Vernova": (4, "2028 targets: revenue about $52bn (12-13% CAGR), 20% EBITDA margin, backlog about $200bn; gas capacity 20 GW to 30 GW by 2030"),
+ "Hitachi Energy India": (6, "National Electricity Plan to 2032: Rs 9.15 lakh crore transmission, 1,270 GVA transformation, 33 GW HVDC (about 14.5 GW awarded); order book about Rs 29,400 crore"),
+ "GE Vernova T&D India": (6, "National Electricity Plan to 2032; HVDC billing from large wins starts FY28-29; Q4 FY26 inflow Rs 8,610 crore"),
+ "Siemens Energy India": (6, "National Electricity Plan to 2032; competes in voltage-source HVDC only; 30,000 MVA expansion operational 2030-32"),
+ "Voltamp": (6, "National Electricity Plan to 2032; CRISIL: utilisation above 80%, order books about 15 months; capacity 6,000 MVA to 20,000 MVA"),
+ "Shilchar": (6, "National Electricity Plan to 2032; capacity 7,500 MVA to 14,000 MVA by April 2027, full at about Rs 1,500 crore revenue"),
+ "Quality Power": (6, "National Electricity Plan to 2032; order book above Rs 2,000 crore"),
+ "Aeroflex": (5, "India data-centre cooling forecasts conflict (IT load 3-7 GW by 2030); skids 15,000 to 40,000 a year by March 2028"),
+}
+
+# After the visible years, growth cannot start above the best sourced growth rate for the niche.
+# India: CRISIL transformer-maker revenue growth of 23-25% for FY27 (upper end). US: Quanta's 15-20% EPS CAGR target to 2030 (upper end).
+# Vertiv: management's 12-14% long-term organic growth, used flat (midpoint) as in the earlier version.
+FADE_START_CAP = {"India": 0.25, "US": 0.20}
+FADE_START_OVERRIDE = {"Vertiv": 0.13, "Shilchar": 0.11}  # Shilchar: capacity is full at about Rs 1,500 crore revenue, so growth after FY29 needs new capex and is held at the industry rate
+
+def fade_path(e0, segments, later_g, runway, cap=None):
+    """Visible segments first (whole years), then growth fades linearly from min(last visible rate, cap) to later_g at year `runway`."""
+    vis_years = math.ceil(sum(y for y, _ in segments))
+    g_vis = segments[-1][1]
+    g_last = min(g_vis, cap) if cap is not None else g_vis
+    path = eps_path(e0, segments, g_vis, horizon=vis_years)
+    e = path[-1]
+    for k in range(vis_years + 1, runway + 1):
+        g = g_last + (later_g - g_last) * (k - vis_years) / max(1, runway - vis_years)
+        e *= 1 + g
+        path.append(e)
+    return path[:runway]
+
+def fade_value(e0, segments, later_g, roe, exit_pe, runway, cap=None):
+    path = fade_path(e0, segments, later_g, runway, cap)
+    v, prev = 0.0, e0
+    for year, e in enumerate(path, 1):
+        g = e / prev - 1; prev = e
+        v += e * max(0.0, 1 - g / roe) / (1 + R) ** year
+    return v + exit_pe * path[-1] / (1 + R) ** len(path), path
+
+def breakeven(price, e0, segments, later_g, roe, exit_pe, cap=None):
+    vis = math.ceil(sum(y for y, _ in segments))
+    for n in range(max(2, vis), 31):
+        if fade_value(e0, segments, later_g, roe, exit_pe, n, cap)[0] >= price:
+            return n
+    return None
+
+LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct')}
 rows = []
 for name, c, price, e0, e0lab, vis, later, later_src, roe, roe_src, ceil in S:
     segs = [(y, g) for y, g, _ in vis]
-    v, path = value(e0, segs, later, roe, EXIT_PE[c])
-    need = needed_later_growth(price, e0, segs, roe, EXIT_PE[c])
+    rwy, rwy_src = RUNWAY[name]
+    cap = FADE_START_OVERRIDE.get(name, FADE_START_CAP[c])
+    v, path = fade_value(e0, segs, later, roe, EXIT_PE[c], rwy, cap)
+    by = {n: round(fade_value(e0, segs, later, roe, EXIT_PE[c], n, cap)[0], 1) for n in (4, 5, 6, 8, 10)}
+    be = breakeven(price, e0, segs, later, roe, EXIT_PE[c], cap)
+    cagr = (path[-1] / e0) ** (1 / len(path)) - 1
     rows.append(dict(name=name, country=c, price=price, start_eps=round(e0, 2), start_eps_basis=e0lab, price_to_start_eps=round(price / e0, 1),
         visible_growth=[dict(years=y, growth=round(g, 3), source=s) for y, g, s in vis],
-        later_growth=later, later_growth_source=later_src, exit_pe=EXIT_PE[c], roe=roe, roe_source=roe_src,
+        fade_start_rate_cap=cap, niche_growth_at_end_of_runway=later, niche_growth_source=later_src, exit_pe=EXIT_PE[c], roe=roe, roe_source=roe_src,
+        judged_runway_years=rwy, runway_basis=rwy_src,
         fair_value=round(v, 1), fair_pe_on_start_eps=round(v / e0, 1), price_vs_fair_pct=round((price / v - 1) * 100, 1),
-        growth_price_needs_after_visible_years=round(need, 3), capacity_or_visibility_note=ceil, last_low_price=LOW[name][0], last_low_when=LOW[name][1], low_vs_fair_pct=round((LOW[name][0]/v-1)*100,1), price_vs_low_pct=round((price/LOW[name][0]-1)*100,1), eps_year5=round(path[-1], 2)))
-doc = dict(as_of="2026-12-24 closing prices", method=__doc__.strip().split("\n")[0], required_return=R, horizon_years=HORIZON, exit_pe=EXIT_PE, rows=rows)
+        fair_value_by_runway_years=by, breakeven_runway_years=be, eps_cagr_over_runway=round(cagr, 3), eps_end_of_runway=round(path[-1], 2),
+        capacity_or_visibility_note=ceil, last_low_price=LOW[name][0], last_low_when=LOW[name][1], low_vs_fair_pct=round((LOW[name][0]/v-1)*100,1), price_vs_low_pct=round((price/LOW[name][0]-1)*100,1)))
+doc = dict(as_of="2026-12-24 closing prices", method=__doc__.strip().split("\n")[0], required_return=R, exit_pe=EXIT_PE, rows=rows)
 (ROOT / "public/research/grid-fair-value-2026-12-28.json").write_text(json.dumps(doc, indent=2) + "\n")
 for r in rows:
-    vg = "+".join(f'{v["years"]}y@{v["growth"]:.0%}' for v in r["visible_growth"])
-    print(f'{r["name"]:22} P/E {r["price_to_start_eps"]:5} vis {vg:22} later {r["later_growth"]:.0%} | fair {r["fair_value"]:9} fairPE {r["fair_pe_on_start_eps"]:5} | price vs fair {r["price_vs_fair_pct"]:+6.1f}% | low {r["last_low_price"]} ({r["low_vs_fair_pct"]:+.0f}% vs fair, price now {r["price_vs_low_pct"]:+.0f}% above low) | needs later g {r["growth_price_needs_after_visible_years"]:.1%}')
+    print(f'{r["name"]:22} P/E {r["price_to_start_eps"]:5} runway {r["judged_runway_years"]}y | fair {r["fair_value"]:9} fairPE {r["fair_pe_on_start_eps"]:5} | price vs fair {r["price_vs_fair_pct"]:+6.1f}% | break-even {r["breakeven_runway_years"]}y | EPS CAGR {r["eps_cagr_over_runway"]:.1%} | by yrs {r["fair_value_by_runway_years"]} | low {r["low_vs_fair_pct"]:+.0f}% vs fair')
