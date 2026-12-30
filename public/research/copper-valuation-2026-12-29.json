@@ -1,15 +1,37 @@
 {
-  "as_of": "2026-12-29 price",
-  "method": "Justified P/E for Tieramet (copper recycler). Same method as the power and grid model.\n\nOne growth path, from sourced numbers only:\n  Growth: management's volume growth of about 10% a year, margin held at its 4.5-5% guide.\n  Years: 4 (FY27 to FY30), the length of the company's capacity and revenue plan.\n  End P/E: what Hindalco, a mature metals company, trades at today.\nRequired return 11.5% a year. Each year's payout = EPS x (1 - g / ROE).\nOutput is a multiple only, not a price.\nRun from the repo root: python3 scripts/research/copper-valuation.py",
+  "as_of": "2026-12-30 price",
+  "method": "Justified P/E for Tieramet (copper recycler). Same method as the power and grid model.\n\nOne growth path, from sourced numbers only:\n  Growth: management's volume growth of about 10% a year, margin held at its 4.5-5% guide.\n  Years: 4 (FY27 to FY30), the length of the company's capacity and revenue plan.\n  End P/E: what a mature business earning Tieramet's own return on equity is worth,\n    (1 - 8% / ROE) / (11.5% - 8%), with 8% long-run growth.\nRequired return 11.5% a year. Each year's payout = EPS x (1 - g / ROE).\nFY27 and FY28 profit are the author's estimates, not analyst forecasts.\nOutput is a multiple only, not a price.\nRun from the repo root: python3 scripts/research/copper-valuation.py",
   "required_return": 0.115,
   "growth": 0.1,
   "years": 4,
-  "end_pe": 8.7,
   "roe": 0.165,
-  "justified_pe": 9.8,
-  "pe_today_fy26": 13.9,
-  "pe_today_last_four_quarters": 10.2,
-  "years_needed_on_fy26": 22,
-  "years_needed_on_last_four_quarters": 6,
+  "end_pe": 14.7,
+  "justified_pe": 15.5,
+  "pe_today_fy26": 15.7,
+  "pe_today_last_four_quarters": 11.0,
+  "pe_today_fy27_estimate": [
+    7.5,
+    8.0
+  ],
+  "pe_today_fy28_estimate": 7.1,
+  "years_needed_on_fy26": 6,
+  "years_needed_on_last_four_quarters": 1,
+  "justified_by_case_and_end_pe": {
+    "4 years, 10%": {
+      "12.5": 13.4,
+      "14.7": 15.5,
+      "17": 17.6
+    },
+    "10 years, 10%": {
+      "12.5": 14.6,
+      "14.7": 16.5,
+      "17": 18.5
+    },
+    "10 years, finer products (ROE 20%)": {
+      "12.5": 17.7,
+      "14.7": 20.1,
+      "17": 22.5
+    }
+  },
   "fy30_volume_tonnes_at_10pct": 42828
 }
