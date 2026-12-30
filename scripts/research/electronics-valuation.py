@@ -71,6 +71,24 @@ def checks():
     return out
 
 
+def axiscades(margin28=0.17, margin29=0.18, end=DEF, years=5, growth=0.30, fy29_revenue=1979):
+    """AXISCADES, valued separately: our own base case on the business kept after the sale (Rs crore).
+
+    Revenue FY28 1,360 and FY29 1,979: the one analyst estimate on globalbankingandfinance.com. That source's profit
+    figures jump and fall with the sale gains, so profit is rebuilt from an operating margin.
+    """
+    shares, price = 4.3, 1702  # crore shares; 29 December 2026 close
+    eps = [(rev * m - 60 - 25) * 0.75 / shares for rev, m in ((1360, margin28), (fy29_revenue, margin29))]
+    c = dict(price=price, eps=eps, growth=growth, years=years, fund=True, roe=0.15)
+    # sale money still to come after 30 September, discounted, less net debt of 556. The Rs 589 crore earn-out is left out.
+    later = ((121 + 32, 0.0), (504, 0.4), (56, 0.8), (682, 2.2))
+    cash = (sum(a / (1 + auto.R) ** y for a, y in later) - 556) / shares
+    core = auto.schedule(c, end)[3] / (1 + auto.R)  # the path starts in FY28, one year further out
+    return dict(eps_fy28=round(eps[0], 1), eps_fy29=round(eps[1], 1), cash_per_share=round(cash),
+                pe_fy28=round(price / eps[0], 1), pe_fy29=round(price / eps[1], 1),
+                justified_pe_fy28=round((core + cash) / eps[0]))
+
+
 def main():
     out = []
     for name, c in C.items():
@@ -89,8 +107,12 @@ def main():
                            cash=round(r["paid"], 2), today=round(r["today"], 2)) for r in rows],
         ))
     doc = dict(as_of="2026-12-29", method=__doc__.strip(), required_return=auto.R, world_ems=WORLD_EMS,
-               world_defence=WORLD_DEFENCE, hal_pe=HAL_PE, inputs=C, rows=out, checks=checks())
+               world_defence=WORLD_DEFENCE, hal_pe=HAL_PE, axiscades=axiscades(), inputs=C, rows=out, checks=checks())
     (ROOT / "public/research/electronics-valuation-2026-12-29.json").write_text(json.dumps(doc, indent=2) + "\n")
+    cases = dict(base={}, margin_lower=dict(margin28=0.14, margin29=0.15), margin_higher=dict(margin28=0.20, margin29=0.21),
+                 fy29_revenue_25_lower=dict(fy29_revenue=1484), to_fy31=dict(years=3), to_fy35=dict(years=7))
+    for k, v in cases.items():
+        print(k, axiscades(**v))
     for r in out:
         print(json.dumps({k: v for k, v in r.items() if k != "schedule"}))
     bel = next(r for r in out if r["name"] == "BEL")

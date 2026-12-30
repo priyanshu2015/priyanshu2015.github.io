@@ -15,6 +15,14 @@
     "Northrop Grumman": 18.3
   },
   "hal_pe": 38.0,
+  "axiscades": {
+    "eps_fy28": 25.5,
+    "eps_fy29": 47.3,
+    "cash_per_share": 155,
+    "pe_fy28": 66.7,
+    "pe_fy29": 36.0,
+    "justified_pe_fy28": 80
+  },
   "inputs": {
     "Dixon": {
       "price": 12120,
