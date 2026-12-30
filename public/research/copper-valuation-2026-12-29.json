@@ -1,0 +1,15 @@
+{
+  "as_of": "2026-12-29 price",
+  "method": "Justified P/E for Tieramet (copper recycler). Same method as the power and grid model.\n\nOne growth path, from sourced numbers only:\n  Growth: management's volume growth of about 10% a year, margin held at its 4.5-5% guide.\n  Years: 4 (FY27 to FY30), the length of the company's capacity and revenue plan.\n  End P/E: what Hindalco, a mature metals company, trades at today.\nRequired return 11.5% a year. Each year's payout = EPS x (1 - g / ROE).\nOutput is a multiple only, not a price.\nRun from the repo root: python3 scripts/research/copper-valuation.py",
+  "required_return": 0.115,
+  "growth": 0.1,
+  "years": 4,
+  "end_pe": 8.7,
+  "roe": 0.165,
+  "justified_pe": 9.8,
+  "pe_today_fy26": 13.9,
+  "pe_today_last_four_quarters": 10.2,
+  "years_needed_on_fy26": 22,
+  "years_needed_on_last_four_quarters": 6,
+  "fy30_volume_tonnes_at_10pct": 42828
+}

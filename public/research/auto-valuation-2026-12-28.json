@@ -1,0 +1,411 @@
+{
+  "as_of": "2026-12-28 closing prices",
+  "method": "Justified P/E for auto component and precision engineering stocks, in the style of the CDMO article.\n\nStage 1: FY28 and FY29 use analyst profit per share. After FY29 one visible growth rate holds (no fade), only as far as orders, contracts or targets reach.\nCash to shareholders each year = profit x (1 - growth / return on equity today). Zero if growth is higher.\nStage 2: end P/E set between two sourced anchors: established players in the same business, world and India.\nJustified P/E = present value at 11.5% of the yearly cash and the end value, divided by FY27 profit.\nIt is reported as a multiple only, not as a price. The model ignores new share issues.\nRun from the repo root: python3 scripts/research/auto-valuation.py",
+  "required_return": 0.115,
+  "global_auto": {
+    "Autoliv": 14.3,
+    "Aptiv": 10.4,
+    "BorgWarner": 20.9,
+    "Gentex": 10.9,
+    "Lear": 8.9,
+    "Magna": 19.7
+  },
+  "us_aero": {
+    "Howmet": 48.7,
+    "ATI": 55.0,
+    "Woodward": 38.7,
+    "Hexcel": 36.4
+  },
+  "mtu_10y": 20.4,
+  "india": {
+    "Sundram Fasteners": [
+      33.1,
+      37.0
+    ],
+    "Bosch India": [
+      62.1,
+      40.1
+    ],
+    "Schaeffler India": [
+      44.1,
+      55.7
+    ]
+  },
+  "inputs": {
+    "Motherson": {
+      "price": 166.12,
+      "fy26": 3.66,
+      "eps": [
+        5.36,
+        7.15,
+        8.6
+      ],
+      "growth": 0.15,
+      "years": 4,
+      "roe": 0.112,
+      "why": "Analyst growth cools after the FY28 rebound; the $108 billion revenue aim is not counted"
+    },
+    "SJS": {
+      "price": 2230.4,
+      "fy26": 53.35,
+      "eps": [
+        71.35,
+        81.78,
+        100.73
+      ],
+      "growth": 0.19,
+      "years": 5,
+      "roe": 0.22,
+      "why": "Analyst FY27 to FY29 growth, below the 5-year record of 38% profit growth"
+    },
+    "Lumax": {
+      "price": 2719.0,
+      "fy26": 40.91,
+      "eps": [
+        57.05,
+        71.92,
+        91.0
+      ],
+      "growth": 0.18,
+      "years": 4,
+      "roe": 0.264,
+      "why": "Management aim of about Rs 11,000 crore revenue by FY31, about 18% a year from Rs 4,870 crore"
+    },
+    "Sansera": {
+      "price": 5349.8,
+      "fy26": 51.99,
+      "eps": [
+        70.55,
+        92.42,
+        124.27
+      ],
+      "growth": 0.23,
+      "years": 4,
+      "roe": 0.118,
+      "why": "Management aim of Rs 8,000 crore revenue by FY30 (23% a year) and 5-year aerospace orders"
+    },
+    "Azad": {
+      "price": 2671.4,
+      "fy26": 20.58,
+      "eps": [
+        23.85,
+        35.21,
+        51.4
+      ],
+      "growth": 0.25,
+      "years": 6,
+      "roe": 0.091,
+      "why": "Management guide of more than 25% growth; 5 to 7 year contracts; 30 to 48 month approvals"
+    }
+  },
+  "history": {
+    "Motherson": [
+      4.64,
+      36.5,
+      40.4
+    ],
+    "SJS": [
+      64.12,
+      33.2,
+      29.6
+    ],
+    "Lumax": [
+      54.32,
+      36.1,
+      26.6
+    ],
+    "Sansera": [
+      65.57,
+      41.6,
+      35.3
+    ],
+    "Azad": [
+      21.23,
+      121.0,
+      null
+    ]
+  },
+  "peers": {
+    "Motherson": {
+      "Uno Minda": 60.9,
+      "Minda Corp": 43.7,
+      "Endurance": 43.0
+    },
+    "SJS": {
+      "Uno Minda": 60.9,
+      "Lumax Auto": 50.6,
+      "Endurance": 43.0
+    },
+    "Lumax": {
+      "Uno Minda": 60.9,
+      "Minda Corp": 43.7,
+      "Endurance": 43.0
+    },
+    "Sansera": {
+      "Bharat Forge": 89.9,
+      "Craftsman": 67.3,
+      "Endurance": 43.0
+    },
+    "Azad": {
+      "PTC Industries": 278.0,
+      "MTAR": 164.0,
+      "Dynamatic": 119.9
+    }
+  },
+  "industry_pe": 31.0,
+  "rows": [
+    {
+      "name": "Motherson",
+      "price": 166.12,
+      "growth_after_fy29": 0.15,
+      "years": 4,
+      "why": "Analyst growth cools after the FY28 rebound; the $108 billion revenue aim is not counted",
+      "pe_fy27": 31.0,
+      "justified_pe": 28.7,
+      "justified_pe_world_end": 17.3,
+      "justified_pe_india_end": 45.4,
+      "end_pe": 20.9,
+      "low_pe": 12.6,
+      "high_pe": 33.1,
+      "end_adds": 28.7,
+      "years_needed": 7,
+      "growth_needed": 0.195,
+      "peer_pe": 43.7,
+      "sales_fy26": 126104,
+      "sales_end": 295500.0,
+      "end_year": "FY31",
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 7.15,
+          "growth": 0.334,
+          "adds": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 8.6,
+          "growth": 0.203,
+          "adds": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 9.89,
+          "growth": 0.15,
+          "adds": 0.0
+        },
+        {
+          "year": "FY31",
+          "eps": 11.37,
+          "growth": 0.15,
+          "adds": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SJS",
+      "price": 2230.4,
+      "growth_after_fy29": 0.19,
+      "years": 5,
+      "why": "Analyst FY27 to FY29 growth, below the 5-year record of 38% profit growth",
+      "pe_fy27": 31.3,
+      "justified_pe": 32.4,
+      "justified_pe_world_end": 18.3,
+      "justified_pe_india_end": 46.6,
+      "end_pe": 22.9,
+      "low_pe": 12.6,
+      "high_pe": 33.1,
+      "end_adds": 31.5,
+      "years_needed": 5,
+      "growth_needed": 0.171,
+      "peer_pe": 50.6,
+      "sales_fy26": 955,
+      "sales_end": 2500.0,
+      "end_year": "FY32",
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 81.78,
+          "growth": 0.146,
+          "adds": 0.34
+        },
+        {
+          "year": "FY29",
+          "eps": 100.73,
+          "growth": 0.232,
+          "adds": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 119.87,
+          "growth": 0.19,
+          "adds": 0.17
+        },
+        {
+          "year": "FY31",
+          "eps": 142.64,
+          "growth": 0.19,
+          "adds": 0.18
+        },
+        {
+          "year": "FY32",
+          "eps": 169.75,
+          "growth": 0.19,
+          "adds": 0.19
+        }
+      ]
+    },
+    {
+      "name": "Lumax",
+      "price": 2719.0,
+      "growth_after_fy29": 0.18,
+      "years": 4,
+      "why": "Management aim of about Rs 11,000 crore revenue by FY31, about 18% a year from Rs 4,870 crore",
+      "pe_fy27": 47.7,
+      "justified_pe": 33.7,
+      "justified_pe_world_end": 19.0,
+      "justified_pe_india_end": 48.5,
+      "end_pe": 22.9,
+      "low_pe": 12.6,
+      "high_pe": 33.1,
+      "end_adds": 32.8,
+      "years_needed": 10,
+      "growth_needed": 0.421,
+      "peer_pe": 43.7,
+      "sales_fy26": 4870,
+      "sales_end": 12500.0,
+      "end_year": "FY31",
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 71.92,
+          "growth": 0.261,
+          "adds": 0.01
+        },
+        {
+          "year": "FY29",
+          "eps": 91.0,
+          "growth": 0.265,
+          "adds": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 107.38,
+          "growth": 0.18,
+          "adds": 0.43
+        },
+        {
+          "year": "FY31",
+          "eps": 126.71,
+          "growth": 0.18,
+          "adds": 0.46
+        }
+      ]
+    },
+    {
+      "name": "Sansera",
+      "price": 5349.8,
+      "growth_after_fy29": 0.23,
+      "years": 4,
+      "why": "Management aim of Rs 8,000 crore revenue by FY30 (23% a year) and 5-year aerospace orders",
+      "pe_fy27": 75.8,
+      "justified_pe": 45.3,
+      "justified_pe_world_end": 26.8,
+      "justified_pe_india_end": 63.9,
+      "end_pe": 26.3,
+      "low_pe": 15.5,
+      "high_pe": 37.1,
+      "end_adds": 45.3,
+      "years_needed": 10,
+      "growth_needed": 0.591,
+      "peer_pe": 67.3,
+      "sales_fy26": 3498,
+      "sales_end": 10700.0,
+      "end_year": "FY31",
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 92.42,
+          "growth": 0.31,
+          "adds": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 124.27,
+          "growth": 0.345,
+          "adds": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 152.85,
+          "growth": 0.23,
+          "adds": 0.0
+        },
+        {
+          "year": "FY31",
+          "eps": 188.01,
+          "growth": 0.23,
+          "adds": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Azad",
+      "price": 2671.4,
+      "growth_after_fy29": 0.25,
+      "years": 6,
+      "why": "Management guide of more than 25% growth; 5 to 7 year contracts; 30 to 48 month approvals",
+      "pe_fy27": 112.0,
+      "justified_pe": 87.8,
+      "justified_pe_world_end": 55.9,
+      "justified_pe_india_end": 119.7,
+      "end_pe": 32.0,
+      "low_pe": 20.4,
+      "high_pe": 43.7,
+      "end_adds": 87.8,
+      "years_needed": 9,
+      "growth_needed": 0.329,
+      "peer_pe": 164.0,
+      "sales_fy26": 603,
+      "sales_end": 3600.0,
+      "end_year": "FY33",
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 35.21,
+          "growth": 0.476,
+          "adds": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 51.4,
+          "growth": 0.46,
+          "adds": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 64.25,
+          "growth": 0.25,
+          "adds": 0.0
+        },
+        {
+          "year": "FY31",
+          "eps": 80.31,
+          "growth": 0.25,
+          "adds": 0.0
+        },
+        {
+          "year": "FY32",
+          "eps": 100.39,
+          "growth": 0.25,
+          "adds": 0.0
+        },
+        {
+          "year": "FY33",
+          "eps": 125.49,
+          "growth": 0.25,
+          "adds": 0.0
+        }
+      ]
+    }
+  ]
+}

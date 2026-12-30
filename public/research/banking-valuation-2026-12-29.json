@@ -1,0 +1,284 @@
+{
+  "as_of": "2026-12-29",
+  "method": "Justified P/E and P/B for four large Indian banks. Same two-stage method as the auto components article.\n\nStage 1: broker profit per share to FY29, then one growth rate to FY32.\nCash to shareholders each year = profit x (1 - growth / return on equity): profit not needed to grow the capital.\nStage 2: end P/E. Private banks: halfway between large US banks and Indian private banks' long-run average.\nSBI: the large US bank level, as no public sector long-run average P/E was found.\nJustified P/E = present value at 11.5% of the yearly cash and end value, divided by FY27 profit.\nJustified P/B = justified P/E x FY27 profit / book value per share today. Multiples, not prices.\nRun from the repo root: python3 scripts/research/banking-valuation.py",
+  "required_return": 0.115,
+  "us_banks": {
+    "JPMorgan": 13.0,
+    "Bank of America": 11.1,
+    "Wells Fargo": 11.1,
+    "Citigroup": 10.7
+  },
+  "private_long_run_pe": 20.5,
+  "inputs": {
+    "HDFC Bank": {
+      "price": 851,
+      "book": 391,
+      "eps": [
+        53.0,
+        61.1,
+        69.6
+      ],
+      "growth": 0.14,
+      "years": 5,
+      "roe": 0.145,
+      "end": 15.8
+    },
+    "ICICI Bank": {
+      "price": 1642,
+      "book": 540,
+      "eps": [
+        82.7,
+        99.9,
+        118.1
+      ],
+      "growth": 0.15,
+      "years": 5,
+      "roe": 0.165,
+      "end": 15.8
+    },
+    "Axis Bank": {
+      "price": 1395,
+      "book": 738,
+      "eps": [
+        97.7,
+        119.8,
+        139.8
+      ],
+      "growth": 0.15,
+      "years": 5,
+      "roe": 0.148,
+      "end": 15.8
+    },
+    "SBI": {
+      "price": 1085,
+      "book": 728,
+      "eps": [
+        92.8,
+        101.0,
+        116.3
+      ],
+      "growth": 0.12,
+      "years": 5,
+      "roe": 0.15,
+      "end": 11.1
+    }
+  },
+  "rows": [
+    {
+      "name": "HDFC Bank",
+      "price": 851,
+      "growth_after_fy29": 0.14,
+      "years": 5,
+      "roe": 0.145,
+      "end_pe": 15.8,
+      "pe_fy27": 16.1,
+      "pe_fy28": 13.9,
+      "pe_fy29": 12.2,
+      "justified_pe": 18.0,
+      "pb_today": 2.18,
+      "justified_pb": 2.44,
+      "years_needed": 2,
+      "growth_needed": 0.06,
+      "justified_pe_growth_plus_3": 19.3,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 61.1,
+          "growth": 0.153,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 69.6,
+          "growth": 0.139,
+          "cash": 2.82,
+          "today": 2.27
+        },
+        {
+          "year": "FY30",
+          "eps": 79.3,
+          "growth": 0.14,
+          "cash": 2.74,
+          "today": 1.97
+        },
+        {
+          "year": "FY31",
+          "eps": 90.5,
+          "growth": 0.14,
+          "cash": 3.12,
+          "today": 2.02
+        },
+        {
+          "year": "FY32",
+          "eps": 103.1,
+          "growth": 0.14,
+          "cash": 3.56,
+          "today": 2.06
+        }
+      ]
+    },
+    {
+      "name": "ICICI Bank",
+      "price": 1642,
+      "growth_after_fy29": 0.15,
+      "years": 5,
+      "roe": 0.165,
+      "end_pe": 15.8,
+      "pe_fy27": 19.9,
+      "pe_fy28": 16.4,
+      "pe_fy29": 13.9,
+      "justified_pe": 20.2,
+      "pb_today": 3.04,
+      "justified_pb": 3.1,
+      "years_needed": 5,
+      "growth_needed": 0.137,
+      "justified_pe_growth_plus_3": 21.5,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 99.9,
+          "growth": 0.208,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 118.1,
+          "growth": 0.182,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 135.8,
+          "growth": 0.15,
+          "cash": 12.35,
+          "today": 8.91
+        },
+        {
+          "year": "FY31",
+          "eps": 156.2,
+          "growth": 0.15,
+          "cash": 14.2,
+          "today": 9.19
+        },
+        {
+          "year": "FY32",
+          "eps": 179.6,
+          "growth": 0.15,
+          "cash": 16.33,
+          "today": 9.47
+        }
+      ]
+    },
+    {
+      "name": "Axis Bank",
+      "price": 1395,
+      "growth_after_fy29": 0.15,
+      "years": 5,
+      "roe": 0.148,
+      "end_pe": 15.8,
+      "pe_fy27": 14.3,
+      "pe_fy28": 11.6,
+      "pe_fy29": 10.0,
+      "justified_pe": 20.0,
+      "pb_today": 1.89,
+      "justified_pb": 2.64,
+      "years_needed": 2,
+      "growth_needed": 0.0,
+      "justified_pe_growth_plus_3": 21.6,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 119.8,
+          "growth": 0.226,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY29",
+          "eps": 139.8,
+          "growth": 0.167,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 160.8,
+          "growth": 0.15,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY31",
+          "eps": 184.9,
+          "growth": 0.15,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY32",
+          "eps": 212.6,
+          "growth": 0.15,
+          "cash": 0.0,
+          "today": 0.0
+        }
+      ]
+    },
+    {
+      "name": "SBI",
+      "price": 1085,
+      "growth_after_fy29": 0.12,
+      "years": 5,
+      "roe": 0.15,
+      "end_pe": 11.1,
+      "pe_fy27": 11.7,
+      "pe_fy28": 10.7,
+      "pe_fy29": 9.3,
+      "justified_pe": 12.4,
+      "pb_today": 1.49,
+      "justified_pb": 1.57,
+      "years_needed": 3,
+      "growth_needed": 0.063,
+      "justified_pe_growth_plus_3": 12.7,
+      "schedule": [
+        {
+          "year": "FY28",
+          "eps": 101.0,
+          "growth": 0.088,
+          "cash": 41.5,
+          "today": 37.22
+        },
+        {
+          "year": "FY29",
+          "eps": 116.3,
+          "growth": 0.151,
+          "cash": 0.0,
+          "today": 0.0
+        },
+        {
+          "year": "FY30",
+          "eps": 130.3,
+          "growth": 0.12,
+          "cash": 26.05,
+          "today": 18.79
+        },
+        {
+          "year": "FY31",
+          "eps": 145.9,
+          "growth": 0.12,
+          "cash": 29.18,
+          "today": 18.88
+        },
+        {
+          "year": "FY32",
+          "eps": 163.4,
+          "growth": 0.12,
+          "cash": 32.68,
+          "today": 18.96
+        }
+      ]
+    }
+  ]
+}
