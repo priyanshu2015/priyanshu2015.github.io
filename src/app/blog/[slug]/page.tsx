@@ -9,6 +9,7 @@ import remarkGfm from "remark-gfm";
 import { getAllPosts, getPostBySlug, formatDate, readingTime } from "@/lib/posts";
 import { extractToc } from "@/lib/toc";
 import { PostToc } from "@/components/post-toc";
+import { PostFeedback } from "@/components/post-feedback";
 import { mdxComponents } from "@/components/mdx/mdx-components";
 import { blogPostingJsonLd, breadcrumbJsonLd, postImage, serializeJsonLd } from "@/lib/json-ld";
 import { DATA } from "@/data/resume";
@@ -86,10 +87,9 @@ export default async function PostPage({
       ? { name: "Finance", path: "/finance/" }
       : { name: "Writing", path: "/blog/" };
 
-  // Research with several substantial sections also benefits from navigation.
-  const toc = post.slug === "ai-memory-sector" || post.content.split(/\s+/).length >= 2500
-    ? extractToc(post.content)
-    : [];
+  // A contents list is only worth showing once there are a few sections to jump between.
+  const sections = extractToc(post.content);
+  const toc = sections.length >= 5 ? sections : [];
 
   return (
     <article className="relative">
@@ -158,7 +158,9 @@ export default async function PostPage({
         ) : null}
       </header>
 
-      {toc.length >= 5 ? <PostToc items={toc} /> : null}
+      <PostToc items={toc}>
+        <PostFeedback slug={post.slug} />
+      </PostToc>
 
       <div className="prose max-w-none dark:prose-invert prose-headings:scroll-mt-6 prose-headings:font-semibold prose-headings:tracking-tight prose-a:font-normal prose-a:underline-offset-2 prose-img:rounded-md prose-img:border">
         <MDXRemote
