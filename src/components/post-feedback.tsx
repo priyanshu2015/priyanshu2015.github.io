@@ -14,19 +14,29 @@ declare global {
 /**
  * "Was this helpful?" for an article. The answer goes to GA4 as `article_feedback`
  * and is remembered in this browser, so the same reader isn't counted twice.
+ * The thanks stays for three seconds, then the box goes away for good.
  */
 export function PostFeedback({ slug }: { slug: string }) {
   const [answer, setAnswer] = useState<Answer | null>(null);
+  const [hidden, setHidden] = useState(false);
   const key = `feedback:${slug}`;
 
   useEffect(() => {
     try {
       const saved = localStorage.getItem(key);
-      setAnswer(saved === "yes" || saved === "no" ? saved : null);
+      // Answered on an earlier visit: don't ask, or thank, again.
+      setHidden(saved === "yes" || saved === "no");
+      setAnswer(null);
     } catch {
       // Storage can be blocked; the buttons still work for this visit.
     }
   }, [key]);
+
+  useEffect(() => {
+    if (!answer) return;
+    const timer = setTimeout(() => setHidden(true), 3000);
+    return () => clearTimeout(timer);
+  }, [answer]);
 
   function vote(value: Answer) {
     setAnswer(value);
@@ -40,6 +50,8 @@ export function PostFeedback({ slug }: { slug: string }) {
 
   const button =
     "inline-flex items-center gap-1.5 rounded border px-2.5 py-1.5 text-xs text-muted-foreground transition-colors hover:border-foreground hover:text-foreground";
+
+  if (hidden) return null;
 
   return (
     <div className="rounded-md border bg-background px-3 py-2.5 shadow-sm xl:shadow-none" aria-live="polite">
