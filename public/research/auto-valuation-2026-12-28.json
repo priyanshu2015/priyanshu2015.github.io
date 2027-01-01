@@ -66,10 +66,10 @@
         71.92,
         91.0
       ],
-      "growth": 0.18,
+      "growth": 0.2,
       "years": 4,
       "roe": 0.264,
-      "why": "Management aim of about Rs 11,000 crore revenue by FY31, about 18% a year from Rs 4,870 crore"
+      "why": "Management aim of about Rs 11,000 crore revenue by FY31 (about 16% a year from the FY29 path), plus a little better margin"
     },
     "Sansera": {
       "price": 5349.8,
@@ -257,22 +257,22 @@
     {
       "name": "Lumax",
       "price": 2719.0,
-      "growth_after_fy29": 0.18,
+      "growth_after_fy29": 0.2,
       "years": 4,
-      "why": "Management aim of about Rs 11,000 crore revenue by FY31, about 18% a year from Rs 4,870 crore",
+      "why": "Management aim of about Rs 11,000 crore revenue by FY31 (about 16% a year from the FY29 path), plus a little better margin",
       "pe_fy27": 47.7,
-      "justified_pe": 33.7,
-      "justified_pe_world_end": 19.0,
-      "justified_pe_india_end": 48.5,
+      "justified_pe": 34.7,
+      "justified_pe_world_end": 19.4,
+      "justified_pe_india_end": 49.9,
       "end_pe": 22.9,
       "low_pe": 12.6,
       "high_pe": 33.1,
-      "end_adds": 32.8,
-      "years_needed": 10,
+      "end_adds": 34.0,
+      "years_needed": 8,
       "growth_needed": 0.421,
       "peer_pe": 43.7,
       "sales_fy26": 4870,
-      "sales_end": 12500.0,
+      "sales_end": 12900.0,
       "end_year": "FY31",
       "schedule": [
         {
@@ -289,15 +289,15 @@
         },
         {
           "year": "FY30",
-          "eps": 107.38,
-          "growth": 0.18,
-          "adds": 0.43
+          "eps": 109.2,
+          "growth": 0.2,
+          "adds": 0.33
         },
         {
           "year": "FY31",
-          "eps": 126.71,
-          "growth": 0.18,
-          "adds": 0.46
+          "eps": 131.04,
+          "growth": 0.2,
+          "adds": 0.36
         }
       ]
     },
