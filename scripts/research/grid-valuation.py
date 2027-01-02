@@ -80,9 +80,11 @@ S = [
   "Order book above Rs 2,000 crore; new coil and power-electronics plants from October 2026; FY26 free cash flow negative"),
  ("Aeroflex","India",531.1,8.8*13.383/13.616,"FY27 estimate (ICICI Direct), adjusted for 2.9% new shares",[(1,11.2/8.8-1,"ICICI FY28 EPS Rs 11.2"),(1,15.3/11.2-1,"ICICI FY29 EPS Rs 15.3"),(1,1500/1228-1,"management FY30 revenue Rs 1,500 crore vs ICICI FY29 Rs 1,228 crore, margin flat")],0.11,"CRISIL FY28 industry growth 10-12% (cooling-specific rate not sourced)",0.19,"screener ROCE",
   "Skids 15,000 to 40,000 a year by March 2028; first-phase capex adds Rs 500-550 crore peak revenue"),
+ ("Transrail","India",381.45,31.1,"last 12 months (Angel One, 2 December 2026)",[(3,0.18,"Angel One EPS growth of about 18% a year, FY26-29; management revenue growth of 20% or more for three years")],0.11,"CRISIL FY28 industry revenue growth 10-12%",0.17,"Angel One ROE about 17%",
+  "Order book Rs 14,218 crore, about 1.7 years of revenue; tower and conductor capacity expansion completing in FY27"),
 ]
 
-LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct')}
+LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct'), 'Transrail': (380.0, '22 Dec')}
 
 import math
 RUNWAY = {  # years from the starting EPS, with the sourced reason
@@ -98,6 +100,7 @@ RUNWAY = {  # years from the starting EPS, with the sourced reason
  "Shilchar": (4, "14,000 MVA by April 2027, full at about Rs 1,500 crore revenue (FY29 plan); no further plant announced"),
  "Quality Power": (5, "order book above Rs 2,000 crore and new plants from October 2026; no dated multi-year company target"),
  "Aeroflex": (5, "India data-centre cooling forecasts conflict (IT load 3-7 GW by 2030); skids 15,000 to 40,000 a year by March 2028"),
+ "Transrail": (4, "management 20% or more revenue growth for three years; order book about 1.7 years of revenue; no dated plan beyond"),
 }
 
 # After the visible years, growth cannot start above the best sourced growth rate for the niche.
@@ -134,7 +137,7 @@ def breakeven(price, e0, segments, later_g, roe, exit_pe, cap=None, R=0.115):
             return n
     return None
 
-LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct')}
+LOW={'Vertiv': (166.24, '20 Nov'), 'Eaton': (306.34, '15 Dec'), 'Hubbell': (403.66, '20 Nov'), 'Quanta Services': (540.9, '6 Nov'), 'GE Vernova': (684.93, '11 Dec'), 'Hitachi Energy India': (26300, 'week of 19 Oct'), 'GE Vernova T&D India': (3700, 'week of 19 Oct'), 'Siemens Energy India': (2653.3, 'week of 19 Oct'), 'Voltamp': (9615, 'week of 19 Oct'), 'Shilchar': (3126.4, 'week of 23 Nov'), 'Quality Power': (1305.4, 'week of 19 Oct'), 'Aeroflex': (451.3, 'week of 19 Oct'), 'Transrail': (380.0, '22 Dec')}
 rows = []
 for name, c, price, e0, e0lab, vis, later, later_src, roe, roe_src, ceil in S:
     segs = [(y, g) for y, g, _ in vis]

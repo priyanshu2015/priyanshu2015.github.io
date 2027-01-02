@@ -382,6 +382,35 @@
       "years_needed": 21,
       "eps_growth_a_year": 0.224,
       "capacity_or_visibility_note": "Skids 15,000 to 40,000 a year by March 2028; first-phase capex adds Rs 500-550 crore peak revenue"
+    },
+    {
+      "name": "Transrail",
+      "country": "India",
+      "price": 381.45,
+      "start_eps": 31.1,
+      "start_eps_basis": "last 12 months (Angel One, 2 December 2026)",
+      "pe_today": 12.3,
+      "justified_pe": 20.6,
+      "pe_at_sell_off_low": 12.2,
+      "sell_off_low": "22 Dec",
+      "visible_growth": [
+        {
+          "years": 3,
+          "growth": 0.18,
+          "source": "Angel One EPS growth of about 18% a year, FY26-29; management revenue growth of 20% or more for three years"
+        }
+      ],
+      "fade_start_rate_cap": 0.25,
+      "niche_growth_at_end": 0.11,
+      "niche_growth_source": "CRISIL FY28 industry revenue growth 10-12%",
+      "end_pe": 17.1,
+      "roe": 0.17,
+      "roe_source": "Angel One ROE about 17%",
+      "years_counted": 4,
+      "years_basis": "management 20% or more revenue growth for three years; order book about 1.7 years of revenue; no dated plan beyond",
+      "years_needed": 3,
+      "eps_growth_a_year": 0.162,
+      "capacity_or_visibility_note": "Order book Rs 14,218 crore, about 1.7 years of revenue; tower and conductor capacity expansion completing in FY27"
     }
   ]
 }
