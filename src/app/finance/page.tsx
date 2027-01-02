@@ -4,6 +4,7 @@ import { formatDate, getResearchPosts } from "@/lib/posts";
 import { getAllSkills } from "@/lib/skills";
 import { FinancePostList } from "@/components/finance-post-list";
 import { SkillDownload } from "@/components/skill-download";
+import { InstagramNote } from "@/components/instagram-note";
 import { breadcrumbJsonLd, collectionJsonLd, serializeJsonLd } from "@/lib/json-ld";
 import { DATA } from "@/data/resume";
 
@@ -61,6 +62,7 @@ export default function FinancePage() {
         <p className="mt-3 text-base leading-relaxed text-muted-foreground">
           How I research stocks and think about money, with articles and AI skills you can use in your own research.
         </p>
+        <InstagramNote className="mt-3 text-sm leading-relaxed text-muted-foreground" />
         <p className="mt-3 font-mono text-xs text-muted-foreground">
           For learning only. Nothing here is investment advice.
         </p>

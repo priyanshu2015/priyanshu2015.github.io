@@ -10,6 +10,7 @@ import { getAllPosts, getPostBySlug, formatDate, readingTime } from "@/lib/posts
 import { extractToc } from "@/lib/toc";
 import { PostToc } from "@/components/post-toc";
 import { PostFeedback } from "@/components/post-feedback";
+import { InstagramNote } from "@/components/instagram-note";
 import { mdxComponents } from "@/components/mdx/mdx-components";
 import { blogPostingJsonLd, breadcrumbJsonLd, postImage, serializeJsonLd } from "@/lib/json-ld";
 import { DATA } from "@/data/resume";
@@ -177,6 +178,10 @@ export default async function PostPage({
           }}
         />
       </div>
+
+      {post.section === "research" ? (
+        <InstagramNote className="mt-10 border-t pt-5 text-sm leading-relaxed text-muted-foreground" />
+      ) : null}
     </article>
   );
 }

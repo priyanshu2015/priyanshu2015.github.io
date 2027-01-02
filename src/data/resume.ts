@@ -148,6 +148,11 @@ export const DATA = {
         url: "https://www.youtube.com/@priyanshuguptaofficial",
         icon: "youtube",
       },
+      {
+        name: "Instagram",
+        url: "https://www.instagram.com/transparent.detailed/",
+        icon: "instagram",
+      },
     ] satisfies Social[],
   },
 
